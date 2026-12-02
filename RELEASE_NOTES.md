@@ -60,3 +60,5 @@ SHA-256 manifests are integrity checks, not signatures.
 
 This project is independently maintained and is not affiliated with, endorsed,
 certified, or maintained by Siemens. Polarion is a Siemens trademark.
+
+Four upstream offline-generator regression tests also passed after merging main (31 tests total: 27 live-export tests plus 4 offline tests).

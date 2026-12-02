@@ -54,3 +54,5 @@ REST/SOAP snapshot consistency remains unverified.
 
 See [the machine-readable report](../validation/validation-report.json),
 [release notes](../RELEASE_NOTES.md), and [screenshot provenance](SCREENSHOTS.md).
+
+After merging main, all four existing offline-generator regression tests also passed. Total automated checks: 27 live-export unit tests plus 4 offline regression tests.
