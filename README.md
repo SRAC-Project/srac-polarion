@@ -1,49 +1,27 @@
-SRAC Polarion Exporter
-Reference implementation for exporting Polarion engineering evidence into SRAC-compatible evidence records.
+# SRAC Polarion Exporter — v0.3-live-pilot
 
-Overview
-This project demonstrates how engineering evidence can be extracted from Polarion using supported REST and SOAP interfaces and represented as interoperable SRAC evidence records.
+Read-only REST/SOAP evidence extraction from an existing Polarion server.
+Technical-review pilot validated on DP-313 through DP-317 in local Polarion 2612
+demo data. Python 3.10+; tested with Python 3.13.1. No pip dependencies.
 
-The implementation is intended as a proof of concept and focuses on:
+- [Installation](docs/INSTALL.md)
+- [User Guide](docs/USER_GUIDE.md)
+- [Release Notes](RELEASE_NOTES.md)
+- [Five-item Validation](docs/VALIDATION.md)
+- [Sample single evidence file](samples/DP-313/consolidated-evidence.json)
+- [Screenshots and their provenance](docs/SCREENSHOTS.md)
+- [Exporter options](exporter/README.md)
 
-Artifact identity
-Requirements and work items
-Traceability relationships
-Collections and baselines
-Approval evidence
-Provenance reporting
-Evidence coverage reporting
-Objectives
-Preserve source-system provenance
-Preserve revisions and traceability context
-Report evidence gaps explicitly
-Avoid overstating evidence completeness
-Enable interoperable evidence exchange
-Repository Structure
-docs/
-    Mapping specifications
-    Coverage model
-    Provenance model
+```powershell
+py -3 exporter/polarion_export.py --project drivepilot --work-item DP-313 --with-soap --token-file temp/polarion-token.txt --output exports/DP-313-run1
+```
 
-examples/
-    Sample exports
-    Coverage reports
-    Provenance reports
+The release is a prerelease from the PR #3 branch. It is not a merged or approved
+production release. Approval timing and signature validity remain unknown;
+REST/SOAP snapshot consistency remains unverified. The complete distribution ZIP
+adds a release file manifest and metadata to the source tree contents.
 
-exporter/
-    Exporter implementation
-Current Status
-Proof of Concept
+Repository: https://github.com/SRAC-Project/srac-polarion
 
-Planned Deliverables:
-
-Mapping Specification
-Sample Evidence Export
-Coverage Report
-Provenance Report
-Disclaimer
-This project is independently maintained.
-
-This project is not affiliated with, endorsed by, certified by, or maintained by Siemens.
-
-Polarion is a trademark of Siemens Digital Industries Software.
+This project is independently maintained and is not affiliated with, endorsed by,
+certified by, or maintained by Siemens. Polarion is a Siemens trademark.

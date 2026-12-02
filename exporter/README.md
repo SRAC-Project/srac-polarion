@@ -1,55 +1,128 @@
 # SRAC Polarion exporter
 
-Read-only Python 3.10+ proof of concept for a single work item. Uses only the
-standard library and Polarion REST GET requests. It follows the repository's
-v0.1 mapping; it does not claim conformance to an external SRAC schema.
+Read-only Python 3.10+ proof of concept using the standard library. Exports
+work items with REST and optionally retrieves SOAP history and baseline
+information in the same run. External SRAC schema conformance is unvalidated.
 
 ## Run
 
-Enable `com.siemens.polarion.rest.enabled=true` in
-`C:\Polarion\polarion\configuration\polarion.properties`, restart Polarion,
-and wait for startup. The token's user needs REST GET and project read access.
+The REST API must be enabled and the token user must have REST GET, project
+read permissions, and access to the corresponding SOAP resources.
 
-From the repository root, using a locally stored personal access token:
+From the repository root:
 
 ```powershell
-py -3 exporter/polarion_export.py --base-url http://localhost/polarion --project drivepilot --work-item DP-313 --token-file temp/polarion-token.txt --output exports/DP-313
+py -3 exporter/polarion_export.py --base-url http://localhost/polarion --project drivepilot --work-item DP-313 --with-soap --token-file temp/polarion-token.txt --output exports/DP-313-integrated
 ```
 
-Alternatively, set `POLARION_TOKEN` in your process environment and omit
-`--token-file`. Keep tokens out of Git. Use HTTPS when connecting remotely.
-`--revision REV` requests a specific revision. Choose a new output directory for
-each run; existing exports are never overwritten.
+Use any accessible project/work item IDs. Omit `--with-soap` for REST-only
+extraction. Alternatively set `POLARION_TOKEN` and omit `--token-file`. Keep
+tokens out of Git. Use HTTPS remotely. Each run requires a new output directory.
 
-## Evidence
+Optional controls:
 
-The exporter writes `evidence-record.json`, `coverage-report.json`,
-`provenance-report.json`, `raw-responses.json`, and `sha256-manifest.json`.
-Raw responses retain the source fields and unknown custom fields. No safety
-classification is inferred from unrelated fields. Token headers are not saved.
+```powershell
+py -3 exporter/polarion_export.py --project library --work-item SysRS-29 --with-soap --history-revision 1 --history-limit 5 --baseline-limit 5 --token-file temp/polarion-token.txt --output exports/SysRS-29-integrated
+```
 
-The work item's returned revision pins subsequent link and approval requests.
-Without a returned revision, consistency is explicitly unverified. All list
-pages are fetched. Supplemental failures become explicit coverage gaps; failure
-to retrieve the main work item prevents an export. Incoming/outgoing internal
-links and ordinary approval states are mapped. External/OSLC links, collections,
-baselines, approval timing, workflow signatures, and electronic signatures are
-not extracted. Unknown revisions, times, and suspect states remain null.
+`--history-revision REV` is repeatable and requires `--with-soap`. Otherwise,
+available numeric revisions are selected newest first. `--history-limit` and
+`--baseline-limit` default to 10 and bound work item snapshot retrieval; zero
+skips those snapshots. Baseline metadata and raw history retrieval are separate
+from snapshot limits. Truncation is recorded. `--revision` is the REST revision
+selector and requires the response to confirm that revision.
 
-Coverage refers only to this single-item extraction, subject to the token user's
-visibility. Work item coverage is conservatively partial because attachment,
-comment, and other artifact evidence is not extracted. Relationships remain
-partial because external/OSLC relationships are outside this implementation.
-An empty approval list means none were returned; a failed approval request is
-distinguished by partial coverage and a recorded error. Ordinary approvals are
-not electronic signatures. Digests verify bytes, not evidence completeness,
-approval validity, safety compliance, or regulatory compliance.
+## Evidence output
 
-The current implementation does not call SOAP. Earlier repository samples
-describe planned REST + SOAP coverage and are illustrative, not live results.
+Each run produces:
 
-## Tests
+- `consolidated-evidence.json`: a self-contained evidence file with work item
+  data, signature supporting evidence, coverage, provenance, raw REST responses,
+  and SOAP response bodies when enabled.
+- `evidence-record.json`, `coverage-report.json`, `provenance-report.json`, and
+  `raw-responses.json`: separate views of the same extraction.
+- `sha256-manifest.json`: hashes of all preceding output files.
+
+Consolidated format version 0.3 uses `payload.evidenceRecord`,
+`payload.coverageReport`, `payload.provenance`, and `payload.restResponses`.
+SOAP evidence is under `payload.evidenceRecord.soapEvidence`. Earlier pilot
+bundles used a different layout; readers must consider format versions.
+
+The payload digest excludes the integrity section and uses sorted, compact
+UTF-8 JSON as described in the file. The saved bundle is verified. Digests
+verify bytes, not authenticity, evidence completeness, or certification.
+
+## Integrated SOAP retrieval
+
+`soap_evidence.py` authenticates with
+`logInWithToken("AccessToken", null, token)`, shares the session across calls,
+and closes it in a finally block. Only authentication, session closure, and
+allowlisted read operations can be called. Authentication requests, session
+headers, and cookies are not written into evidence.
+
+The workflow retrieves:
+
+- `getWorkItemById` to establish the URI and verify object/project identity.
+- `isHistoryAvailable`, `generateHistory`, and `getRevisions` for raw history and
+  available revisions. Approval-related diffs remain source evidence; event
+  times are not inferred automatically.
+- `queryWorkItemsInRevision` for selected snapshots, preserving revision-qualified
+  URIs and rejecting identity/revision mismatches.
+- `queryBaselines` scoped to the project, `queryWorkItemsInBaseline` for selected
+  unique base revisions, and `getRevision` repository metadata.
+
+The repository name comes from the source URI. Successful discovery with zero
+baselines differs from failed discovery. Supplemental SOAP failures preserve
+REST evidence and record explicit gaps. Read coverage even when the command
+successfully writes an export.
+
+Historical queries search current identities; subsequently deleted items may
+be omitted. `not_returned` means an empty successful response, not proof that
+an object never existed. Base-revision snapshots do not establish complete
+baseline or collection membership. Project-wide baseline discovery does not
+prove membership of the work item in every discovered baseline.
+
+REST and SOAP observations remain separate. SOAP revision 1 does not resolve
+an unversioned REST response. No atomic snapshot is claimed. Approval times
+remain unknown; import commit times are never substituted for approval events.
+
+## Signature supporting evidence
+
+`signature_evidence.py` maps approvals and heuristic e-sign comment matches,
+retaining title, content, author, creation time, and source resources.
+`verified_api_observation` means the API returned the fields; it does not validate
+the assertion or authenticate a signer. Comment creation time is not signing
+time. Equal author/approver IDs establish only identifier equality. Failed
+retrieval differs from a successful empty result.
+
+Signer authentication, signing time, signature validity, and signed content
+binding remain unknown. The installed SDK identifies native workflow signatures
+as unsupported for `IWorkItem`; installed REST/SOAP interfaces expose no dedicated
+signature-retrieval operation. Document signatures are a separate scope.
+
+## Validation
 
 ```powershell
 py -3 -m unittest discover -s exporter -p "test_*.py" -v
 ```
+
+Tests cover REST pagination, signature evidence boundaries, SOAP session/token
+protection, multiple revisions, limits, identity/revision rejection, empty/failed
+baseline discovery, SOAP failures, and integrity checks.
+
+Read-only live demo validation:
+
+```powershell
+py -3 exporter/validate_live.py --repo . --output exports/live-validation
+```
+
+It reads DP-313 through DP-317 in drivepilot by default and checks
+not-found and invalid-revision behavior. It expects the bundled demo data and
+defaults to localhost and `temp/polarion-token.txt`; `--base-url` and `--token-file`
+override these. It writes `validation-report.json` alongside evidence files.
+Live data currently exposes revision 1 only; multi-revision behavior is covered
+by synthetic tests, not a production repository.
+
+`build_dp313_evidence.py` remains an offline legacy pilot builder. It is not
+required for the integrated workflow. Earlier repository examples are
+illustrative rather than live evidence or certification claims.
