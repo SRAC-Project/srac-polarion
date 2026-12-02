@@ -10,11 +10,17 @@ and screenshots. It does not include or install Polarion.
   3.13.1** on Windows and Polarion **2612** in a local evaluation environment.
 - All runtime modules use the Python standard library. No pip dependencies or
   package installation are required.
-- Obtain the local `srac-polarion-v0.3-live-pilot.zip` review package and
-  extract it. Open PowerShell in the extracted package root containing
-  `exporter/`, `docs/`, and `samples/`.
-- This package is intentionally **local only**. No public release/tag was
-  created, and the new implementation/evidence was not pushed to PR #3.
+- Check out the `live-rest-pilot` branch from the
+  [repository](https://github.com/SRAC-Project/srac-polarion/tree/live-rest-pilot),
+  or extract the separately prepared local review ZIP. Run commands from the
+  repository/package root containing `exporter/`, `docs/`, and `samples/`.
+- PR #3 contains the proposed live-pilot source and demo evidence. It remains
+  under review; no public release/tag or merge is claimed.
+
+```powershell
+git clone --branch live-rest-pilot https://github.com/SRAC-Project/srac-polarion.git
+Set-Location srac-polarion
+```
 
 ```powershell
 py -3 --version
