@@ -126,3 +126,12 @@ by synthetic tests, not a production repository.
 `build_dp313_evidence.py` remains an offline legacy pilot builder. It is not
 required for the integrated workflow. Earlier repository examples are
 illustrative rather than live evidence or certification claims.
+
+## Existing offline demonstration
+
+`export.py`, `config.json`, `rest_client.py`, and `soap_client.py` are preserved
+from main. `py -3 exporter/export.py` generates deterministic synthetic files
+under `examples/` without network access. These files and placeholder adapters
+are separate from the live `polarion_export.py` and `soap_evidence.py` workflow.
+The root `export.py` shortcut remains available. Test the offline generator with
+`py -3 -m unittest discover -s tests -v`.

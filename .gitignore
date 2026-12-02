@@ -2,4 +2,4 @@
 temp/
 exports/
 __pycache__/
-*.pyc
+*.py[cod]

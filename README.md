@@ -25,3 +25,12 @@ Repository: https://github.com/SRAC-Project/srac-polarion
 
 This project is independently maintained and is not affiliated with, endorsed by,
 certified by, or maintained by Siemens. Polarion is a Siemens trademark.
+
+## Existing offline demonstration
+
+The pre-existing synthetic generator is preserved: `py -3 export.py` or
+`py -3 exporter/export.py`. It uses `exporter/config.json` and writes only
+`examples/generated-*.json`; it does not contact Polarion. Its legacy
+`rest_client.py` and `soap_client.py` are placeholders, separate from the live
+`polarion_export.py` / `soap_evidence.py` workflow.
+Run its four regression tests with `py -3 -m unittest discover -s tests -v`.
