@@ -16,8 +16,9 @@ demo data. Python 3.10+; tested with Python 3.13.1. No pip dependencies.
 py -3 exporter/polarion_export.py --project drivepilot --work-item DP-313 --with-soap --token-file temp/polarion-token.txt --output exports/DP-313-run1
 ```
 
-The release is a prerelease from the PR #3 branch. It is not a merged or approved
-production release. Approval timing and signature validity remain unknown;
+The package is a local-only review candidate from the local PR #3 branch.
+No public release/tag was created, and the new changes/evidence were not pushed.
+The public PR #3 still contains the earlier pilot. No merge or approval is claimed. Approval timing and signature validity remain unknown;
 REST/SOAP snapshot consistency remains unverified. The complete distribution ZIP
 adds a release file manifest and metadata to the source tree contents.
 

@@ -1,8 +1,10 @@
 # v0.3-live-pilot
 
 Prepared **December 1, 2026** (America/Los_Angeles). Technical-review pilot;
-not a production or compliance release. The GitHub release is a prerelease
-from the PR #3 branch, not a claim that the PR has been merged or approved.
+not a production or compliance release. This is a **local-only review package**
+from the local PR #3 branch. No public tag or GitHub release was created, and
+the new source/evidence was not pushed. The existing public PR #3 remains at
+the earlier pilot. No merge or review approval is claimed.
 
 ## Included
 

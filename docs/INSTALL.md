@@ -10,10 +10,11 @@ and screenshots. It does not include or install Polarion.
   3.13.1** on Windows and Polarion **2612** in a local evaluation environment.
 - All runtime modules use the Python standard library. No pip dependencies or
   package installation are required.
-- Download `srac-polarion-v0.3-live-pilot.zip` from the
-  [GitHub release](https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot)
-  and extract it. Open PowerShell in the extracted package root containing
+- Obtain the local `srac-polarion-v0.3-live-pilot.zip` review package and
+  extract it. Open PowerShell in the extracted package root containing
   `exporter/`, `docs/`, and `samples/`.
+- This package is intentionally **local only**. No public release/tag was
+  created, and the new implementation/evidence was not pushed to PR #3.
 
 ```powershell
 py -3 --version
