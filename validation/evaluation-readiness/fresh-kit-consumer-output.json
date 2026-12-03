@@ -1,0 +1,208 @@
+{
+  "consumer": "SRAC-SPARTA Polarion evidence inspection",
+  "consumerOperation": "source_artifact_inspection_only",
+  "sourceFormatVersion": "0.3",
+  "packageCompletion": "verified",
+  "source": {
+    "system": "Polarion",
+    "instance": "http://localhost/polarion",
+    "projectId": "sracvalidation",
+    "objectId": "SRAC-511",
+    "resolvedRevision": null,
+    "title": "srac-controlled-20261202-01 response requirement v3"
+  },
+  "ordinaryApprovals": [
+    {
+      "approver": "admin",
+      "state": "approved",
+      "approvalChangeTime": null,
+      "approvalChangeSource": null,
+      "timeConfidence": "unknown",
+      "evidenceSource": "Polarion REST approvals",
+      "sourceResource": {
+        "type": "workitem_approvals",
+        "id": "sracvalidation/SRAC-511/admin",
+        "attributes": {
+          "status": "approved"
+        },
+        "relationships": {
+          "user": {
+            "data": {
+              "type": "users",
+              "id": "admin"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin"
+        }
+      }
+    }
+  ],
+  "links": [
+    {
+      "sourceArtifact": "sracvalidation/SRAC-511",
+      "targetArtifact": "sracvalidation/SRAC-509",
+      "targetProject": "sracvalidation",
+      "targetObject": "SRAC-509",
+      "targetRevision": null,
+      "role": "parent",
+      "direction": "outgoing",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+        "attributes": {
+          "role": "parent",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-509"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-511"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/parent/sracvalidation/SRAC-509"
+        }
+      },
+      "relatedArtifactAccess": {
+        "relatedArtifact": "sracvalidation/SRAC-509",
+        "status": "accessible",
+        "httpStatus": 200
+      }
+    },
+    {
+      "sourceArtifact": "sracvalidation/SRAC-511",
+      "targetArtifact": "drivepilot/DP-313",
+      "targetProject": "drivepilot",
+      "targetObject": "DP-313",
+      "targetRevision": null,
+      "role": "duplicates",
+      "direction": "outgoing",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313",
+        "attributes": {
+          "role": "duplicates",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "drivepilot/DP-313"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-511"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/duplicates/drivepilot/DP-313"
+        }
+      },
+      "relatedArtifactAccess": {
+        "relatedArtifact": "drivepilot/DP-313",
+        "status": "accessible",
+        "httpStatus": 200
+      }
+    },
+    {
+      "sourceArtifact": "sracvalidation/SRAC-510",
+      "targetArtifact": "sracvalidation/SRAC-511",
+      "targetProject": "sracvalidation",
+      "targetObject": "SRAC-511",
+      "targetRevision": null,
+      "role": "parent",
+      "direction": "incoming",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511",
+        "attributes": {
+          "role": "parent",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-510"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-511"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-510/linkedworkitems/parent/sracvalidation/SRAC-511"
+        }
+      },
+      "relatedArtifactAccess": {
+        "relatedArtifact": "sracvalidation/SRAC-510",
+        "status": "accessible",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "coverage": {
+    "evidenceScope": "Single work item, REST + SOAP history and baseline discovery",
+    "coverage": {
+      "artifactIdentity": "partial",
+      "workItems": "partial",
+      "relationships": "partial",
+      "approvalStatus": "complete",
+      "collections": "unavailable",
+      "baselines": "unavailable",
+      "approvalTiming": "unavailable",
+      "workflowSignatures": "unavailable",
+      "electronicSignatures": "unavailable",
+      "relatedArtifactAccess": "complete",
+      "signatureSupportingEvidence": "partial",
+      "comments": "complete",
+      "baselineDiscovery": "complete",
+      "historicalWorkItems": "partial",
+      "approvalHistory": "partial"
+    },
+    "notes": [
+      "REST/SOAP export; historical snapshots, raw history, and project baseline discovery supplement REST evidence. Baseline membership, collections, approval event timing, and native workflow signatures are not fully extracted.",
+      "The export is not a certification or a claim of complete project evidence.",
+      "No source revision returned; related requests cannot be pinned to the same revision.",
+      "API-observed approvals and e-sign comments are supporting evidence only. Signer authentication, signing time, signed content binding, and signature validity remain unknown.",
+      "Relationship coverage includes internal incoming/outgoing work item links only; external and OSLC links are not extracted.",
+      "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+      "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+      "History dates are repository observations, not automatically approval or signature times.",
+      "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response."
+    ]
+  },
+  "signatureValidation": {
+    "status": "unknown",
+    "signerAuthentication": "unknown",
+    "cryptographicSignatureValidity": "unknown",
+    "signingTime": null,
+    "signedContentBinding": "unknown",
+    "approvalTransitionTime": null
+  },
+  "approvalActionTime": null,
+  "missionAssertionAssociation": "not_inferred",
+  "safetyRelevanceDetermination": "not_inferred",
+  "externalSRACSchemaConformance": "not_validated",
+  "meaning": "Consumes engineering evidence as a source artifact. Does not import it as an authorized mission/safety determination or validate signatures."
+}

@@ -55,3 +55,11 @@ global atomic consistency, complete baseline membership, electronic signatures,
 and external SRAC conformance are not claimed. Test data setup writes require
 the separate `validation_tools/controlled_scenario.py --execute` command. The
 exporter remains read-only.
+
+## Limited read-only evaluation
+
+See [evaluation readiness](docs/EVALUATION_READINESS.md) and the
+[evaluator handoff](docs/EVALUATOR_GUIDE.md). New exports use completion protocol 1;
+use directory verification to establish completed packaging. Dedicated-reader live
+validation and independent-person reproduction remain pending. Distribution is
+intended to be free of charge.

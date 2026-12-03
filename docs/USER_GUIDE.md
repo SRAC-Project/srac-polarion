@@ -147,3 +147,11 @@ pilot validation tool, not an automatic production acceptance suite.
 Read [the validation summary](VALIDATION.md) and the machine-readable report in
 `validation/validation-report.json`. All five requested items were exported;
 this does not establish broader production coverage.
+
+## Limited read-only evaluation
+
+See [evaluation readiness](EVALUATION_READINESS.md) and the
+[evaluator handoff](EVALUATOR_GUIDE.md). New exports use completion protocol 1;
+use directory verification to establish completed packaging. Dedicated-reader live
+validation and independent-person reproduction remain pending. Distribution is
+intended to be free of charge.

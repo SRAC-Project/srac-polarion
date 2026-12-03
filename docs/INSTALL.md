@@ -161,3 +161,11 @@ created or edited. Review [Validation](VALIDATION.md) for the demonstrated scope
 
 Approval times and signature validity are intentionally unknown where the source
 cannot establish them. This is not an installation failure.
+
+## Limited read-only evaluation
+
+See [evaluation readiness](EVALUATION_READINESS.md) and the
+[evaluator handoff](EVALUATOR_GUIDE.md). New exports use completion protocol 1;
+use directory verification to establish completed packaging. Dedicated-reader live
+validation and independent-person reproduction remain pending. Distribution is
+intended to be free of charge.

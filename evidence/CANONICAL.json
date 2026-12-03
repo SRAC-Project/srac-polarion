@@ -43,5 +43,11 @@
     "No complete baseline membership proof",
     "No global atomic REST/SOAP snapshot claim",
     "External SRAC schema conformance unvalidated"
-  ]
+  ],
+  "evaluationReadiness": {
+    "report": "validation/evaluation-readiness/readiness-report.json",
+    "sha256": "28e71a2ca43abdb0b0cb21e16238b7306cefb667e7074bc488bbe35de4e7553c",
+    "completionProtocol": "1",
+    "status": "Pending live dedicated-reader and independent-person checks; existing canonical artifacts unchanged."
+  }
 }

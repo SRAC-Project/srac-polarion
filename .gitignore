@@ -3,3 +3,4 @@ temp/
 exports/
 __pycache__/
 *.py[cod]
+*.incomplete/

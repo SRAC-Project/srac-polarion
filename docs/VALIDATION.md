@@ -20,8 +20,8 @@ file and payload hashes in the index; its bytes have not been rewritten.
 The exploratory set predates the incoming-link mapping correction. Its original
 export bytes are preserved and labelled; it has not been rerun or relabelled as
 controlled evidence. Historical test counts below describe the original pilot.
-Current automated checks are **36 passing tests**: 29 exporter, 3 controlled
-comparison, and 4 offline. See [the controlled scenario](CONTROLLED_SCENARIO.md)
+Current automated checks are **44 passing tests**: 37 exporter, 3 controlled
+comparison, and 4 offline. The consumer repository separately has 12 passing tests. See [the controlled scenario](CONTROLLED_SCENARIO.md)
 for expected values, failure receipts, defects found, and exact scope.
 
 ## Original requested five-item cohort
@@ -77,3 +77,10 @@ See [the machine-readable report](../validation/validation-report.json),
 [release notes](../RELEASE_NOTES.md), and [screenshot provenance](SCREENSHOTS.md).
 
 After merging main, all four existing offline-generator regression tests also passed. Total automated checks: 27 live-export unit tests plus 4 offline regression tests.
+
+## Evaluation readiness follow-up
+
+See [the bounded readiness report](EVALUATION_READINESS.md). Fresh-kit and consumer
+smoke checks used administrator credentials and do not establish reader access or
+independent reproduction. Restricted-target behavior is unit tested; live reader
+verification is pending. The older counts and results above describe their original milestones.

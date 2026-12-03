@@ -81,3 +81,11 @@ Exact signing/approval action time, signature validity, complete baseline
 membership, and global atomic REST/SOAP consistency remain unproven. The original
 DP-313 canonical pilot bytes are preserved; the new controlled evidence is a
 separate artifact. See [CONTROLLED_SCENARIO.md](CONTROLLED_SCENARIO.md).
+
+## Limited read-only evaluation
+
+See [evaluation readiness](EVALUATION_READINESS.md) and the
+[evaluator handoff](EVALUATOR_GUIDE.md). New exports use completion protocol 1;
+use directory verification to establish completed packaging. Dedicated-reader live
+validation and independent-person reproduction remain pending. Distribution is
+intended to be free of charge.

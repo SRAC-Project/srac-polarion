@@ -1,0 +1,22 @@
+{
+  "evaluation": "limited_read_only_technical_pilot",
+  "distribution": "free_of_charge",
+  "freshExtractedKit": "passed_administrator_smoke_only",
+  "processInterruption": "passed",
+  "consumer": "SRAC-SPARTA CLI source-artifact inspection adapter",
+  "consumerResult": "passed_administrator_export_inspection",
+  "dedicatedReaderLiveValidation": "pending_replacement_PAT",
+  "independentEvaluatorReproduction": "pending_external_evaluator",
+  "nativeWorkflowApprovalLifecycle": "not_tested",
+  "signatureValidity": "unknown",
+  "approvalActionTime": "unknown",
+  "baselineMembership": "not_proven",
+  "atomicRESTSOAPSnapshot": "not_proven",
+  "externalSRACSchemaConformance": "not_validated",
+  "extensionsPortalListing": "not_performed",
+  "primaryAutomatedTests": 44,
+  "consumerAutomatedTests": 12,
+  "consumerReview": "https://github.com/SRAC-Project/srac-sparta/pull/2",
+  "sourcePackage": "validation/evaluation-readiness/fresh-kit-administrator-smoke",
+  "sourcePackageAccount": "administrator_smoke_only"
+}

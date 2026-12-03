@@ -10,7 +10,14 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode, urljoin, urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from signature_evidence import signature_evidence
+from package_integrity import publish_package, verify_payload
 from soap_evidence import SoapClient, retrieve_soap_evidence
+
+
+class ApiError(RuntimeError):
+    def __init__(self, status, message):
+        super().__init__(message)
+        self.status = status
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -35,10 +42,13 @@ class Client:
                 body = json.load(response)
         except HTTPError as exc:
             hints = {401: 'Check the personal access token.', 403: 'Check REST GET and project read permissions.', 404: 'Check project/work item identity.', 503: 'Enable com.siemens.polarion.rest.enabled=true, restart Polarion, and wait for startup.'}
-            raise RuntimeError(f'HTTP {exc.code}: {hints.get(exc.code, "Polarion request failed.")}') from None
+            self.responses.append({'url': url, 'retrievedAt': datetime.now(timezone.utc).isoformat(),
+                                   'httpStatus': exc.code, 'error': 'access_denied' if exc.code == 403 else
+                                   'not_found_or_not_visible' if exc.code == 404 else 'request_failed'})
+            raise ApiError(exc.code, f'HTTP {exc.code}: {hints.get(exc.code, "Polarion request failed.")}') from None
         if not isinstance(body, dict) or body.get('errors') or 'data' not in body:
             raise RuntimeError('Polarion returned an invalid or error response')
-        self.responses.append({'url': url, 'retrievedAt': datetime.now(timezone.utc).isoformat(), 'body': body})
+        self.responses.append({'url': url, 'retrievedAt': datetime.now(timezone.utc).isoformat(), 'httpStatus': 200, 'body': body})
         return body
 
     def collect(self, url):
@@ -77,7 +87,7 @@ def map_link(row, direction):
             'direction': direction, 'suspect': attrs.get('suspect'), 'sourceResource': row}
 
 
-def export(client, project, item, revision=None, soap_client=None, history_limit=10, baseline_limit=10, history_revisions=()):
+def export(client, project, item, revision=None, soap_client=None, history_limit=10, baseline_limit=10, history_revisions=(), linked_target_limit=100):
     path = f'projects/{quote(project, safe="")}/workitems/{quote(item, safe="")}'
     query = {'fields[workitems]': '@all'}
     if revision:
@@ -119,7 +129,44 @@ def export(client, project, item, revision=None, soap_client=None, history_limit
             return [], False
     outgoing, out_ok = fetch('linkedworkitems', 'linkedworkitems')
     incoming, in_ok = fetch('backlinkedworkitems', 'linkedworkitems')
+    record['relationshipEnumeration'] = {'outgoing': 'retrieved' if out_ok else 'partial_or_unavailable',
+                                         'incoming': 'retrieved' if in_ok else 'partial_or_unavailable',
+                                         'scope': 'visible_to_authenticated_principal',
+                                         'completeRelationshipSet': 'not_established'}
+
     record['links'] = [map_link(row, direction) for rows, direction in ((outgoing, 'outgoing'), (incoming, 'incoming')) for row in rows]
+    # Preserve edges even if the related artifact is inaccessible. Resolve one hop
+    # only, with a finite limit; missing visibility must never imply absent links.
+    cache = {}
+    for link in record['links']:
+        neighbour = link['sourceArtifact'] if link['direction'] == 'incoming' else link['targetArtifact']
+        access = {'relatedArtifact': neighbour, 'status': 'not_checked', 'httpStatus': None}
+        if not neighbour or '/' not in neighbour:
+            access['status'] = 'unresolved_identity'
+        elif neighbour in cache:
+            access = dict(cache[neighbour])
+        elif len(cache) >= linked_target_limit:
+            access['status'] = 'not_checked_limit'
+        else:
+            target_project, target_item = neighbour.split('/', 1)
+            params = {'fields[workitems]': 'id,title'}
+            if resolved:
+                params['revision'] = resolved
+            url = f'projects/{quote(target_project, safe="")}/workitems/{quote(target_item, safe="")}' + '?' + urlencode(params)
+            try:
+                related = client.get(url)['data']
+                access.update(status='accessible' if related.get('id') == neighbour and not related.get('meta', {}).get('errors') else 'resource_error', httpStatus=200)
+            except ApiError as exc:
+                access.update(status='access_denied' if exc.status == 403 else
+                              'not_found_or_not_visible' if exc.status == 404 else 'request_failed',
+                              httpStatus=exc.status)
+            except (OSError, RuntimeError, ValueError, KeyError) as exc:
+                access.update(status='unresolved', reason=str(exc))
+            cache[neighbour] = dict(access)
+        link['relatedArtifactAccess'] = access
+        if access['status'] != 'accessible':
+            gaps.append(f"Related artifact {neighbour}: {access['status']}; link retained and target existence/visibility not inferred.")
+    coverage['relatedArtifactAccess'] = 'unavailable' if not record['links'] else 'complete' if out_ok and in_ok and all(link['relatedArtifactAccess']['status'] == 'accessible' for link in record['links']) else 'partial'
     approvals, approval_ok = fetch('approvals', 'workitem_approvals')
     record['approvals'] = [{'approver': relation(row, 'user').get('id'),
                             'state': row.get('attributes', {}).get('status'),
@@ -179,22 +226,14 @@ def single_evidence(record, coverage, provenance, responses):
 
 
 def verify_single_evidence(bundle):
-    if hashlib.sha256(canonical(bundle['payload'])).hexdigest() != bundle['integrity']['sha256']:
-        raise ValueError('Consolidated evidence payload digest mismatch')
+    verify_payload(bundle)
 
 
 def write_outputs(directory, record, coverage, provenance, responses):
-    directory.mkdir(parents=True, exist_ok=False)
     payloads = {'evidence-record.json': record, 'coverage-report.json': coverage,
                 'provenance-report.json': provenance, 'raw-responses.json': responses,
                 'consolidated-evidence.json': single_evidence(record, coverage, provenance, responses)}
-    hashes = {}
-    for name, payload in payloads.items():
-        data = (json.dumps(payload, indent=2, ensure_ascii=False) + '\n').encode('utf-8')
-        (directory / name).write_bytes(data)
-        hashes[name] = hashlib.sha256(data).hexdigest()
-    (directory / 'sha256-manifest.json').write_text(json.dumps(hashes, indent=2) + '\n', encoding='utf-8')
-    verify_single_evidence(json.loads((directory / 'consolidated-evidence.json').read_text(encoding='utf-8')))
+    publish_package(directory, payloads)
 
 
 def main():
@@ -203,6 +242,7 @@ def main():
     parser.add_argument('--project', required=True)
     parser.add_argument('--work-item', required=True)
     parser.add_argument('--revision')
+    parser.add_argument('--linked-target-limit', type=int, default=100, help='Maximum one-hop linked-artifact access probes (default: 100)')
     parser.add_argument('--with-soap', action='store_true', help='Retrieve SOAP history, historical snapshots, and project baselines in the same run')
     parser.add_argument('--history-limit', type=int, default=10, help='Maximum historical snapshots (default: 10)')
     parser.add_argument('--baseline-limit', type=int, default=10, help='Maximum unique baseline-revision snapshots (default: 10)')
@@ -211,8 +251,8 @@ def main():
     parser.add_argument('--output', required=True, type=Path, help='New output directory; existing exports are never overwritten')
     args = parser.parse_args()
     try:
-        if args.history_limit < 0 or args.baseline_limit < 0:
-            raise ValueError('SOAP retrieval limits cannot be negative')
+        if args.history_limit < 0 or args.baseline_limit < 0 or args.linked_target_limit < 0:
+            raise ValueError('Retrieval limits cannot be negative')
         if args.history_revision and not args.with_soap:
             raise ValueError('--history-revision requires --with-soap')
         token = args.token_file.read_text(encoding='utf-8-sig').strip() if args.token_file else os.environ.get('POLARION_TOKEN', '').strip()
@@ -223,7 +263,7 @@ def main():
         client = Client(args.base_url, token)
         soap_client = SoapClient(args.base_url, token) if args.with_soap else None
         record, coverage, provenance = export(client, args.project, args.work_item, args.revision, soap_client,
-                                              args.history_limit, args.baseline_limit, args.history_revision)
+                                              args.history_limit, args.baseline_limit, args.history_revision, args.linked_target_limit)
         write_outputs(args.output, record, coverage, provenance, client.responses)
         print(f'Exported {args.project}/{args.work_item} (REST revision: {record["resolvedRevision"] or "unverified"}) to {args.output}')
         if soap_client is not None:

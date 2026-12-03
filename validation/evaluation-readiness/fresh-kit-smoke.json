@@ -1,0 +1,23 @@
+{
+  "outcome": "passed",
+  "source": "fresh extracted read-only kit",
+  "performedBy": "development agent",
+  "independentEvaluator": false,
+  "leastPrivilegeReaderRun": false,
+  "credentialAccount": "administrator smoke only",
+  "cwdOutsideDevelopmentCheckout": true,
+  "sitePackagesDisabled": true,
+  "environmentImportsDisabled": true,
+  "exportSucceeded": true,
+  "strictPackageVerification": true,
+  "actualSRACSPARTAInspection": true,
+  "sourceIdentity": {
+    "system": "Polarion",
+    "instance": "http://localhost/polarion",
+    "projectId": "sracvalidation",
+    "objectId": "SRAC-511",
+    "resolvedRevision": null,
+    "title": "srac-controlled-20261202-01 response requirement v3"
+  },
+  "externalSRACSchemaConformance": "not_validated"
+}

@@ -1,0 +1,11 @@
+{
+  "test": "Actual process termination after the first evidence component was flushed",
+  "childReachedWriteBoundary": true,
+  "childTerminated": true,
+  "finalDirectoryAbsent": true,
+  "stagingStatus": "in_progress",
+  "strictVerifierRejectedInterruptedPackage": true,
+  "successfulControlPackageVerified": true,
+  "scope": "Process interruption and rename publication; not a hardware power-loss durability guarantee.",
+  "outcome": "passed"
+}
