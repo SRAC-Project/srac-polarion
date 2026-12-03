@@ -112,8 +112,19 @@ DP-315, DP-316, DP-317** in `drivepilot`. All five integrated exports and two
 negative cases passed. Automated checks: 27 live-export unit tests plus four
 preserved offline-generator regression tests.
 
-Only revision 1 was available live; multiple-revision ordering/limits were tested
-with fixtures. This is not production-scale, cross-version, complete-baseline,
+Only revision 1 was available in the original imported demo pilot; that pilot used fixture tests for multiple-revision ordering/limits. The separate controlled scenario now exercises live revisions 9–19. This is not production-scale, cross-version, complete-baseline,
 independent multi-project, or compliance validation. See [Validation](VALIDATION.md),
 [the canonical DP-313 evidence](../evidence/DP-313-consolidated-evidence.json),
 and [the machine-readable cohort report](../validation/validation-report.json).
+
+## Controlled evaluation addendum
+
+The original demo sets remain separately scoped. The December 2 controlled
+scenario validates title, description, ordinary approvals, and directed internal
+links across explicitly requested revisions 9â€“19. Normalized incoming links use
+the incoming neighbour as source and the queried work item as target. Historical
+SOAP snapshots now request description and derived incoming links. An incoming
+link's target revision remains null when the endpoint does not establish it.
+Comparison equality is field-scoped and is not an atomic repository snapshot.
+See [the controlled record](CONTROLLED_SCENARIO.md) and
+[canonical review index](../evidence/CANONICAL.json).

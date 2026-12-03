@@ -1,0 +1,28 @@
+{
+  "sourceInstance": "http://localhost/polarion",
+  "projectId": "sracvalidation",
+  "resolvedRevision": "19",
+  "extractionTime": "2026-12-03T00:53:23.411063+00:00",
+  "sourceSystem": "Polarion",
+  "artifact": "SRAC-511",
+  "retrievalMethod": "REST + SOAP",
+  "requestedRevision": "19",
+  "revisionConsistency": "pinned",
+  "soapAuthentication": "success",
+  "soapStartedAt": "2026-12-03T00:53:23.612263+00:00",
+  "soapFinishedAt": "2026-12-03T00:53:25.237833+00:00",
+  "soapHistoricalRevisions": [
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+  ],
+  "crossProtocolSnapshotConsistency": "unverified"
+}

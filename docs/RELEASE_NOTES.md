@@ -63,3 +63,21 @@ This project is independently maintained and is not affiliated with, endorsed,
 certified, or maintained by Siemens. Polarion is a Siemens trademark.
 
 Four upstream offline-generator regression tests also passed after merging main (31 tests total: 27 live-export tests plus 4 offline tests).
+
+## December 2 controlled-scenario follow-up (consolidated format stays 0.3)
+
+- Created dedicated sracvalidation fixtures with predeclared expected results.
+- Compared 11 explicit revisions for content, ordinary approval state, and
+  directed links, including incoming and cross-project relationships.
+- Corrected reversed normalized incoming-link endpoints; requested historical
+  descriptions and derived links explicitly in SOAP snapshots.
+- Preserved the failed approval-create receipt and documented the separate
+  user-creation/status-update recovery.
+- Linked the five-item primary, three-project exploratory, and controlled sets
+  separately and identified canonical format 0.3 by hashes.
+- Current tests: 29 exporter + 3 controlled comparison + 4 offline = 36 passed.
+
+Exact signing/approval action time, signature validity, complete baseline
+membership, and global atomic REST/SOAP consistency remain unproven. The original
+DP-313 canonical pilot bytes are preserved; the new controlled evidence is a
+separate artifact. See [CONTROLLED_SCENARIO.md](CONTROLLED_SCENARIO.md).

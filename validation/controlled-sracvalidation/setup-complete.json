@@ -1,0 +1,10 @@
+{
+  "finishedAt": "2026-12-03T00:51:27.047679+00:00",
+  "items": {
+    "outgoingTarget": "SRAC-509",
+    "incomingSource": "SRAC-510",
+    "subject": "SRAC-511"
+  },
+  "checkpointCount": 8,
+  "journalHead": "9029c8160b9b04b5b31f99783d5b7a9adc4d2f900710b86ff45ca743eed3945d"
+}

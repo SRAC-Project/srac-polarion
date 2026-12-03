@@ -66,10 +66,14 @@ def relation(row, name):
 def map_link(row, direction):
     attrs = row.get('attributes', {})
     source, target = relation(row, 'sourceWorkItem'), relation(row, 'workItem')
+    # Backlink resources anchor sourceWorkItem at the queried item and workItem
+    # at its incoming neighbour. Normalize actual edge direction explicitly.
+    if direction == 'incoming':
+        source, target = target, source
     project, _, item = target.get('id', '').partition('/')
     return {'sourceArtifact': source.get('id'), 'targetArtifact': target.get('id'),
             'targetProject': project or None, 'targetObject': item or None,
-            'targetRevision': attrs.get('revision'), 'role': attrs.get('role'),
+            'targetRevision': attrs.get('revision') if direction == 'outgoing' else None, 'role': attrs.get('role'),
             'direction': direction, 'suspect': attrs.get('suspect'), 'sourceResource': row}
 
 

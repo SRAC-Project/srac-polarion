@@ -1,0 +1,453 @@
+{
+  "sourceInstance": "http://localhost/polarion",
+  "projectId": "elibrary",
+  "objectId": "EL-1",
+  "objectType": "testcase",
+  "resolvedRevision": null,
+  "extractionTime": "2026-12-02T04:16:46.663228+00:00",
+  "title": "Test: user name must contain at least 8 characters",
+  "status": "active",
+  "description": null,
+  "sourceAttributes": {
+    "id": "EL-1",
+    "type": "testcase",
+    "title": "Test: user name must contain at least 8 characters",
+    "severity": "basic",
+    "priority": "50.0",
+    "status": "active",
+    "created": "2012-02-01T17:04:43.995Z",
+    "updated": "2026-12-02T00:57:34.180Z",
+    "testType": "manual"
+  },
+  "sourceRelationships": {
+    "project": {
+      "data": {
+        "type": "projects",
+        "id": "elibrary"
+      },
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/project"
+      }
+    },
+    "comments": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/comments",
+        "related": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/comments"
+      }
+    },
+    "attachments": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/attachments",
+        "related": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/attachments"
+      }
+    },
+    "plannedIn": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/plannedIn"
+      }
+    },
+    "categories": {
+      "data": [
+        {
+          "type": "categories",
+          "id": "elibrary/security"
+        }
+      ],
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/categories"
+      }
+    },
+    "author": {
+      "data": {
+        "type": "users",
+        "id": "rProject"
+      },
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/author"
+      }
+    },
+    "assignee": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/assignee"
+      }
+    },
+    "watches": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/watches"
+      }
+    },
+    "linkedWorkItems": {
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "elibrary/EL-1/verifies/elibrary/EL-150"
+        }
+      ],
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/linkedWorkItems",
+        "related": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/linkedworkitems"
+      }
+    },
+    "module": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/module"
+      }
+    },
+    "backlinkedWorkItems": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/backlinkedWorkItems"
+      }
+    },
+    "externallyLinkedWorkItems": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/externallyLinkedWorkItems"
+      }
+    },
+    "linkedOslcResources": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/linkedOslcResources"
+      }
+    },
+    "workRecords": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/workRecords"
+      }
+    },
+    "votes": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/votes"
+      }
+    },
+    "linkedRevisions": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/linkedRevisions"
+      }
+    },
+    "approvals": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/approvals"
+      }
+    },
+    "testSteps": {
+      "data": [
+        {
+          "type": "teststeps",
+          "id": "elibrary/EL-1/1"
+        },
+        {
+          "type": "teststeps",
+          "id": "elibrary/EL-1/2"
+        },
+        {
+          "type": "teststeps",
+          "id": "elibrary/EL-1/3"
+        }
+      ],
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/relationships/testSteps"
+      }
+    }
+  },
+  "links": [
+    {
+      "sourceArtifact": "elibrary/EL-1",
+      "targetArtifact": "elibrary/EL-150",
+      "targetProject": "elibrary",
+      "targetObject": "EL-150",
+      "targetRevision": null,
+      "role": "verifies",
+      "direction": "outgoing",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "elibrary/EL-1/verifies/elibrary/EL-150",
+        "attributes": {
+          "role": "verifies",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "elibrary/EL-150"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "elibrary/EL-1"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/elibrary/workitems/EL-1/linkedworkitems/verifies/elibrary/EL-150"
+        }
+      }
+    }
+  ],
+  "approvals": [],
+  "comments": [],
+  "signatureEvidence": {
+    "extractionStatus": "complete_for_queried_resources",
+    "verificationMeaning": "Verified observations are fields returned by the authenticated Polarion API. They do not verify signer authentication, signing time, or signature validity.",
+    "workItem": "elibrary/EL-1",
+    "retrievedAt": "2026-12-02T04:16:46.663228+00:00",
+    "approvalRetrieval": "success",
+    "commentRetrieval": "success",
+    "approvalRecords": [],
+    "eSignComments": [],
+    "correlations": [],
+    "workflowSignatureExtraction": {
+      "status": "unsupported_for_work_item_in_installed_sdk",
+      "basis": "Installed IWorkflowObject.getWorkflowSignatures() documentation identifies IWorkItem as unsupported; installed REST/SOAP interfaces expose no dedicated signature retrieval operation.",
+      "workflowTransition": null,
+      "signedRevision": null
+    },
+    "signatureValidation": {
+      "status": "unknown",
+      "signerAuthentication": "unknown",
+      "cryptographicSignatureValidity": "unknown",
+      "signingTime": null,
+      "signedContentBinding": "unknown",
+      "approvalTransitionTime": null
+    },
+    "limitations": [
+      "Comment matching is heuristic; title/body text is a source claim, not proof of an electronic signature.",
+      "A comment author is not automatically a verified signer; equal author and approver IDs establish only an identifier match.",
+      "Comment creation time is preserved as source metadata and is not substituted for signing or approval time.",
+      "Current API responses may include imported demo records and do not reconstruct the original signing audit trail.",
+      "Complete extraction refers to the returned approval/comment pages under the token user visibility, not complete signature evidence."
+    ],
+    "eSignCommentDiscovery": "none_returned"
+  },
+  "soapEvidence": {
+    "status": "retrieved",
+    "projectId": "elibrary",
+    "objectId": "EL-1",
+    "startedAt": "2026-12-02T04:16:46.789910+00:00",
+    "authentication": "success",
+    "historyAvailable": true,
+    "history": [
+      {
+        "creation": "true",
+        "date": "2026-12-02T00:57:34.180Z",
+        "diffs": null,
+        "empty": "true",
+        "invalid": "false",
+        "revision": "1",
+        "user": "admin"
+      }
+    ],
+    "availableRevisions": [
+      "1"
+    ],
+    "historicalWorkItems": [
+      {
+        "revision": "1",
+        "status": "retrieved",
+        "workItems": [
+          {
+            "@uri": "subterra:data-service:objects:/default/elibrary${WorkItem}EL-1%1",
+            "@unresolvable": "false",
+            "approvals": null,
+            "id": "EL-1",
+            "linkedWorkItems": {
+              "LinkedWorkItem": {
+                "role": {
+                  "id": "verifies"
+                },
+                "suspect": "false",
+                "workItemURI": "subterra:data-service:objects:/default/elibrary${WorkItem}EL-150%1"
+              }
+            },
+            "status": {
+              "id": "active"
+            },
+            "title": "Test: user name must contain at least 8 characters"
+          }
+        ]
+      }
+    ],
+    "baselines": [],
+    "baselineSnapshots": [],
+    "revisionMetadata": [
+      {
+        "@uri": "subterra:data-service:objects:/default/${Revision}1",
+        "@unresolvable": "false",
+        "@type": "ns1:Revision",
+        "author": "admin",
+        "created": "2026-12-02T00:57:34.180Z",
+        "internalCommit": "false",
+        "linkedWorkItemURIs": null,
+        "message": "Polarion commit: Importing Polarion demo data",
+        "name": "1",
+        "repositoryName": "default"
+      }
+    ],
+    "approvalTiming": {
+      "status": "unknown",
+      "timestamp": null,
+      "reason": "History is preserved as evidence; approval event timing is not inferred."
+    },
+    "errors": [],
+    "checks": {
+      "getWorkItemById": "success",
+      "isHistoryAvailable": "success",
+      "generateHistory": "success",
+      "getRevisions": "success",
+      "queryWorkItemsInRevision": "success",
+      "queryBaselines": "success",
+      "getRevision": "success"
+    },
+    "limits": {
+      "historicalSnapshots": 10,
+      "baselineSnapshots": 10
+    },
+    "limitations": [
+      "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+      "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+      "History dates are repository observations, not automatically approval or signature times.",
+      "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response."
+    ],
+    "workItemUri": "subterra:data-service:objects:/default/elibrary${WorkItem}EL-1",
+    "historicalSnapshotsTruncated": false,
+    "baselineSnapshotsTruncated": false,
+    "finishedAt": "2026-12-02T04:16:47.113905+00:00",
+    "sourceResponses": [
+      {
+        "service": "TrackerWebService",
+        "method": "getWorkItemById",
+        "parameters": [
+          [
+            "projectId",
+            "elibrary"
+          ],
+          [
+            "workitemId",
+            "EL-1"
+          ]
+        ],
+        "retrievedAt": "2026-12-02T04:16:46.883167+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns3=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns4=\"http://ws.polarion.com/ProjectWebService-types\" xmlns:ns5=\"http://ws.polarion.com/types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getWorkItemByIdResponse><ns1:getWorkItemByIdReturn uri=\"subterra:data-service:objects:/default/elibrary${WorkItem}EL-1\" unresolvable=\"false\" xsi:type=\"ns3:WorkItem\"><ns3:approvals /><ns3:assignee /><ns3:attachments /><ns3:author uri=\"subterra:data-service:objects:/default/${User}rProject\" unresolvable=\"false\"><ns4:description><ns5:type>text/plain</ns5:type><ns5:content /><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:email /><ns4:id>rProject</ns4:id><ns4:name>Rea Project</ns4:name><ns4:voteURIs><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-7</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-8</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-10</ns5:SubterraURI></ns4:voteURIs><ns4:watcheURIs /></ns3:author><ns3:categories><ns3:Category uri=\"subterra:data-service:objects:/default/elibrary${Category}security\" unresolvable=\"false\"><ns3:id>security</ns3:id><ns3:name>Security</ns3:name></ns3:Category></ns3:categories><ns3:comments /><ns3:created>2012-02-01T17:04:43.995Z</ns3:created><ns3:externallyLinkedWorkItems /><ns3:hyperlinks /><ns3:id>EL-1</ns3:id><ns3:linkedOslcResources /><ns3:linkedRevisions /><ns3:linkedRevisionsDerived /><ns3:linkedWorkItems><ns3:LinkedWorkItem><ns3:role><ns3:id>verifies</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-150</ns3:workItemURI></ns3:LinkedWorkItem></ns3:linkedWorkItems><ns3:linkedWorkItemsDerived /><ns3:location>default:/Demo Projects/elibrary/.polarion/tracker/workitems/00-99/EL-1/workitem.xml</ns3:location><ns3:plannedInURIs /><ns3:planningConstraints /><ns3:previousStatus><ns3:id>draft</ns3:id></ns3:previousStatus><ns3:priority><ns3:id>50.0</ns3:id></ns3:priority><ns3:project uri=\"subterra:data-service:objects:/default/elibrary${Project}elibrary\" unresolvable=\"false\"><ns4:active>true</ns4:active><ns4:color>#8E9D23</ns4:color><ns4:description><ns5:type>text/plain</ns5:type><ns5:content>This model project demonstrates how an actual software project might be set up using the 'Agile Software Project' template.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:icon>/polarion/icons/default/topicIcons/App_985-demo-elibrary.svg</ns4:icon><ns4:id>elibrary</ns4:id><ns4:lead uri=\"subterra:data-service:objects:/default/${User}rProject\" unresolvable=\"false\"><ns4:description><ns5:type>text/plain</ns5:type><ns5:content /><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:email /><ns4:id>rProject</ns4:id><ns4:name>Rea Project</ns4:name><ns4:voteURIs><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-7</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-8</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-10</ns5:SubterraURI></ns4:voteURIs><ns4:watcheURIs /></ns4:lead><ns4:location>default:/Demo Projects/elibrary/.polarion/polarion-project.xml</ns4:location><ns4:name>E-Library</ns4:name><ns4:projectGroupURI>subterra:data-service:objects:/default/--Demo Projects${ProjectGroup}Group</ns4:projectGroupURI><ns4:start>2016-10-01</ns4:start><ns4:trackerPrefix>EL</ns4:trackerPrefix></ns3:project><ns3:severity><ns3:id>basic</ns3:id></ns3:severity><ns3:status><ns3:id>active</ns3:id></ns3:status><ns3:title>Test: user name must contain at least 8 characters</ns3:title><ns3:type><ns3:id>testcase</ns3:id></ns3:type><ns3:updated>2026-12-02T00:57:34.180Z</ns3:updated><ns3:workRecords /><ns3:customFields><ns3:Custom><ns3:key>testType</ns3:key><ns3:value xsi:type=\"ns3:EnumOptionId\"><ns3:id xsi:type=\"xsd:string\">manual</ns3:id></ns3:value></ns3:Custom></ns3:customFields></ns1:getWorkItemByIdReturn></ns1:getWorkItemByIdResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "isHistoryAvailable",
+        "parameters": [],
+        "retrievedAt": "2026-12-02T04:16:46.915064+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:isHistoryAvailableResponse><ns1:isHistoryAvailableReturn>true</ns1:isHistoryAvailableReturn></ns1:isHistoryAvailableResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "generateHistory",
+        "parameters": [
+          [
+            "workitemURI",
+            "subterra:data-service:objects:/default/elibrary${WorkItem}EL-1"
+          ],
+          [
+            "ignoredFields",
+            null
+          ],
+          [
+            "fieldOrder",
+            null
+          ]
+        ],
+        "retrievedAt": "2026-12-02T04:16:46.952324+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\"><ns1:generateHistoryResponse><ns1:generateHistoryReturn><ns2:creation>true</ns2:creation><ns2:date>2026-12-02T00:57:34.180Z</ns2:date><ns2:diffs /><ns2:empty>true</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>1</ns2:revision><ns2:user>admin</ns2:user></ns1:generateHistoryReturn></ns1:generateHistoryResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "getRevisions",
+        "parameters": [
+          [
+            "in0",
+            "subterra:data-service:objects:/default/elibrary${WorkItem}EL-1"
+          ]
+        ],
+        "retrievedAt": "2026-12-02T04:16:46.987182+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:getRevisionsResponse><ns1:getRevisionsReturn>1</ns1:getRevisionsReturn></ns1:getRevisionsResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "queryWorkItemsInRevision",
+        "parameters": [
+          [
+            "query",
+            "project.id:\"elibrary\" AND id:\"EL-1\""
+          ],
+          [
+            "sort",
+            "id"
+          ],
+          [
+            "revision",
+            "1"
+          ],
+          [
+            "fields",
+            "id"
+          ],
+          [
+            "fields",
+            "title"
+          ],
+          [
+            "fields",
+            "status"
+          ],
+          [
+            "fields",
+            "approvals"
+          ],
+          [
+            "fields",
+            "linkedWorkItems"
+          ]
+        ],
+        "retrievedAt": "2026-12-02T04:16:47.025215+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\"><ns1:queryWorkItemsInRevisionResponse><ns1:queryWorkItemsInRevisionReturn uri=\"subterra:data-service:objects:/default/elibrary${WorkItem}EL-1%1\" unresolvable=\"false\"><ns2:approvals /><ns2:id>EL-1</ns2:id><ns2:linkedWorkItems><ns2:LinkedWorkItem><ns2:role><ns2:id>verifies</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-150%1</ns2:workItemURI></ns2:LinkedWorkItem></ns2:linkedWorkItems><ns2:status><ns2:id>active</ns2:id></ns2:status><ns2:title>Test: user name must contain at least 8 characters</ns2:title></ns1:queryWorkItemsInRevisionReturn></ns1:queryWorkItemsInRevisionResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "queryBaselines",
+        "parameters": [
+          [
+            "query",
+            "project.id:\"elibrary\""
+          ],
+          [
+            "sort",
+            "id"
+          ]
+        ],
+        "retrievedAt": "2026-12-02T04:16:47.052107+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:queryBaselinesResponse /></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "getRevision",
+        "parameters": [
+          [
+            "repositoryName",
+            "default"
+          ],
+          [
+            "revisionId",
+            "1"
+          ]
+        ],
+        "retrievedAt": "2026-12-02T04:16:47.092082+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns3=\"http://ws.polarion.com/types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getRevisionResponse><ns1:getRevisionReturn uri=\"subterra:data-service:objects:/default/${Revision}1\" unresolvable=\"false\" xsi:type=\"ns1:Revision\"><ns3:author>admin</ns3:author><ns3:created>2026-12-02T00:57:34.180Z</ns3:created><ns3:internalCommit>false</ns3:internalCommit><ns3:linkedWorkItemURIs /><ns3:message>Polarion commit: Importing Polarion demo data</ns3:message><ns3:name>1</ns3:name><ns3:repositoryName>default</ns3:repositoryName></ns1:getRevisionReturn></ns1:getRevisionResponse></ns0:Body>"
+      }
+    ]
+  }
+}

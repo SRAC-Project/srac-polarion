@@ -1,9 +1,30 @@
-# Release validation — v0.3-live-pilot
+# Release validation â€” v0.3-live-pilot
 
 Fresh authenticated read-only REST/SOAP validation on local Polarion 2612 demo
 data, observed at **2026-12-02T04:40:02.255151+00:00**. Python 3.13.1 on Windows.
 
-## Requested five-item cohort
+## Review datasets and canonical format
+
+Use [evidence/CANONICAL.json](../evidence/CANONICAL.json) as the current review
+package index. Consolidated format **0.3** is canonical. The reviewer-reported
+emailed format 0.2 attachment is superseded for this PR and must not be mixed
+with current evidence. The stable DP-313 pilot file is identified by its exact
+file and payload hashes in the index; its bytes have not been rewritten.
+
+| Dataset | Scope | Results |
+| --- | --- | --- |
+| [Five-item primary pilot](../validation/validation-report.json) | DP-313–DP-317; one Drive Pilot demo project | Five cases, revision 1 only; original release milestone |
+| [Three-project exploratory](../validation/three-project-exploratory/validation-report.json) | Six earlier cases across drivepilot, elibrary, library | Separate overlapping validation set; not counted as five items across three projects |
+| [Controlled sracvalidation](../validation/controlled-sracvalidation/comparison-report.json) | SRAC-511 plus new SRAC-509/SRAC-510 fixtures and a cross-project target | Eight checkpoints and 11 revision-specific REST/SOAP comparisons passed with explicit gaps |
+
+The exploratory set predates the incoming-link mapping correction. Its original
+export bytes are preserved and labelled; it has not been rerun or relabelled as
+controlled evidence. Historical test counts below describe the original pilot.
+Current automated checks are **36 passing tests**: 29 exporter, 3 controlled
+comparison, and 4 offline. See [the controlled scenario](CONTROLLED_SCENARIO.md)
+for expected values, failure receipts, defects found, and exact scope.
+
+## Original requested five-item cohort
 
 | Work item | Source status | Approvals | E-sign comments | SOAP revision | Project baselines | Validation |
 | --- | --- | --- | --- | --- | --- | --- |

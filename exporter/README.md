@@ -120,8 +120,7 @@ It reads DP-313 through DP-317 in drivepilot by default and checks
 not-found and invalid-revision behavior. It expects the bundled demo data and
 defaults to localhost and `temp/polarion-token.txt`; `--base-url` and `--token-file`
 override these. It writes `validation-report.json` alongside evidence files.
-Live data currently exposes revision 1 only; multi-revision behavior is covered
-by synthetic tests, not a production repository.
+The original imported demo validation exposed revision 1 only. A separate controlled scenario now compares live revisions 9–19; see ../docs/CONTROLLED_SCENARIO.md. Production behavior is not validated.
 
 `build_dp313_evidence.py` remains an offline legacy pilot builder. It is not
 required for the integrated workflow. Earlier repository examples are

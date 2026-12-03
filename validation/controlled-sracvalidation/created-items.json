@@ -1,0 +1,10 @@
+{
+  "scenarioId": "srac-controlled-20261202-01",
+  "projectId": "sracvalidation",
+  "items": {
+    "outgoingTarget": "SRAC-509",
+    "incomingSource": "SRAC-510",
+    "subject": "SRAC-511"
+  },
+  "createdAt": "2026-12-03T00:50:04.198275+00:00"
+}

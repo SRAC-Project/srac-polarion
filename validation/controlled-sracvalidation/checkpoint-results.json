@@ -1,0 +1,205 @@
+[
+  {
+    "checkpoint": "01-created",
+    "expected": {
+      "name": "01-created",
+      "title": "srac-controlled-20261202-01 response requirement v1",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 500 ms.",
+      "approval": null
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "02-content-v2",
+    "expected": {
+      "name": "02-content-v2",
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+      "approval": null
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "03-approval-waiting",
+    "expected": {
+      "name": "03-approval-waiting",
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+      "approval": "waiting"
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "04-approved",
+    "expected": {
+      "name": "04-approved",
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+      "approval": "approved"
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "05-content-v3",
+    "expected": {
+      "name": "05-content-v3",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "approved"
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "06-approval-reset",
+    "expected": {
+      "name": "06-approval-reset",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "waiting"
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "07-reapproved",
+    "expected": {
+      "name": "07-reapproved",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "approved"
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  },
+  {
+    "checkpoint": "08-links",
+    "expected": {
+      "name": "08-links",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "approved"
+    },
+    "checks": {
+      "identity": true,
+      "title": true,
+      "description": true,
+      "approvalState": true,
+      "unknownSignatureValidityPreserved": true
+    },
+    "observedRevisions": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19"
+    ],
+    "soapErrors": [],
+    "outcome": "passed"
+  }
+]

@@ -3,6 +3,15 @@
 These are read-only API observations from local Polarion 2612 **demo data**.
 No PATs, cookies, or SOAP session headers are included.
 
+**Current canonical review index:** [CANONICAL.json](CANONICAL.json). Consolidated
+format **0.3** is current; the older emailed format 0.2 is not the review source.
+The unchanged DP-313 pilot artifact and the controlled-run export have separate
+identities and hashes.
+
+- [Controlled SRAC-511 scenario](../docs/CONTROLLED_SCENARIO.md) and
+  [comparison results](../validation/controlled-sracvalidation/comparison-report.json).
+- [Separate three-project exploratory report](../validation/three-project-exploratory/validation-report.json).
+
 - [DP-313 consolidated evidence](DP-313-consolidated-evidence.json): the canonical
   single-file example; byte-identical to the sample and DP-313 validation export.
 - [File hash](sha256-manifest.json): SHA-256 of that file. The JSON also contains
@@ -22,8 +31,7 @@ No PATs, cookies, or SOAP session headers are included.
   [release notes](../docs/RELEASE_NOTES.md).
 
 Workflow-signature validity, signer authentication, signing/approval event times,
-and REST/SOAP snapshot consistency are not established. Live history exposed
-revision 1 only, reflecting demo import activity. Baseline discovery and
+and REST/SOAP snapshot consistency are not established. The original demo pilot exposed revision 1 only; the controlled scenario separately compares revisions 9–19. Baseline discovery and
 base-revision snapshots do not prove full baseline membership. Existing
 `examples/` files are synthetic/reference demonstrations; they are distinct
 from the live demo-data evidence linked here.

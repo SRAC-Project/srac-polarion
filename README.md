@@ -1,4 +1,4 @@
-# SRAC Polarion Exporter — v0.3-live-pilot
+# SRAC Polarion Exporter â€” v0.3-live-pilot
 
 Read-only REST/SOAP evidence extraction from an existing Polarion server.
 Technical-review pilot validated on DP-313 through DP-317 in local Polarion 2612
@@ -10,7 +10,8 @@ demo data. Python 3.10+; tested with Python 3.13.1. No pip dependencies.
 - [Five-item Validation](docs/VALIDATION.md)
 - [DP-313 consolidated evidence](evidence/DP-313-consolidated-evidence.json)
 - [Live extraction contract v0.1](docs/live-contract-v0.1.md)
-- [Evidence index](evidence/README.md)
+- [Evidence index and canonical format](evidence/CANONICAL.json)
+- [Controlled multi-revision validation](docs/CONTROLLED_SCENARIO.md)
 - [Screenshots and their provenance](docs/SCREENSHOTS.md)
 - [Exporter options](exporter/README.md)
 
@@ -38,3 +39,19 @@ The pre-existing synthetic generator is preserved: `py -3 export.py` or
 `rest_client.py` and `soap_client.py` are placeholders, separate from the live
 `polarion_export.py` / `soap_evidence.py` workflow.
 Run its four regression tests with `py -3 -m unittest discover -s tests -v`.
+
+## Controlled follow-up and review identity
+
+The original five-item pilot, earlier six-item/three-project exploration, and
+controlled `sracvalidation` scenario are separate datasets. See
+[the validation summary](docs/VALIDATION.md). Canonical consolidated format is
+**0.3**, identified by file hashes in [CANONICAL.json](evidence/CANONICAL.json);
+an older format 0.2 emailed attachment is not canonical for this PR.
+
+The controlled test demonstrates content changes, approval/reset/reapproval,
+and directed incoming/outgoing/cross-project links, with 11 same-revision
+comparisons over revisions 9–19. Equality applies only to compared fields;
+global atomic consistency, complete baseline membership, electronic signatures,
+and external SRAC conformance are not claimed. Test data setup writes require
+the separate `validation_tools/controlled_scenario.py --execute` command. The
+exporter remains read-only.

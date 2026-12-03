@@ -1,0 +1,311 @@
+[
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29?fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-02T04:16:47.581218+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29?fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "library/SysRS-29",
+        "attributes": {
+          "id": "SysRS-29",
+          "outlineNumber": "3.2-1",
+          "type": "requirement",
+          "title": "Function X",
+          "description": {
+            "type": "text/html",
+            "value": "<span class=\"Apple-style-span\" style=\"font-style: italic;\">Describe the intent of the function.</span>"
+          },
+          "severity": "should_have",
+          "priority": "25.0",
+          "status": "draft",
+          "created": "2008-10-01T10:02:48.176Z",
+          "updated": "2026-12-02T00:57:34.180Z"
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "library"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/project"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/comments",
+              "related": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/comments"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/attachments",
+              "related": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/attachments"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/plannedIn"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/categories"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/author"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/assignee"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/watches"
+            }
+          },
+          "linkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "library/SysRS-29/parent/library/WI-298"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/linkedWorkItems",
+              "related": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/linkedworkitems"
+            }
+          },
+          "module": {
+            "data": {
+              "type": "documents",
+              "id": "library/_default/System Requirements Specification"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/module"
+            }
+          },
+          "backlinkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "library/SysRS-30/parent/library/SysRS-29"
+              },
+              {
+                "type": "linkedworkitems",
+                "id": "library/SysRS-31/parent/library/SysRS-29"
+              },
+              {
+                "type": "linkedworkitems",
+                "id": "library/SysRS-32/parent/library/SysRS-29"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/backlinkedWorkItems"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/externallyLinkedWorkItems"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/linkedOslcResources"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/workRecords"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/votes"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/linkedRevisions"
+            }
+          },
+          "approvals": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/approvals"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/relationships/testSteps"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29",
+          "portal": "http://localhost/polarion/redirect/project/library/workitem?id=SysRS-29"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:47.622437+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "library/SysRS-29/parent/library/WI-298",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/WI-298"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-29"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/linkedworkitems/parent/library/WI-298"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:47.669889+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "library/SysRS-30/parent/library/SysRS-29",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-30"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-29"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-30/linkedworkitems/parent/library/SysRS-29"
+          }
+        },
+        {
+          "type": "linkedworkitems",
+          "id": "library/SysRS-31/parent/library/SysRS-29",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-31"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-29"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-31/linkedworkitems/parent/library/SysRS-29"
+          }
+        },
+        {
+          "type": "linkedworkitems",
+          "id": "library/SysRS-32/parent/library/SysRS-29",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-32"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/SysRS-29"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-32/linkedworkitems/parent/library/SysRS-29"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:47.697550+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:47.730942+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/SysRS-29/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": []
+    }
+  }
+]

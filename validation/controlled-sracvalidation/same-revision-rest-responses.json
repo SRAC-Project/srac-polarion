@@ -1,0 +1,2425 @@
+[
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=9&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:30.095128+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=9&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "9",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v1",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 500 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:50:03.162Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "9"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=9"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=9",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=9"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=9",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=9"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=9"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=9"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "9"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=9"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=9"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=9"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=9"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=9",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=9"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=9"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=9"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=9"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=9"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=9"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=9"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=9"
+            }
+          },
+          "approvals": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=9"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=9"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=9",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=9"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=9&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.129230+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=9&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=9",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=9"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=9&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.161589+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=9&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=9",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=9"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=9&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.229096+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=9&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=9",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=9"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=10&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:30.278129+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=10&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "10",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v2",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 400 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:50:06.172Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "10"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=10"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=10",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=10"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=10",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=10"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=10"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=10"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "10"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=10"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=10"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=10"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=10"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=10",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=10"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=10"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=10"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=10"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=10"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=10"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=10"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=10"
+            }
+          },
+          "approvals": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=10"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=10"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=10",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=10"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=10&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.290937+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=10&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=10",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=10"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=10&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.304275+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=10&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=10",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=10"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=10&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.339689+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=10&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=10",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=10"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=11&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:30.430012+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=11&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "11",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v2",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 400 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:50:57.094Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "11"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=11"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=11",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=11"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=11",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=11"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=11"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=11"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "11"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=11"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=11"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=11"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=11"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=11",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=11"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=11"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=11"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=11"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=11"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=11"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=11"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=11"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=11"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=11"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=11",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=11"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=11&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.461049+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=11&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=11",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=11"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "11",
+          "attributes": {
+            "status": "waiting"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "11"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=11"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=11&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.488205+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=11&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=11",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=11"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=11&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.521004+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=11&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=11",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=11"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=12&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:30.574425+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=12&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "12",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v2",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 400 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:50:58.402Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "12"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=12"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=12",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=12"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=12",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=12"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=12"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=12"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "12"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=12"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=12"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=12"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=12"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=12",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=12"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=12"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=12"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=12"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=12"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=12"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=12"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=12"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=12"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=12"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=12",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=12"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=12&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.588982+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=12&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=12",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=12"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "12",
+          "attributes": {
+            "status": "waiting"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "12"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=12"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=12&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.617022+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=12&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=12",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=12"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=12&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.668836+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=12&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=12",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=12"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=13&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:30.731421+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=13&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "13",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v2",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 400 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:01.340Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "13"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=13"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=13",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=13"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=13",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=13"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=13"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=13"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "13"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=13"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=13"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=13"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=13"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=13",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=13"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=13"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=13"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=13"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=13"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=13"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=13"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=13"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=13"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=13"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=13",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=13"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=13&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.755676+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=13&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=13",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=13"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "13",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "13"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=13"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=13&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.787922+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=13&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=13",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=13"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=13&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.842599+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=13&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=13",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=13"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=14&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:30.901758+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=14&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "14",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v3",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:04.899Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "14"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=14"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=14",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=14"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=14",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=14"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=14"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=14"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "14"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=14"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=14"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=14"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=14"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=14",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=14"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=14"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=14"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=14"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=14"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=14"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=14"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=14"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=14"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=14"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=14",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=14"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=14&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.931014+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=14&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=14",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=14"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "14",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "14"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=14"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=14&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:30.960809+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=14&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=14",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=14"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=14&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.007374+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=14&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=14",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=14"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=15&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:31.067384+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=15&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "15",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v3",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:08.738Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "15"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=15"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=15",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=15"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=15",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=15"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=15"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=15"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "15"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=15"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=15"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=15"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=15"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=15",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=15"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=15"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=15"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=15"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=15"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=15"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=15"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=15"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=15"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=15"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=15",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=15"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=15&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.101678+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=15&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=15",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=15"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "15",
+          "attributes": {
+            "status": "waiting"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "15"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=15"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=15&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.115191+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=15&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=15",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=15"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=15&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.165716+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=15&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=15",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=15"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=16&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:31.234863+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=16&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "16",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v3",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:13.455Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "16"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=16"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=16",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=16"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=16",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=16"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=16"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=16"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "16"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=16"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=16"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=16"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=16"
+            }
+          },
+          "linkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=16",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=16"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=16"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=16"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=16"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=16"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=16"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=16"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=16"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=16"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=16"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=16",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=16"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=16&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.261679+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=16&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=16",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=16"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "16",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "16"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=16"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=16&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.293140+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=16&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=16",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=16"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=16&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.346286+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=16&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=16",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=16"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=17&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:31.417165+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=17&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "17",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v3",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:18.598Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "17"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=17"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=17",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=17"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=17",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=17"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=17"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=17"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "17"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=17"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=17"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=17"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=17"
+            }
+          },
+          "linkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+                "revision": "17"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=17",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=17"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=17"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=17"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=17"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=17"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=17"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=17"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=17"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=17"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=17"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=17",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=17"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=17&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.429870+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=17&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=17",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=17"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "17",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "17"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=17"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=17&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.469854+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=17&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=17",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=17"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+          "revision": "17",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-509",
+                "revision": "17"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-511",
+                "revision": "17"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/parent/sracvalidation/SRAC-509?revision=17"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=17&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.523258+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=17&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=17",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=17"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=18&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:31.585402+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=18&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "18",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v3",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:18.598Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "18"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=18"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=18",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=18"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=18",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=18"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=18"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=18"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "18"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=18"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=18"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=18"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=18"
+            }
+          },
+          "linkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+                "revision": "18"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=18",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=18"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=18"
+            }
+          },
+          "backlinkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=18"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=18"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=18"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=18"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=18"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=18"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=18"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=18"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=18",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=18"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=18&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.609099+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=18&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=18",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=18"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "18",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "18"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=18"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=18&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.661927+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=18&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=18",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=18"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+          "revision": "18",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-509",
+                "revision": "18"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-511",
+                "revision": "18"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/parent/sracvalidation/SRAC-509?revision=18"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=18&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.707356+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=18&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=18",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=18"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511",
+          "revision": "18",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-510",
+                "revision": "18"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-511",
+                "revision": "18"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-510/linkedworkitems/parent/sracvalidation/SRAC-511?revision=18"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=19&fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-03T00:54:31.766288+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=19&fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "sracvalidation/SRAC-511",
+        "revision": "19",
+        "attributes": {
+          "id": "SRAC-511",
+          "type": "systemrequirement",
+          "title": "srac-controlled-20261202-01 response requirement v3",
+          "description": {
+            "type": "text/html",
+            "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+          },
+          "severity": "should_have",
+          "priority": "50.0",
+          "status": "draft",
+          "created": "2026-12-03T00:50:03.120Z",
+          "updated": "2026-12-03T00:51:20.834Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "sracvalidation",
+              "revision": "19"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project?revision=19"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments?revision=19",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments?revision=19"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments?revision=19",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments?revision=19"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn?revision=19"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories?revision=19"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin",
+              "revision": "19"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author?revision=19"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee?revision=19"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches?revision=19"
+            }
+          },
+          "targetVersion": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion?revision=19"
+            }
+          },
+          "linkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+                "revision": "19"
+              },
+              {
+                "type": "linkedworkitems",
+                "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313",
+                "revision": "19"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems?revision=19",
+              "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=19"
+            }
+          },
+          "module": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module?revision=19"
+            }
+          },
+          "backlinkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems?revision=19"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems?revision=19"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources?revision=19"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords?revision=19"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes?revision=19"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions?revision=19"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "sracvalidation/SRAC-511/admin"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals?revision=19"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps?revision=19"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?revision=19",
+          "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511&revision=19"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=19&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.780735+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?revision=19&fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=19",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=19"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "revision": "19",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin",
+                "revision": "19"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin?revision=19"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=19&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.798035+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?revision=19&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=19",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=19"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+          "revision": "19",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-509",
+                "revision": "19"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-511",
+                "revision": "19"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/parent/sracvalidation/SRAC-509?revision=19"
+          }
+        },
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313",
+          "revision": "19",
+          "attributes": {
+            "role": "duplicates",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "drivepilot/DP-313",
+                "revision": "19"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-511",
+                "revision": "19"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/duplicates/drivepilot/DP-313?revision=19"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=19&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-03T00:54:31.844836+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?revision=19&fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=19",
+        "last": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1&revision=19"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511",
+          "revision": "19",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-510",
+                "revision": "19"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "sracvalidation/SRAC-511",
+                "revision": "19"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-510/linkedworkitems/parent/sracvalidation/SRAC-511?revision=19"
+          }
+        }
+      ]
+    }
+  }
+]

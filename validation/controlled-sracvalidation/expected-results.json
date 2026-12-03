@@ -1,0 +1,97 @@
+{
+  "scenarioId": "srac-controlled-20261202-01",
+  "projectId": "sracvalidation",
+  "declaredAt": "2026-12-03T00:49:47.904394+00:00",
+  "independence": "Expected values declared before any setup writes; never derived from exporter results. Request receipts and API source observations are retained separately. No independent human/UI audit is claimed.",
+  "type": "systemrequirement",
+  "approvalAccount": "admin",
+  "versions": {
+    "1": {
+      "title": "srac-controlled-20261202-01 response requirement v1",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 500 ms."
+    },
+    "2": {
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms."
+    },
+    "3": {
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+    }
+  },
+  "checkpoints": [
+    {
+      "name": "01-created",
+      "title": "srac-controlled-20261202-01 response requirement v1",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 500 ms.",
+      "approval": null
+    },
+    {
+      "name": "02-content-v2",
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+      "approval": null
+    },
+    {
+      "name": "03-approval-waiting",
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+      "approval": "waiting"
+    },
+    {
+      "name": "04-approved",
+      "title": "srac-controlled-20261202-01 response requirement v2",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+      "approval": "approved"
+    },
+    {
+      "name": "05-content-v3",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "approved"
+    },
+    {
+      "name": "06-approval-reset",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "waiting"
+    },
+    {
+      "name": "07-reapproved",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "approved"
+    },
+    {
+      "name": "08-links",
+      "title": "srac-controlled-20261202-01 response requirement v3",
+      "description": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+      "approval": "approved"
+    }
+  ],
+  "finalLinks": [
+    {
+      "from": "subject",
+      "to": "outgoingTarget",
+      "role": "parent"
+    },
+    {
+      "from": "incomingSource",
+      "to": "subject",
+      "role": "parent"
+    },
+    {
+      "from": "subject",
+      "to": "drivepilot/DP-313",
+      "role": "duplicates"
+    }
+  ],
+  "writeBoundary": "Create three new standalone items; update only newly created items in sracvalidation. Cross-project target is read-only; no existing demo record is patched. No deletion.",
+  "unproven": [
+    "electronic signature validity",
+    "signer authentication",
+    "exact approval event time",
+    "complete baseline membership",
+    "atomic REST/SOAP snapshot consistency"
+  ]
+}

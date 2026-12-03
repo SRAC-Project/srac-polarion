@@ -159,7 +159,7 @@ def retrieve_soap_evidence(client, project, item, history_limit=10, baseline_lim
 
     def snapshots(method, rev):
         arg = 'baselineRevision' if method == 'queryWorkItemsInBaseline' else 'revision'
-        params = [('query', query), ('sort', 'id'), (arg, rev)] + [('fields', field) for field in ('id', 'title', 'status', 'approvals', 'linkedWorkItems')]
+        params = [('query', query), ('sort', 'id'), (arg, rev)] + [('fields', field) for field in ('id', 'title', 'description', 'status', 'approvals', 'linkedWorkItems', 'linkedWorkItemsDerived')]
         rows = attempt(method, params)
         if rows is None:
             return {'revision': rev, 'status': 'unavailable', 'workItems': []}
