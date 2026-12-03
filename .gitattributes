@@ -1,1 +1,4 @@
 *.json text eol=lf
+# Captured evaluation artifacts are hashed byte-for-byte; preserve original line endings.
+/validation/controlled-sracvalidation/** -text
+/validation/three-project-exploratory/** -text
