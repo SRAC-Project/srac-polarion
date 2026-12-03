@@ -1,5 +1,5 @@
 {
-  "reviewPackageId": "v0.3-controlled-review-20261202",
+  "reviewPackageId": "v0.3-readonly-evaluation-20261203",
   "canonicalConsolidatedFormat": "0.3",
   "canonicalPilot": {
     "path": "evidence/DP-313-consolidated-evidence.json",
@@ -46,8 +46,17 @@
   ],
   "evaluationReadiness": {
     "report": "validation/evaluation-readiness/readiness-report.json",
-    "sha256": "28e71a2ca43abdb0b0cb21e16238b7306cefb667e7074bc488bbe35de4e7553c",
+    "sha256": "a2c3c35264351101f445494579f6aaa0d7a5ca93c4ecb66d752233d2f67adfc1",
     "completionProtocol": "1",
-    "status": "Pending live dedicated-reader and independent-person checks; existing canonical artifacts unchanged."
+    "status": "Local dedicated-reader validation passed with explicit gaps; independent-person reproduction pending."
+  },
+  "previousReviewPackageId": "v0.3-controlled-review-20261202",
+  "canonicalEvaluationRun": {
+    "path": "validation/evaluation-readiness/fresh-kit-reader-smoke/consolidated-evidence.json",
+    "sha256": "b5495aef96e8b2109814416c11700b76ef4a85b89f32991d4e8fc6acafb2e287",
+    "formatVersion": "0.3",
+    "completionProtocol": "1",
+    "principal": "sracapireader",
+    "meaning": "Completed packaging with partial coverage; local agent run, not independent reproduction."
   }
 }

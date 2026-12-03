@@ -1,0 +1,14 @@
+{
+  "startedAt": "2026-12-03T17:28:24.530830+00:00",
+  "expectedPrincipal": "sracapireader",
+  "performedBy": "development_agent",
+  "independentEvaluator": false,
+  "outcome": "failed",
+  "checks": {
+    "RESTAuthentication": "passed"
+  },
+  "writeEnabledFixtureSetupInvoked": false,
+  "authenticatedPrincipal": "sracapireader",
+  "blocker": "HTTP 404: Check project/work item identity.",
+  "finishedAt": "2026-12-03T17:28:32.571729+00:00"
+}

@@ -1,0 +1,359 @@
+{
+  "scenarioId": "srac-controlled-20261202-01",
+  "projectId": "sracvalidation",
+  "subject": "sracvalidation/SRAC-511",
+  "checkedAt": "2026-12-03T17:33:23.203528+00:00",
+  "formatVersion": "0.3",
+  "expectedResultsSha256": "58c8b47ae04c8018022f5246f0b1373f1860af5f4514ad0e677e2d28fb288347",
+  "setupJournalHeadVerified": "9029c8160b9b04b5b31f99783d5b7a9adc4d2f900710b86ff45ca743eed3945d",
+  "expectedValueIndependence": "Expected values declared before any setup writes; never derived from exporter results. Request receipts and API source observations are retained separately. No independent human/UI audit is claimed.",
+  "revisionBinding": "Post-write observed repository revisions bind the predeclared expected states to checkpoints; expected content/approval values were not derived from exported content.",
+  "checkpointCount": 8,
+  "sameRevisionComparisons": [
+    {
+      "revision": "9",
+      "expectedCheckpoint": "01-created",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "10",
+      "expectedCheckpoint": "02-content-v2",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "11",
+      "expectedCheckpoint": "03-approval-waiting",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "12",
+      "expectedCheckpoint": "03-approval-waiting",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "13",
+      "expectedCheckpoint": "04-approved",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "14",
+      "expectedCheckpoint": "05-content-v3",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "15",
+      "expectedCheckpoint": "06-approval-reset",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "16",
+      "expectedCheckpoint": "07-reapproved",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [],
+      "soapEdges": [],
+      "outcome": "passed"
+    },
+    {
+      "revision": "17",
+      "expectedCheckpoint": "08-links",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [
+        [
+          "sracvalidation/SRAC-511",
+          "sracvalidation/SRAC-509",
+          "parent",
+          "outgoing"
+        ]
+      ],
+      "soapEdges": [
+        [
+          "sracvalidation/SRAC-511",
+          "sracvalidation/SRAC-509",
+          "parent",
+          "outgoing"
+        ]
+      ],
+      "outcome": "passed"
+    },
+    {
+      "revision": "18",
+      "expectedCheckpoint": "08-links",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [
+        [
+          "sracvalidation/SRAC-510",
+          "sracvalidation/SRAC-511",
+          "parent",
+          "incoming"
+        ],
+        [
+          "sracvalidation/SRAC-511",
+          "sracvalidation/SRAC-509",
+          "parent",
+          "outgoing"
+        ]
+      ],
+      "soapEdges": [
+        [
+          "sracvalidation/SRAC-510",
+          "sracvalidation/SRAC-511",
+          "parent",
+          "incoming"
+        ],
+        [
+          "sracvalidation/SRAC-511",
+          "sracvalidation/SRAC-509",
+          "parent",
+          "outgoing"
+        ]
+      ],
+      "outcome": "passed"
+    },
+    {
+      "revision": "19",
+      "expectedCheckpoint": "08-links",
+      "checks": {
+        "restIdentityAndRevision": true,
+        "soapIdentityAndRevision": true,
+        "restTitleVsExpected": true,
+        "soapTitleVsExpected": true,
+        "restDescriptionVsExpected": true,
+        "soapDescriptionVsExpected": true,
+        "restApprovalVsExpected": true,
+        "soapApprovalVsExpected": true,
+        "crossProtocolDirectedLinks": true
+      },
+      "restEdges": [
+        [
+          "sracvalidation/SRAC-510",
+          "sracvalidation/SRAC-511",
+          "parent",
+          "incoming"
+        ],
+        [
+          "sracvalidation/SRAC-511",
+          "drivepilot/DP-313",
+          "duplicates",
+          "outgoing"
+        ],
+        [
+          "sracvalidation/SRAC-511",
+          "sracvalidation/SRAC-509",
+          "parent",
+          "outgoing"
+        ]
+      ],
+      "soapEdges": [
+        [
+          "sracvalidation/SRAC-510",
+          "sracvalidation/SRAC-511",
+          "parent",
+          "incoming"
+        ],
+        [
+          "sracvalidation/SRAC-511",
+          "drivepilot/DP-313",
+          "duplicates",
+          "outgoing"
+        ],
+        [
+          "sracvalidation/SRAC-511",
+          "sracvalidation/SRAC-509",
+          "parent",
+          "outgoing"
+        ]
+      ],
+      "outcome": "passed"
+    }
+  ],
+  "ordinaryApprovalTransitions": [
+    {
+      "revision": "11",
+      "account": "admin",
+      "before": null,
+      "after": "waiting",
+      "repositoryRecordedAt": "2026-12-03T00:50:57.094Z",
+      "timestampMeaning": "Repository history timestamp; not validated signing/approval action time."
+    },
+    {
+      "revision": "13",
+      "account": "admin",
+      "before": "waiting",
+      "after": "approved",
+      "repositoryRecordedAt": "2026-12-03T00:51:01.340Z",
+      "timestampMeaning": "Repository history timestamp; not validated signing/approval action time."
+    },
+    {
+      "revision": "15",
+      "account": "admin",
+      "before": "approved",
+      "after": "waiting",
+      "repositoryRecordedAt": "2026-12-03T00:51:08.738Z",
+      "timestampMeaning": "Repository history timestamp; not validated signing/approval action time."
+    },
+    {
+      "revision": "16",
+      "account": "admin",
+      "before": "waiting",
+      "after": "approved",
+      "repositoryRecordedAt": "2026-12-03T00:51:13.455Z",
+      "timestampMeaning": "Repository history timestamp; not validated signing/approval action time."
+    }
+  ],
+  "approvalSequenceMatchesExpected": true,
+  "finalDirectedEdges": [
+    [
+      "sracvalidation/SRAC-510",
+      "sracvalidation/SRAC-511",
+      "parent",
+      "incoming"
+    ],
+    [
+      "sracvalidation/SRAC-511",
+      "drivepilot/DP-313",
+      "duplicates",
+      "outgoing"
+    ],
+    [
+      "sracvalidation/SRAC-511",
+      "sracvalidation/SRAC-509",
+      "parent",
+      "outgoing"
+    ]
+  ],
+  "finalLinksMatchExpected": true,
+  "atomicCrossProtocolSnapshot": "not_demonstrated",
+  "comparisonScope": "Same explicitly returned/requested revision and equality of identity, title, description, ordinary approval state, and directed internal links. No claim about unqueried fields or full repository consistency.",
+  "approvalActionTime": "unknown",
+  "signatureValidity": "unknown",
+  "baselineMembership": "not_tested",
+  "knownFailures": [
+    "Approval POST with status and user together returned HTTP 500 before any approval was created. Recovery used separate user creation and status update; failed receipt is retained."
+  ],
+  "exporterDefectsFoundAndCorrected": [
+    "Incoming link endpoints were reversed in normalized links. Historical snapshots omitted descriptions. Both corrected before final comparison."
+  ],
+  "earlierCheckpoints": "Preserved as original observations; their old incoming link mapping is superseded by revision-19-export and this directed-edge comparison.",
+  "outcome": "passed_with_explicit_gaps"
+}

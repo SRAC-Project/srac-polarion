@@ -86,6 +86,6 @@ separate artifact. See [CONTROLLED_SCENARIO.md](CONTROLLED_SCENARIO.md).
 
 See [evaluation readiness](EVALUATION_READINESS.md) and the
 [evaluator handoff](EVALUATOR_GUIDE.md). New exports use completion protocol 1;
-use directory verification to establish completed packaging. Dedicated-reader live
-validation and independent-person reproduction remain pending. Distribution is
+use directory verification to establish completed packaging. Dedicated-reader validation passed with explicit gaps;
+independent-person reproduction remains pending. Distribution is
 intended to be free of charge.

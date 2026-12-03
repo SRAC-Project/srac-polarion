@@ -1,7 +1,6 @@
 # Read-only evaluation handoff
 
-This kit contains the read-only Polarion exporter, its verifier, and the
-SRAC-SPARTA source-artifact inspection adapter. It deliberately excludes
+This kit contains the read-only Polarion exporter and its verifier. It excludes
 write-enabled test setup, administrative permission scripts, tokens, and
 development configuration. Python 3.10+ is sufficient; no pip installation.
 
@@ -63,38 +62,28 @@ old payload digest as proof of completed packaging.
 
 `EXPORT_STATUS.json` with status `complete`, a matching manifest, all five
 components, matching consolidated/component views, and a matching payload digest
-are required by the strict directory verifier and consumer. Completion means
+are required by the strict directory verifier. Completion means
 files were assembled, not that evidence coverage is complete. No hardware
 power-loss durability, authenticity, or digital-signature claim is made.
 
 Earlier canonical pilot files are preserved as legacy payloads without this
 completion protocol. Their file/payload hashes can still be checked, but they
-are not accepted as newly completed evaluation packages by the strict consumer.
+are not accepted as newly completed evaluation packages by the strict directory verifier.
 The consolidated JSON format remains 0.3; completion protocol is separately 1.
 
-## SRAC-SPARTA consumer check
+## Polarion evidence inspection
 
-```powershell
-py -3 consumer/impact-analysis.py --polarion-evidence exports/reader-run1
-```
-
-This is the actual SRAC-SPARTA CLI's evidence-inspection mode and its independent
-adapter; it does not import Python modules from the exporter. It verifies package
-completion/integrity, reads source identity, links, approvals, coverage, and
-unknown signature properties. The two consumer files in this kit provide that
-inspection mode; this is not the full SPARTA fixture distribution.
-
-This demonstrates source-artifact consumption in that adapter. It does not turn
-Polarion work items into authorized SRAC mission/safety determinations, infer
-component associations or safety relevance, or validate an external SRAC schema.
-The existing `SafetyAssertion` model in ORT-SRAC is not treated as a supported
-engineering-evidence importer.
+Open `coverage-report.json` and `consolidated-evidence.json` to inspect identity,
+ordinary approvals, historical snapshots, links and explicit gaps. Run the strict
+directory verifier before accepting packaging as complete. The verifier establishes
+local integrity/completion, not external SRAC compatibility or digital-signature
+validity. Downstream interoperability remains unvalidated and is outside this kit.
 
 ## Record the independent result
 
 Complete `EVALUATOR_SIGNOFF.template.json` with evaluator identity, environment,
 server/version, Python version, token account ID (never token value), commands,
-result paths/digests, coverage gaps, restricted-target observation, and consumer
+result paths/digests, coverage gaps, restricted-target observation, and verifier
 result. Mark failure or blocked honestly. Do not mark independent reproduction
 complete solely because the development agent ran this kit in a fresh process.
 
@@ -103,5 +92,3 @@ the API. It did not exercise a native workflow-driven approval lifecycle or
 validated electronic signatures. Exact approval action time, full baseline
 membership, global atomic REST/SOAP consistency, and external SRAC conformance
 remain unproven. The intended extension distribution is **free of charge**.
-
-Consumer implementation proposed in [SRAC-SPARTA draft PR #2](https://github.com/SRAC-Project/srac-sparta/pull/2).

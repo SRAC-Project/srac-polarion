@@ -1,23 +1,22 @@
 {
+  "checkedAt": "2026-12-03T17:34:52.100423+00:00",
   "outcome": "passed",
-  "source": "fresh extracted read-only kit",
-  "performedBy": "development agent",
+  "validationScope": "Polarion-only export and strict package verification",
+  "performedBy": "development_agent",
   "independentEvaluator": false,
-  "leastPrivilegeReaderRun": false,
-  "credentialAccount": "administrator smoke only",
+  "credentialAccount": "sracapireader",
+  "principalVerifiedBy": "reader-validation/reader-validation.json",
   "cwdOutsideDevelopmentCheckout": true,
   "sitePackagesDisabled": true,
   "environmentImportsDisabled": true,
   "exportSucceeded": true,
   "strictPackageVerification": true,
-  "actualSRACSPARTAInspection": true,
-  "sourceIdentity": {
-    "system": "Polarion",
-    "instance": "http://localhost/polarion",
-    "projectId": "sracvalidation",
-    "objectId": "SRAC-511",
-    "resolvedRevision": null,
-    "title": "srac-controlled-20261202-01 response requirement v3"
-  },
-  "externalSRACSchemaConformance": "not_validated"
+  "externalSRACSchemaConformance": "not_validated",
+  "testedExporterHashes": {
+    "exporter/package_integrity.py": "245c63a568e31f7f2c3c64a1fc842ca9e570406c5ba7140a7c91049f305029be",
+    "exporter/polarion_export.py": "2faaaab9bac2b71372b3abccaefe32fb4dec57e11f8b914f08ee49ab4db4e8f6",
+    "exporter/signature_evidence.py": "114dd827aaf64d7f6dd68371c59fc7e7346f00f214eae048cc42175dacf8350d",
+    "exporter/soap_evidence.py": "4a164f93dc7e53015e580a758a93af009a6535ec2b87a83af4e85ba92754b475",
+    "exporter/verify_evidence.py": "fbd6f1394885b150d2905c27d84f26b9237932ce8898478badb0f005b28981f5"
+  }
 }

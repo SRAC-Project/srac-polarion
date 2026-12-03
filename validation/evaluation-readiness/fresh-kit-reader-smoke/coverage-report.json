@@ -1,0 +1,34 @@
+{
+  "evidenceScope": "Single work item, REST + SOAP history and baseline discovery",
+  "coverage": {
+    "artifactIdentity": "partial",
+    "workItems": "partial",
+    "relationships": "partial",
+    "approvalStatus": "complete",
+    "collections": "unavailable",
+    "baselines": "unavailable",
+    "approvalTiming": "unavailable",
+    "workflowSignatures": "unavailable",
+    "electronicSignatures": "unavailable",
+    "relatedArtifactAccess": "partial",
+    "signatureSupportingEvidence": "partial",
+    "comments": "complete",
+    "baselineDiscovery": "complete",
+    "historicalWorkItems": "partial",
+    "approvalHistory": "partial"
+  },
+  "notes": [
+    "REST/SOAP export; historical snapshots, raw history, and project baseline discovery supplement REST evidence. Baseline membership, collections, approval event timing, and native workflow signatures are not fully extracted.",
+    "The export is not a certification or a claim of complete project evidence.",
+    "No source revision returned; related requests cannot be pinned to the same revision.",
+    "Related artifact drivepilot/DP-313: not_found_or_not_visible; link retained and target existence/visibility not inferred.",
+    "API-observed approvals and e-sign comments are supporting evidence only. Signer authentication, signing time, signed content binding, and signature validity remain unknown.",
+    "Relationship coverage includes internal incoming/outgoing work item links only; external and OSLC links are not extracted.",
+    "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+    "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+    "History dates are repository observations, not automatically approval or signature times.",
+    "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response.",
+    "SOAP getRevision: Revision metadata identity mismatch; rejected row.",
+    "SOAP getRevision: Revision metadata identity mismatch; rejected row."
+  ]
+}

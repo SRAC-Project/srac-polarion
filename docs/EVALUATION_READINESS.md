@@ -1,15 +1,14 @@
 # Limited read-only evaluation readiness
 
 This remains a technical pilot. Distribution is intended to be **free of charge**.
-The independent evaluator and live dedicated-reader checks below are release gates,
-not completed claims. No Extensions Portal listing or certification is implied.
+Live dedicated-reader checks have passed with the explicit gaps below.
+Independent evaluator reproduction remains pending. No Extensions Portal listing or certification is implied.
 
 | Check | Recorded outcome | Boundary |
 | --- | --- | --- |
-| Fresh extracted kit | Passed using administrator credentials, outside the checkout with site packages disabled | Same development agent; not independent reproduction or least-privilege validation |
+| Fresh extracted kit | Passed using the verified reader PAT outside the checkout with site packages disabled | Same development agent; independent-person reproduction remains pending |
 | Process interruption | Passed actual child-process termination during a component write | No final directory; staging rejected. No hardware power-loss guarantee |
-| Consumer | Actual SRAC-SPARTA CLI inspection adapter read the real export | Source-artifact inspection only; no mission assertion ingestion or external schema conformance |
-| Dedicated reader | Pending replacement PAT in local token file | No administrator result is substituted for reader validation |
+| Dedicated reader | REST/SOAP authentication, allowed export, retained restricted link, and REST verb denial passed | sracapireader; explicit historical metadata gaps retained |
 | Independent evaluator | Pending external person | Follow [the evaluator guide](EVALUATOR_GUIDE.md) and record the sign-off |
 
 The local evaluation kit excludes tokens, administrative configuration, and
@@ -19,27 +18,37 @@ setup tool and is not part of the distributed read-only workflow.
 ## Restricted account and link visibility
 
 Configured account ID: `sracapireader`; global role: `srac_api_reader`.
-Local repository permission configuration was committed at SVN revision 28.
+Permission configuration was committed at SVN revision 28. A missing repository
+read rule was added for this role only at `/Sandbox/sracvalidation` in revision 29;
+all other access rules were preserved. The initial reader failure is retained in
+the local run records; the final verified run follows that scoped correction.
 The role grants Login and REST GET, scoped Project/WorkItem/Module/Baseline reads
 in `sracvalidation`; it denies REST POST/PATCH/DELETE, WorkItem create/modify/delete,
-and resetApprovals. This configuration alone does not prove effective permissions.
-Audit inherited roles/groups and run with that account's PAT before declaring it
-least privilege. SOAP repository metadata may remain inaccessible; record gaps.
+and resetApprovals. The dedicated PAT was verified as `sracapireader`. REST and SOAP login succeeded;
+SRAC-511 exported and passed strict package verification. POST/PATCH/DELETE probes
+using empty resource arrays each returned 403. No source item was selected for
+creation/update/deletion. These results establish the tested API scope; they are
+not an exhaustive authorization audit of every interface or object type.
+SOAP revision metadata rows failed identity validation and were rejected; the
+resulting historical coverage remains partial rather than broadening permissions.
 
 Visible links are retained when neighbour retrieval returns 403 or 404. They gain
 `relatedArtifactAccess`: 403 is `access_denied`; 404 is
 `not_found_or_not_visible`, never proof of absence. One-hop probes are bounded by
 `--linked-target-limit` (100 by default). Incoming/outgoing enumeration declares
 visible-principal scope and does not assert that hidden relationships are absent.
-Fixture tests cover these outcomes; live restricted-target confirmation is pending.
+Live validation retained the known DP-313 cross-project edge with HTTP 404
+`not_found_or_not_visible`. A separate administrator control retrieved DP-313,
+confirming that the target currently exists. The reader result preserves the
+visibility ambiguity and never labels the target absent. That control credential
+was not used for the reader export or verb-denial probes.
 
 ## Completion protocol 1
 
 New exports stage in `*.incomplete` directories. All five evidence views, their
 manifest, payload digest, and cross-view agreement are checked before publication
 through a same-filesystem rename. `EXPORT_STATUS.json` marks assembled packaging;
-coverage may still be partial. Strict directory verification and the consumer
-reject missing/inconsistent markers, staging paths, and altered components.
+coverage may still be partial. Strict directory verification rejects missing/inconsistent markers, staging paths, and altered components.
 
 ```powershell
 py -3 exporter/verify_evidence.py exports/reader-run1
@@ -49,15 +58,24 @@ Individual JSON verification checks only its payload digest. Existing canonical
 format 0.3 artifacts remain unchanged historical payloads; they do not retrospectively
 gain completion markers. Completion protocol 1 is separate from format version 0.3.
 
-## Consumer scope
+## Validation boundary
 
-Selected consumer: [SRAC-SPARTA](https://github.com/SRAC-Project/srac-sparta),
-`impact-analysis.py --polarion-evidence PACKAGE_DIRECTORY`. The adapter independently
-verifies completion and hashes and reads source identity, links, ordinary approvals,
-coverage, and unknown signature properties. It imports no exporter Python modules.
-It does not assign safety relevance, infer component associations, create authorized
-mission/safety determinations, or validate signatures or an external SRAC schema.
-Its proposed implementation requires review in the consumer repository.
+The package contains only this repository's Polarion exporter and verifier.
+Downstream application interoperability and external SRAC schema conformance
+remain unvalidated. They are not required to reproduce the Polarion export or
+its local integrity checks. No downstream application is bundled or required.
+
+## Reproduce within this repository
+
+```powershell
+py -3 validation_tools/build_evaluation_kit.py --output exports/srac-readonly-evaluation-kit.zip
+py -3 validation_tools/validate_reader.py --token-file temp/polarion-reader-token.txt --output exports/reader-validation-run1 --probe-write-verb-denial
+```
+
+The second command is an evaluation-only harness excluded from the kit. Its optional
+write-verb denial probes use empty resource arrays: no item is selected for creation,
+update or deletion. Only HTTP 403 counts as a verified REST verb denial; 400/404 or
+other responses remain unresolved. Effective inherited grants still require audit.
 
 ## Retained limits
 
@@ -69,4 +87,15 @@ remain unproven. The existing controlled comparisons apply only to their tested 
 See [machine-readable readiness](../validation/evaluation-readiness/readiness-report.json)
 and the preserved supporting smoke/interruption reports in that directory.
 
-Consumer implementation proposed in [SRAC-SPARTA draft PR #2](https://github.com/SRAC-Project/srac-sparta/pull/2).
+
+## Fresh Polarion revalidation
+
+DP-313 through DP-317 passed fresh REST/SOAP extraction, baseline discovery,
+historical retrieval and hash checks; missing-item and invalid-revision cases also
+passed. Eleven historical revisions (9–19) again matched the sealed controlled
+expectations for compared content, ordinary approvals and directed links. No
+fixture setup writes were rerun. Scope remains the explicitly compared fields.
+
+The primary repository has **44 passing automated tests**. Only this repository's
+checks are counted. See `validation/evaluation-readiness/` for final reader,
+five-item, historical comparison and completion reports.

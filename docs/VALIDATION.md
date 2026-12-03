@@ -21,7 +21,7 @@ The exploratory set predates the incoming-link mapping correction. Its original
 export bytes are preserved and labelled; it has not been rerun or relabelled as
 controlled evidence. Historical test counts below describe the original pilot.
 Current automated checks are **44 passing tests**: 37 exporter, 3 controlled
-comparison, and 4 offline. The consumer repository separately has 12 passing tests. See [the controlled scenario](CONTROLLED_SCENARIO.md)
+comparison, and 4 offline. See [the controlled scenario](CONTROLLED_SCENARIO.md)
 for expected values, failure receipts, defects found, and exact scope.
 
 ## Original requested five-item cohort
@@ -80,7 +80,12 @@ After merging main, all four existing offline-generator regression tests also pa
 
 ## Evaluation readiness follow-up
 
-See [the bounded readiness report](EVALUATION_READINESS.md). Fresh-kit and consumer
-smoke checks used administrator credentials and do not establish reader access or
-independent reproduction. Restricted-target behavior is unit tested; live reader
-verification is pending. The older counts and results above describe their original milestones.
+See [the bounded readiness report](EVALUATION_READINESS.md). The final fresh-kit
+smoke check used the verified reader PAT. It does not establish independent-person
+reproduction. The earlier administrator smoke is separately labelled. Live reader REST/SOAP authentication, export, retained restricted-target
+ambiguity and REST write-verb denial have now passed; see the final reader report. The older counts and results above describe their original milestones.
+
+Fresh Polarion-only revalidation also passed all five DP-313–DP-317 exports,
+two negative cases, and the 11 historical same-revision comparisons against the
+controlled expectations. The reader run preserved partial historical metadata
+coverage. Independent-person reproduction remains pending.
