@@ -1,7 +1,8 @@
 # v0.3-live-pilot — read-only evaluation release
 
 Prepared 4 December 2026. Publisher: Devashri Datta. Free of charge; Apache-2.0.
-Publication date is pending until the GitHub release is published. Extension tag
+Release date: **4 December 2026**. Published as an evaluation prerelease, not
+general production availability. Extension tag
 v0.3-live-pilot, evidence format 0.3 and completion protocol 1 are separate identifiers.
 
 ## What's new

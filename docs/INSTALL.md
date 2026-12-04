@@ -17,8 +17,7 @@ compatibility. See [tested environment](portal/tested-environment.json).
 Use the versioned ZIP and its SHA256 sidecar from:
 https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot
 
-That URL becomes public when the prepared release is published. Until then the
-release is pending; do not substitute a pull-request checkout as the public download.
+Use that versioned evaluation download rather than a pull-request checkout.
 Extract the ZIP and open PowerShell in its `srac-readonly-evaluation-kit` directory.
 Check the ZIP against its published checksum before extraction, for example with
 `Get-FileHash -Algorithm SHA256 .\srac-polarion-v0.3-live-pilot.zip`.
@@ -91,4 +90,4 @@ not a native workflow-driven lifecycle. Independent-person reproduction is pendi
 
 Report issues at https://github.com/SRAC-Project/srac-polarion/issues.
 Support is community/best effort, without a guaranteed response time or Siemens
-support entitlement. For the independent evaluator checklist, see EVALUATOR_GUIDE.md.
+support entitlement. For the independent evaluator checklist, see [the evaluator guide](EVALUATOR_GUIDE.md).

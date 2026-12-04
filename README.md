@@ -6,7 +6,7 @@ Free evaluation release prepared for Polarion ALM 2612, build
 
 Publisher: **Devashri Datta**. License: [Apache License 2.0](LICENSE).
 Versioned download: [v0.3-live-pilot](https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot)
-(prepared; publication pending). Evidence format **0.3** is separately versioned.
+(evaluation prerelease). Evidence format **0.3** is separately versioned.
 
 - [Portal listing and original icon](docs/portal/LISTING.md)
 - [Exact tested environment](docs/portal/tested-environment.json)
@@ -27,7 +27,8 @@ py -3 exporter/polarion_export.py --project drivepilot --work-item DP-313 --with
 
 The integrated live pilot source, documentation, screenshots, and demo evidence
 are proposed through PR #3 on `live-rest-pilot`. The PR remains open for review;
-no merge, review approval, or published GitHub release/tag is claimed.
+no merge or review approval is claimed. The versioned evaluation release is
+published separately from the PR.
 Approval timing and signature validity remain unknown. REST/SOAP snapshot
 consistency remains unverified. See the evidence index and live contract for
 the exact demonstrated scope.

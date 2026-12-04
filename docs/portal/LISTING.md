@@ -31,8 +31,8 @@ or a compliance claim. Independent-person reproduction remains pending.
 
 ## Version and download
 
-Intended tag: v0.3-live-pilot. Publication/date pending. Evidence format is separately
-0.3, and completion protocol is 1. Stable release URL, once published:
+Release: v0.3-live-pilot. Release date: 4 December 2026. Evaluation prerelease. Evidence format is separately
+0.3, and completion protocol is 1. Stable release URL:
 https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot
 
 ## Compatibility
@@ -48,7 +48,7 @@ Exact installed metadata and its digest: tested-environment.json.
 Primary category: Export & Import. No secondary category or directly related listings
 proposed. Repository/product page: https://github.com/SRAC-Project/srac-polarion
 Public support: https://github.com/SRAC-Project/srac-polarion/issues — community/best
-effort, no guaranteed response time. Private listing contact: devashri.datta@gmail.com.
+effort, no guaranteed response time. Private listing contact is supplied directly to the Siemens listing team.
 License: repository LICENSE; original artwork covered by the same Apache-2.0 terms.
 
 Original icon: icon.svg; Portal PNG: icon-83.png; larger preview: icon-512.png.

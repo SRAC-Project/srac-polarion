@@ -2,12 +2,11 @@
   "title": "Polarion Evidence Exporter for SRAC Evaluation",
   "perex": "Export selected Polarion Work Item evidence for SRAC evaluation without modifying data in Polarion.",
   "publisher": "Devashri Datta",
-  "privateContact": "devashri.datta@gmail.com",
   "priceType": "Free",
   "license": "Apache-2.0",
   "version": "v0.3-live-pilot",
-  "publicationDate": null,
-  "releaseStatus": "prepared_pending_publication",
+  "publicationDate": "2026-12-04",
+  "releaseStatus": "evaluation_prerelease",
   "evidenceFormatVersion": "0.3",
   "completionProtocol": "1",
   "primaryCategory": "Export & Import",
@@ -37,5 +36,6 @@
       "path": "docs/screenshots/03-five-item-validation.png",
       "caption": "Original five-item Drive Pilot cohort results; historical milestone, not independent reproduction."
     }
-  ]
+  ],
+  "listingContactChannel": "Supplied privately to the Siemens listing team"
 }
