@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="83" viewBox="0 0 83 83" role="img" aria-labelledby="title desc">
+<title id="title">Polarion evidence exporter project icon</title>
+<desc id="desc">A white document and teal outward arrow on a navy rounded square. Original project artwork, not a Siemens product mark.</desc>
+<rect x="2" y="2" width="79" height="79" rx="18" fill="#14283F"/>
+<path d="M22 16H42L54 28V66H22Z" fill="#F8FAFC"/>
+<path d="M42 16V28H54Z" fill="#CBD5E1"/>
+<path d="M29 36H40M29 46H35M29 56H40" fill="none" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+<path d="M43 45H69M60 36L69 45L60 54" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

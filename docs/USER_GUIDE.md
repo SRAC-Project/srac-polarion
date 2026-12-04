@@ -125,28 +125,15 @@ does not suppress baseline metadata discovery or raw history retrieval.
 `--revision` separately requests a REST revision and requires the response to
 confirm it. It is not the SOAP history selector.
 
-## Validate DP-313 through DP-317
-
-```powershell
-py -3 exporter/validate_live.py --repo . --output exports/five-item-validation
-```
-
-The default cohort is DP-313 through DP-317 in `drivepilot`. The validator also
-checks a nonexistent item and an invalid historical revision. For another cohort,
-repeat `--item project/work-item`, for example:
-
-```powershell
-py -3 exporter/validate_live.py --repo . --item drivepilot/DP-313 --item elibrary/EL-1 --output exports/custom-validation
-```
-
-The negative checks still target the bundled Drive Pilot demo project. This is a
-pilot validation tool, not an automatic production acceptance suite.
+## Pilot validation results
 
 ![Five-item validation screenshot](screenshots/03-five-item-validation.png)
 
-Read [the validation summary](VALIDATION.md) and the machine-readable report in
-`validation/validation-report.json`. All five requested items were exported;
-this does not establish broader production coverage.
+The original five-item cohort covered DP-313–DP-317 in one demo Project.
+Read [the validation scope](VALIDATION.md) for subsequent controlled, historical
+and dedicated-reader runs. Those validation harnesses are separate source-repository
+tools, not required or bundled in the evaluator kit. The evaluator workflow is to
+export one accessible item and verify its output directory as described in INSTALL.md.
 
 ## Limited read-only evaluation
 

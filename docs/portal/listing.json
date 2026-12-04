@@ -1,0 +1,41 @@
+{
+  "title": "Polarion Evidence Exporter for SRAC Evaluation",
+  "perex": "Export selected Polarion Work Item evidence for SRAC evaluation without modifying data in Polarion.",
+  "publisher": "Devashri Datta",
+  "privateContact": "devashri.datta@gmail.com",
+  "priceType": "Free",
+  "license": "Apache-2.0",
+  "version": "v0.3-live-pilot",
+  "publicationDate": null,
+  "releaseStatus": "prepared_pending_publication",
+  "evidenceFormatVersion": "0.3",
+  "completionProtocol": "1",
+  "primaryCategory": "Export & Import",
+  "secondaryCategories": [],
+  "relatedExtensions": [],
+  "repository": "https://github.com/SRAC-Project/srac-polarion",
+  "releaseUrl": "https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot",
+  "supportUrl": "https://github.com/SRAC-Project/srac-polarion/issues",
+  "supportModel": "Community/best effort; no guaranteed response time",
+  "supportedEvaluationTarget": "On-premise Polarion ALM 2612 build 20261120-0412-2612-58ca7664",
+  "otherProductsDeployments": "not_validated",
+  "client": "Windows tested; Python 3.10+ required, 3.13.1 tested; standard library only",
+  "serverPluginRequired": false,
+  "independentEvaluatorReproduction": "pending",
+  "icon": "docs/portal/icon-83.png",
+  "originalIcon": "docs/portal/icon.svg",
+  "gallery": [
+    {
+      "path": "docs/screenshots/01-dp313-evidence.png",
+      "caption": "Demo evidence overview with ordinary approval/comment observations and unknown signature properties."
+    },
+    {
+      "path": "docs/screenshots/02-coverage.png",
+      "caption": "Coverage and unavailable evidence reported explicitly."
+    },
+    {
+      "path": "docs/screenshots/03-five-item-validation.png",
+      "caption": "Original five-item Drive Pilot cohort results; historical milestone, not independent reproduction."
+    }
+  ]
+}

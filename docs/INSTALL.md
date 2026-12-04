@@ -1,171 +1,94 @@
-# Installation — v0.3-live-pilot
+# Install the read-only evaluation exporter
 
-This is a read-only Python exporter for an existing Polarion server. The package
-includes runnable source, guides, sample evidence, five-item validation results,
-and screenshots. It does not include or install Polarion.
+Extension: **v0.3-live-pilot**. Publisher: **Devashri Datta**. Price: **Free**.
+License: **Apache License 2.0**; see LICENSE and NOTICE in the download.
 
-## 1. Python and package
+## Compatibility
 
-- Python **3.10 or newer** is required. The release was tested with **Python
-  3.13.1** on Windows and Polarion **2612** in a local evaluation environment.
-- All runtime modules use the Python standard library. No pip dependencies or
-  package installation are required.
-- Check out the `live-rest-pilot` branch from the
-  [repository](https://github.com/SRAC-Project/srac-polarion/tree/live-rest-pilot),
-  or extract the separately prepared local review ZIP. Run commands from the
-  repository/package root containing `exporter/`, `docs/`, and `samples/`.
-- PR #3 contains the proposed live-pilot source and demo evidence. It remains
-  under review; no public release/tag or merge is claimed.
+Tested: on-premise Polarion ALM **2612**, build **20261120-0412-2612-58ca7664** (internal version
+3.26.12), on Windows, with Python **3.13.1**. Python **3.10+** is required by the
+client. No pip dependencies or server-side plugin are required. Other client OSes,
+earlier Polarion releases, separate QA/REQUIREMENTS deployments, and Polarion X
+have not been validated. Absence of a server plugin does not establish Polarion X
+compatibility. See [tested environment](portal/tested-environment.json).
 
-```powershell
-git clone --branch live-rest-pilot https://github.com/SRAC-Project/srac-polarion.git
-Set-Location srac-polarion
-```
+## Download
+
+Use the versioned ZIP and its SHA256 sidecar from:
+https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot
+
+That URL becomes public when the prepared release is published. Until then the
+release is pending; do not substitute a pull-request checkout as the public download.
+Extract the ZIP and open PowerShell in its `srac-readonly-evaluation-kit` directory.
+Check the ZIP against its published checksum before extraction, for example with
+`Get-FileHash -Algorithm SHA256 .\srac-polarion-v0.3-live-pilot.zip`.
+
+## Access prerequisites
+
+Ask the server administrator to provide an enabled REST API and accessible SOAP
+web services. The integrated exporter uses REST GET and the SOAP read operations
+listed in `exporter/soap_evidence.py`; SOAP uses POST as its transport for read calls.
+Setup changes are an administrator responsibility, outside this evaluator workflow.
+
+Use a dedicated active read-only User, not an administrator credential. It needs
+login, REST GET, read access to the selected project repository path and the
+WorkItem/Module/Baseline evidence being requested. Include author/approver user
+metadata read permissions only where required and permitted. Historical repository
+metadata may remain unavailable and must be recorded as a coverage gap. Audit role
+and group inheritance and withhold WorkItem writes, approval resets and REST write
+verbs. A PAT does not add permissions beyond its User.
+
+Sign in as that User, create a Personal Access Token using the account's PAT page,
+and save only its value to a private local UTF-8 file outside the extracted kit.
+Never put it in a command argument, screenshot, evidence file or repository.
+
+## Export and verify
+
+Replace the URL, project, item and token-file placeholders with your evaluation
+values. Use HTTPS for remote access. The project and item must already exist.
 
 ```powershell
 py -3 --version
-py -3 exporter/polarion_export.py --help
+py -3 exporter/polarion_export.py --base-url https://YOUR_SERVER/polarion --project YOUR_PROJECT --work-item YOUR_ITEM --with-soap --history-limit 2 --baseline-limit 1 --token-file C:/private/polarion-reader-token.txt --output exports/first-run
+py -3 exporter/verify_evidence.py exports/first-run
 ```
 
-On systems without the Windows launcher, use `python3` instead of `py -3`.
+On another validated client setup without the Windows launcher, substitute the
+appropriate Python 3.10+ executable; only Windows execution has been tested here.
+Select a new output directory for each run; existing output is not overwritten.
 
-## 2. Create a personal access token
+## Results
 
-1. Sign in to your Polarion installation in the browser. Complete activation
-   first if the installation still shows the activation page.
-2. Open your user account page and its personal Access Tokens section. Create
-   a token with a recognizable name and an expiry appropriate for the pilot.
-   Exact labels can vary; the installed Polarion Help has **Create and manage
-   personal Access Tokens** instructions.
-3. Copy the token into a local UTF-8 text file. Store **only the token**, without
-   a `Bearer` prefix, quotation marks, or extra explanatory text.
+The output contains `consolidated-evidence.json`, `evidence-record.json`,
+`coverage-report.json`, `provenance-report.json`, `raw-responses.json`,
+`sha256-manifest.json`, and `EXPORT_STATUS.json`. The consolidated evidence format
+is **0.3**, separate from extension version **v0.3-live-pilot**. Completion protocol
+is **1**. Read coverage notes even when directory verification succeeds.
+
+Incomplete output stays in a sibling `*.incomplete` staging directory and is
+rejected by strict verification. HTTP 403 linked targets remain access limitations;
+404 remains `not_found_or_not_visible`, never proof of absence. Enumeration is
+limited to relationships visible to the authenticated principal.
+
+The sample under `samples/DP-313/` is preserved historical demo evidence, not a new
+completion-protocol-1 export. Its consolidated payload can be checked separately:
 
 ```powershell
-New-Item -ItemType Directory -Path temp -Force | Out-Null
-notepad temp/polarion-token.txt
+py -3 exporter/verify_evidence.py samples/DP-313/consolidated-evidence.json
 ```
 
-Save the token in that file. Do not add it to source control, screenshots, email,
-or an evidence package. `temp/` is ignored by Git. The exporter can alternatively
-read the token from the process environment variable `POLARION_TOKEN`.
+That file check verifies only its payload digest. It does not establish complete
+packaging or source authenticity. The gallery report captures use demo data and
+are not Polarion application UI screenshots.
 
-The user associated with the token needs project read access and REST GET
-permissions in the relevant Polarion permission contexts. A token does not grant
-permissions beyond that user. The same PAT is used for SOAP authentication.
-See Siemens [authentication](https://developer.siemens.com/polarion/authentication.html)
-and [authorization](https://developer.siemens.com/polarion/authorization.html).
+## Evaluation boundaries and support
 
-## 3. REST setup
+Historical coverage can be partial. No validated electronic signatures, exact/native
+workflow approval timing, complete baseline membership, atomic cross-protocol
+snapshot, external SRAC interoperability/schema conformance, certification or
+compliance claim is made. The controlled reset used ordinary API approval records,
+not a native workflow-driven lifecycle. Independent-person reproduction is pending.
 
-For the verified local Windows installation, configuration is at:
-
-```text
-C:\Polarion\polarion\configuration\polarion.properties
-```
-
-Have the Polarion administrator back up this file and set:
-
-```properties
-com.siemens.polarion.rest.enabled=true
-```
-
-Swagger UI is optional; the exporter does not need it:
-
-```properties
-com.siemens.polarion.rest.swaggerUi.enabled=true
-```
-
-After configuration changes, restart the **Polarion** service with administrator
-privileges and wait for startup to finish. This interrupts existing sessions.
-The local server used for this pilot is `http://localhost/polarion`.
-Use your server's actual application URL and HTTPS for remote access.
-See Siemens [Enable REST API](https://developer.siemens.com/polarion/enable-rest-api.html).
-
-## 4. SOAP setup
-
-The exporter uses the Polarion SOAP services at:
-
-```text
-http://localhost/polarion/ws/services/SessionWebService?wsdl
-http://localhost/polarion/ws/services/TrackerWebService?wsdl
-```
-
-Open these URLs on your server to confirm that WSDL definitions are reachable.
-WSDL access alone does not prove authenticated access. In the validated
-installation, existing SOAP services worked without an additional configuration
-change. Deployments may have proxy or access-control rules to resolve.
-
-Use `--with-soap` to enable the integrated calls. The exporter logs in with:
-
-```text
-SessionWebService.logInWithToken("AccessToken", null, token)
-```
-
-It reuses the SOAP session and ends it after retrieval. Authentication requests,
-cookies, and session headers are excluded from output. It only allows the
-implemented read operations plus authentication/session closure. Installed SDK
-reference: `C:\Polarion\polarion\SDK\doc\javadoc`.
-
-## 5. Export DP-313
-
-The project ID is **drivepilot**, including the `e`.
-
-```powershell
-py -3 exporter/polarion_export.py --base-url http://localhost/polarion --project drivepilot --work-item DP-313 --with-soap --token-file temp/polarion-token.txt --output exports/DP-313-run1
-```
-
-Choose a new output directory for each run. Existing exports are not overwritten.
-Omit `--with-soap` to perform REST-only extraction. The [User Guide](USER_GUIDE.md)
-explains revision selection and how to interpret the result.
-
-## 6. Output files
-
-| File | Purpose |
-| --- | --- |
-| `consolidated-evidence.json` | Self-contained evidence, coverage, provenance, REST responses, and SOAP bodies when enabled |
-| `evidence-record.json` | Work item, links, approvals, comments, signature supporting evidence, SOAP history and baseline information |
-| `coverage-report.json` | Complete, partial, and unavailable extraction areas, plus explicit gaps |
-| `provenance-report.json` | Source instance, identity, observation times, methods, and revision limits |
-| `raw-responses.json` | REST source responses; SOAP bodies are within the evidence record |
-| `sha256-manifest.json` | SHA-256 hashes of the five preceding files |
-
-The consolidated file also contains a payload digest. This is an integrity
-mechanism, not a digital signature or proof of evidence completeness.
-
-## 7. Verify the installation
-
-```powershell
-py -3 -m unittest discover -s exporter -p "test_*.py" -v
-```
-
-For a fresh five-item live validation using the bundled Drive Pilot demo data:
-
-```powershell
-py -3 exporter/validate_live.py --repo . --base-url http://localhost/polarion --token-file temp/polarion-token.txt --output exports/live-validation-run1
-```
-
-Default items are DP-313, DP-314, DP-315, DP-316, and DP-317. No source data is
-created or edited. Review [Validation](VALIDATION.md) for the demonstrated scope.
-
-## Troubleshooting
-
-| Result | Check |
-| --- | --- |
-| HTTP 401 | PAT validity, expiry, file content, and correct server |
-| HTTP 403 | REST GET and project read permissions for the token user |
-| HTTP 404 | Exact project/work item IDs; `drivpilot` is not `drivepilot` |
-| HTTP 503 | REST enablement, completed server startup, and proxy/server status |
-| SOAP authentication failure | PAT, SOAP endpoints, and deployment authentication policy |
-| SOAP errors with an exported REST record | Read `soapEvidence.errors` and coverage; writing an export does not imply all supplemental retrievals succeeded |
-| Output directory already exists | Select a new directory; preserve the earlier evidence |
-
-Approval times and signature validity are intentionally unknown where the source
-cannot establish them. This is not an installation failure.
-
-## Limited read-only evaluation
-
-See [evaluation readiness](EVALUATION_READINESS.md) and the
-[evaluator handoff](EVALUATOR_GUIDE.md). New exports use completion protocol 1;
-use directory verification to establish completed packaging. Dedicated-reader validation passed with explicit gaps;
-independent-person reproduction remains pending. Distribution is
-intended to be free of charge.
+Report issues at https://github.com/SRAC-Project/srac-polarion/issues.
+Support is community/best effort, without a guaranteed response time or Siemens
+support entitlement. For the independent evaluator checklist, see EVALUATOR_GUIDE.md.

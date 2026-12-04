@@ -1,9 +1,15 @@
-# SRAC Polarion Exporter â€” v0.3-live-pilot
+# SRAC Polarion Exporter — v0.3-live-pilot
 
 Read-only REST/SOAP evidence extraction from an existing Polarion server.
-Technical-review pilot validated on DP-313 through DP-317 in local Polarion 2612
-demo data. Python 3.10+; tested with Python 3.13.1. No pip dependencies.
+Free evaluation release prepared for Polarion ALM 2612, build
+`20261120-0412-2612-58ca7664`; Windows tested. Python 3.10+; tested with Python 3.13.1. No pip dependencies.
 
+Publisher: **Devashri Datta**. License: [Apache License 2.0](LICENSE).
+Versioned download: [v0.3-live-pilot](https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot)
+(prepared; publication pending). Evidence format **0.3** is separately versioned.
+
+- [Portal listing and original icon](docs/portal/LISTING.md)
+- [Exact tested environment](docs/portal/tested-environment.json)
 - [Installation](docs/INSTALL.md)
 - [User Guide](docs/USER_GUIDE.md)
 - [Release Notes](docs/RELEASE_NOTES.md)
