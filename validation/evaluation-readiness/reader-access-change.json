@@ -1,0 +1,7 @@
+{
+  "change": "Add role read access only at /Sandbox/sracvalidation",
+  "priorAccessSha256": "98ec1f70181ab01cc947655db82a8575bfdcdde703baed8d8a8b67f1be6359be",
+  "newAccessSha256": "220f5ecfb0dc36e0db1ba6156abbabda7ad7c68e8a7f3fe254d6743e49157a5a",
+  "otherAccessRulesUnchanged": true,
+  "writeAccessAdded": false
+}

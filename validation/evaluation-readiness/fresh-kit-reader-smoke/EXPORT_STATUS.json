@@ -1,0 +1,8 @@
+{
+  "completionProtocol": "1",
+  "status": "complete",
+  "startedAt": "2026-12-03T17:34:51.007719+00:00",
+  "completedAt": "2026-12-03T17:34:51.059974+00:00",
+  "manifestSha256": "0a2a9c42a00eae8bcd8f2130ced9b5faef26befb458121d254babef1c190e313",
+  "meaning": "Package creation finished and digests verified; evidence coverage may still be partial. Not a signature or certification."
+}

@@ -1,0 +1,221 @@
+[
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19?fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-02T04:16:48.237822+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19?fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "library/WI-19",
+        "attributes": {
+          "id": "WI-19",
+          "outlineNumber": "5-1",
+          "type": "task",
+          "title": "Some Project Management Plan Task",
+          "description": {
+            "type": "text/html",
+            "value": "<span style=\"font-weight: bold;\">Description</span><br/> description of the task<br/><br/> <span style=\"font-weight: bold;\">Deliverables and Milestones</span><br/>description of  deliverables and milestones<br/><br/> <span style=\"font-weight: bold;\">Resources Needed</span><br/><br/><br/> <span style=\"font-weight: bold;\">Dependencies and Constraints</span><br/>link the dependencies as Work Item links<br/><br/> <span style=\"font-weight: bold;\">Risks and Contingencies</span><br/> fill the field risk"
+          },
+          "severity": "normal",
+          "priority": "25.0",
+          "status": "open",
+          "created": "2008-09-30T08:14:06.321Z",
+          "updated": "2026-12-02T00:57:34.180Z"
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "library"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/project"
+            }
+          },
+          "comments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/comments",
+              "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/attachments",
+              "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/attachments"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/plannedIn"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/categories"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/author"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/assignee"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/watches"
+            }
+          },
+          "linkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "library/WI-19/parent/library/WI-164"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedWorkItems",
+              "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems"
+            }
+          },
+          "module": {
+            "data": {
+              "type": "documents",
+              "id": "library/_default/Software Project Management Plan"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/module"
+            }
+          },
+          "backlinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/backlinkedWorkItems"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/externallyLinkedWorkItems"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedOslcResources"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/workRecords"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/votes"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedRevisions"
+            }
+          },
+          "approvals": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/approvals"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/testSteps"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19",
+          "portal": "http://localhost/polarion/redirect/project/library/workitem?id=WI-19"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:48.279906+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "library/WI-19/parent/library/WI-164",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/WI-164"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "library/WI-19"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems/parent/library/WI-164"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:48.306341+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:48.361036+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": []
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:16:48.407838+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": []
+    }
+  }
+]

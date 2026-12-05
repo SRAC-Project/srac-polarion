@@ -1,0 +1,729 @@
+{
+  "payload": {
+    "format": "srac-polarion-consolidated-evidence",
+    "formatVersion": "0.3",
+    "schemaStatus": "Repository proof-of-concept format; external SRAC schema conformance is unvalidated.",
+    "assembledAt": "2026-12-02T04:16:48.728360+00:00",
+    "evidenceRecord": {
+      "sourceInstance": "http://localhost/polarion",
+      "projectId": "library",
+      "objectId": "WI-19",
+      "objectType": "task",
+      "resolvedRevision": null,
+      "extractionTime": "2026-12-02T04:16:48.237835+00:00",
+      "title": "Some Project Management Plan Task",
+      "status": "open",
+      "description": {
+        "type": "text/html",
+        "value": "<span style=\"font-weight: bold;\">Description</span><br/> description of the task<br/><br/> <span style=\"font-weight: bold;\">Deliverables and Milestones</span><br/>description of  deliverables and milestones<br/><br/> <span style=\"font-weight: bold;\">Resources Needed</span><br/><br/><br/> <span style=\"font-weight: bold;\">Dependencies and Constraints</span><br/>link the dependencies as Work Item links<br/><br/> <span style=\"font-weight: bold;\">Risks and Contingencies</span><br/> fill the field risk"
+      },
+      "sourceAttributes": {
+        "id": "WI-19",
+        "outlineNumber": "5-1",
+        "type": "task",
+        "title": "Some Project Management Plan Task",
+        "description": {
+          "type": "text/html",
+          "value": "<span style=\"font-weight: bold;\">Description</span><br/> description of the task<br/><br/> <span style=\"font-weight: bold;\">Deliverables and Milestones</span><br/>description of  deliverables and milestones<br/><br/> <span style=\"font-weight: bold;\">Resources Needed</span><br/><br/><br/> <span style=\"font-weight: bold;\">Dependencies and Constraints</span><br/>link the dependencies as Work Item links<br/><br/> <span style=\"font-weight: bold;\">Risks and Contingencies</span><br/> fill the field risk"
+        },
+        "severity": "normal",
+        "priority": "25.0",
+        "status": "open",
+        "created": "2008-09-30T08:14:06.321Z",
+        "updated": "2026-12-02T00:57:34.180Z"
+      },
+      "sourceRelationships": {
+        "project": {
+          "data": {
+            "type": "projects",
+            "id": "library"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/project"
+          }
+        },
+        "comments": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/comments",
+            "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments"
+          }
+        },
+        "attachments": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/attachments",
+            "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/attachments"
+          }
+        },
+        "plannedIn": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/plannedIn"
+          }
+        },
+        "categories": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/categories"
+          }
+        },
+        "author": {
+          "data": {
+            "type": "users",
+            "id": "admin"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/author"
+          }
+        },
+        "assignee": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/assignee"
+          }
+        },
+        "watches": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/watches"
+          }
+        },
+        "linkedWorkItems": {
+          "data": [
+            {
+              "type": "linkedworkitems",
+              "id": "library/WI-19/parent/library/WI-164"
+            }
+          ],
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedWorkItems",
+            "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems"
+          }
+        },
+        "module": {
+          "data": {
+            "type": "documents",
+            "id": "library/_default/Software Project Management Plan"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/module"
+          }
+        },
+        "backlinkedWorkItems": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/backlinkedWorkItems"
+          }
+        },
+        "externallyLinkedWorkItems": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/externallyLinkedWorkItems"
+          }
+        },
+        "linkedOslcResources": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedOslcResources"
+          }
+        },
+        "workRecords": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/workRecords"
+          }
+        },
+        "votes": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/votes"
+          }
+        },
+        "linkedRevisions": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedRevisions"
+          }
+        },
+        "approvals": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/approvals"
+          }
+        },
+        "testSteps": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/testSteps"
+          }
+        }
+      },
+      "links": [
+        {
+          "sourceArtifact": "library/WI-19",
+          "targetArtifact": "library/WI-164",
+          "targetProject": "library",
+          "targetObject": "WI-164",
+          "targetRevision": null,
+          "role": "parent",
+          "direction": "outgoing",
+          "suspect": false,
+          "sourceResource": {
+            "type": "linkedworkitems",
+            "id": "library/WI-19/parent/library/WI-164",
+            "attributes": {
+              "role": "parent",
+              "suspect": false
+            },
+            "relationships": {
+              "workItem": {
+                "data": {
+                  "type": "workitems",
+                  "id": "library/WI-164"
+                }
+              },
+              "sourceWorkItem": {
+                "data": {
+                  "type": "workitems",
+                  "id": "library/WI-19"
+                }
+              }
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems/parent/library/WI-164"
+            }
+          }
+        }
+      ],
+      "approvals": [],
+      "comments": [],
+      "signatureEvidence": {
+        "extractionStatus": "complete_for_queried_resources",
+        "verificationMeaning": "Verified observations are fields returned by the authenticated Polarion API. They do not verify signer authentication, signing time, or signature validity.",
+        "workItem": "library/WI-19",
+        "retrievedAt": "2026-12-02T04:16:48.237835+00:00",
+        "approvalRetrieval": "success",
+        "commentRetrieval": "success",
+        "approvalRecords": [],
+        "eSignComments": [],
+        "correlations": [],
+        "workflowSignatureExtraction": {
+          "status": "unsupported_for_work_item_in_installed_sdk",
+          "basis": "Installed IWorkflowObject.getWorkflowSignatures() documentation identifies IWorkItem as unsupported; installed REST/SOAP interfaces expose no dedicated signature retrieval operation.",
+          "workflowTransition": null,
+          "signedRevision": null
+        },
+        "signatureValidation": {
+          "status": "unknown",
+          "signerAuthentication": "unknown",
+          "cryptographicSignatureValidity": "unknown",
+          "signingTime": null,
+          "signedContentBinding": "unknown",
+          "approvalTransitionTime": null
+        },
+        "limitations": [
+          "Comment matching is heuristic; title/body text is a source claim, not proof of an electronic signature.",
+          "A comment author is not automatically a verified signer; equal author and approver IDs establish only an identifier match.",
+          "Comment creation time is preserved as source metadata and is not substituted for signing or approval time.",
+          "Current API responses may include imported demo records and do not reconstruct the original signing audit trail.",
+          "Complete extraction refers to the returned approval/comment pages under the token user visibility, not complete signature evidence."
+        ],
+        "eSignCommentDiscovery": "none_returned"
+      },
+      "soapEvidence": {
+        "status": "retrieved",
+        "projectId": "library",
+        "objectId": "WI-19",
+        "startedAt": "2026-12-02T04:16:48.407868+00:00",
+        "authentication": "success",
+        "historyAvailable": true,
+        "history": [
+          {
+            "creation": "true",
+            "date": "2026-12-02T00:57:34.180Z",
+            "diffs": null,
+            "empty": "true",
+            "invalid": "false",
+            "revision": "1",
+            "user": "admin"
+          }
+        ],
+        "availableRevisions": [
+          "1"
+        ],
+        "historicalWorkItems": [
+          {
+            "revision": "1",
+            "status": "retrieved",
+            "workItems": [
+              {
+                "@uri": "subterra:data-service:objects:/default/library${WorkItem}WI-19%1",
+                "@unresolvable": "false",
+                "approvals": null,
+                "id": "WI-19",
+                "linkedWorkItems": {
+                  "LinkedWorkItem": {
+                    "role": {
+                      "id": "parent"
+                    },
+                    "suspect": "false",
+                    "workItemURI": "subterra:data-service:objects:/default/library${WorkItem}WI-164%1"
+                  }
+                },
+                "status": {
+                  "id": "open"
+                },
+                "title": "Some Project Management Plan Task"
+              }
+            ]
+          }
+        ],
+        "baselines": [],
+        "baselineSnapshots": [],
+        "revisionMetadata": [
+          {
+            "@uri": "subterra:data-service:objects:/default/${Revision}1",
+            "@unresolvable": "false",
+            "@type": "ns1:Revision",
+            "author": "admin",
+            "created": "2026-12-02T00:57:34.180Z",
+            "internalCommit": "false",
+            "linkedWorkItemURIs": null,
+            "message": "Polarion commit: Importing Polarion demo data",
+            "name": "1",
+            "repositoryName": "default"
+          }
+        ],
+        "approvalTiming": {
+          "status": "unknown",
+          "timestamp": null,
+          "reason": "History is preserved as evidence; approval event timing is not inferred."
+        },
+        "errors": [],
+        "checks": {
+          "getWorkItemById": "success",
+          "isHistoryAvailable": "success",
+          "generateHistory": "success",
+          "getRevisions": "success",
+          "queryWorkItemsInRevision": "success",
+          "queryBaselines": "success",
+          "getRevision": "success"
+        },
+        "limits": {
+          "historicalSnapshots": 10,
+          "baselineSnapshots": 10
+        },
+        "limitations": [
+          "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+          "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+          "History dates are repository observations, not automatically approval or signature times.",
+          "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response."
+        ],
+        "workItemUri": "subterra:data-service:objects:/default/library${WorkItem}WI-19",
+        "historicalSnapshotsTruncated": false,
+        "baselineSnapshotsTruncated": false,
+        "finishedAt": "2026-12-02T04:16:48.726871+00:00",
+        "sourceResponses": [
+          {
+            "service": "TrackerWebService",
+            "method": "getWorkItemById",
+            "parameters": [
+              [
+                "projectId",
+                "library"
+              ],
+              [
+                "workitemId",
+                "WI-19"
+              ]
+            ],
+            "retrievedAt": "2026-12-02T04:16:48.493545+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns3=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns4=\"http://ws.polarion.com/ProjectWebService-types\" xmlns:ns5=\"http://ws.polarion.com/types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getWorkItemByIdResponse><ns1:getWorkItemByIdReturn uri=\"subterra:data-service:objects:/default/library${WorkItem}WI-19\" unresolvable=\"false\" xsi:type=\"ns3:WorkItem\"><ns3:approvals /><ns3:assignee /><ns3:attachments /><ns3:author uri=\"subterra:data-service:objects:/default/${User}admin\" unresolvable=\"false\"><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:id>admin</ns4:id><ns4:lastActiveTime>2026-12-02T03:53:21.545Z</ns4:lastActiveTime><ns4:name>System Administrator</ns4:name><ns4:voteURIs /><ns4:watcheURIs /></ns3:author><ns3:categories /><ns3:comments /><ns3:created>2008-09-30T08:14:06.321Z</ns3:created><ns3:description><ns5:type>text/html</ns5:type><ns5:content>&lt;span style=\"font-weight: bold;\"&gt;Description&lt;/span&gt;&lt;br/&gt; description of the task&lt;br/&gt;&lt;br/&gt; &lt;span style=\"font-weight: bold;\"&gt;Deliverables and Milestones&lt;/span&gt;&lt;br/&gt;description of  deliverables and milestones&lt;br/&gt;&lt;br/&gt; &lt;span style=\"font-weight: bold;\"&gt;Resources Needed&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt; &lt;span style=\"font-weight: bold;\"&gt;Dependencies and Constraints&lt;/span&gt;&lt;br/&gt;link the dependencies as Work Item links&lt;br/&gt;&lt;br/&gt; &lt;span style=\"font-weight: bold;\"&gt;Risks and Contingencies&lt;/span&gt;&lt;br/&gt; fill the field risk</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns3:description><ns3:externallyLinkedWorkItems /><ns3:hyperlinks /><ns3:id>WI-19</ns3:id><ns3:linkedOslcResources /><ns3:linkedRevisions /><ns3:linkedRevisionsDerived /><ns3:linkedWorkItems><ns3:LinkedWorkItem><ns3:role><ns3:id>parent</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/library${WorkItem}WI-164</ns3:workItemURI></ns3:LinkedWorkItem></ns3:linkedWorkItems><ns3:linkedWorkItemsDerived /><ns3:location>default:/library/modules/_default/Software Project Management Plan/workitems/WI-19/workitem.xml</ns3:location><ns3:moduleURI>subterra:data-service:objects:/default/library${Module}{moduleFolder}_default#Software Project Management Plan</ns3:moduleURI><ns3:outlineNumber>5-1</ns3:outlineNumber><ns3:plannedInURIs /><ns3:planningConstraints /><ns3:priority><ns3:id>25.0</ns3:id></ns3:priority><ns3:project uri=\"subterra:data-service:objects:/default/library${Project}library\" unresolvable=\"false\"><ns4:active>true</ns4:active><ns4:id>library</ns4:id><ns4:location>default:/library/.polarion/polarion-project.xml</ns4:location><ns4:name>Document Library</ns4:name><ns4:projectGroupURI>subterra:data-service:objects:/default/${ProjectGroup}Group</ns4:projectGroupURI><ns4:trackerPrefix>WI</ns4:trackerPrefix></ns3:project><ns3:severity><ns3:id>normal</ns3:id></ns3:severity><ns3:status><ns3:id>open</ns3:id></ns3:status><ns3:title>Some Project Management Plan Task</ns3:title><ns3:type><ns3:id>task</ns3:id></ns3:type><ns3:updated>2026-12-02T00:57:34.180Z</ns3:updated><ns3:workRecords /></ns1:getWorkItemByIdReturn></ns1:getWorkItemByIdResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "isHistoryAvailable",
+            "parameters": [],
+            "retrievedAt": "2026-12-02T04:16:48.525045+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:isHistoryAvailableResponse><ns1:isHistoryAvailableReturn>true</ns1:isHistoryAvailableReturn></ns1:isHistoryAvailableResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "generateHistory",
+            "parameters": [
+              [
+                "workitemURI",
+                "subterra:data-service:objects:/default/library${WorkItem}WI-19"
+              ],
+              [
+                "ignoredFields",
+                null
+              ],
+              [
+                "fieldOrder",
+                null
+              ]
+            ],
+            "retrievedAt": "2026-12-02T04:16:48.566617+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\"><ns1:generateHistoryResponse><ns1:generateHistoryReturn><ns2:creation>true</ns2:creation><ns2:date>2026-12-02T00:57:34.180Z</ns2:date><ns2:diffs /><ns2:empty>true</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>1</ns2:revision><ns2:user>admin</ns2:user></ns1:generateHistoryReturn></ns1:generateHistoryResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "getRevisions",
+            "parameters": [
+              [
+                "in0",
+                "subterra:data-service:objects:/default/library${WorkItem}WI-19"
+              ]
+            ],
+            "retrievedAt": "2026-12-02T04:16:48.606141+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:getRevisionsResponse><ns1:getRevisionsReturn>1</ns1:getRevisionsReturn></ns1:getRevisionsResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "queryWorkItemsInRevision",
+            "parameters": [
+              [
+                "query",
+                "project.id:\"library\" AND id:\"WI-19\""
+              ],
+              [
+                "sort",
+                "id"
+              ],
+              [
+                "revision",
+                "1"
+              ],
+              [
+                "fields",
+                "id"
+              ],
+              [
+                "fields",
+                "title"
+              ],
+              [
+                "fields",
+                "status"
+              ],
+              [
+                "fields",
+                "approvals"
+              ],
+              [
+                "fields",
+                "linkedWorkItems"
+              ]
+            ],
+            "retrievedAt": "2026-12-02T04:16:48.643076+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\"><ns1:queryWorkItemsInRevisionResponse><ns1:queryWorkItemsInRevisionReturn uri=\"subterra:data-service:objects:/default/library${WorkItem}WI-19%1\" unresolvable=\"false\"><ns2:approvals /><ns2:id>WI-19</ns2:id><ns2:linkedWorkItems><ns2:LinkedWorkItem><ns2:role><ns2:id>parent</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/library${WorkItem}WI-164%1</ns2:workItemURI></ns2:LinkedWorkItem></ns2:linkedWorkItems><ns2:status><ns2:id>open</ns2:id></ns2:status><ns2:title>Some Project Management Plan Task</ns2:title></ns1:queryWorkItemsInRevisionReturn></ns1:queryWorkItemsInRevisionResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "queryBaselines",
+            "parameters": [
+              [
+                "query",
+                "project.id:\"library\""
+              ],
+              [
+                "sort",
+                "id"
+              ]
+            ],
+            "retrievedAt": "2026-12-02T04:16:48.663075+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:queryBaselinesResponse /></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "getRevision",
+            "parameters": [
+              [
+                "repositoryName",
+                "default"
+              ],
+              [
+                "revisionId",
+                "1"
+              ]
+            ],
+            "retrievedAt": "2026-12-02T04:16:48.704043+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns3=\"http://ws.polarion.com/types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getRevisionResponse><ns1:getRevisionReturn uri=\"subterra:data-service:objects:/default/${Revision}1\" unresolvable=\"false\" xsi:type=\"ns1:Revision\"><ns3:author>admin</ns3:author><ns3:created>2026-12-02T00:57:34.180Z</ns3:created><ns3:internalCommit>false</ns3:internalCommit><ns3:linkedWorkItemURIs /><ns3:message>Polarion commit: Importing Polarion demo data</ns3:message><ns3:name>1</ns3:name><ns3:repositoryName>default</ns3:repositoryName></ns1:getRevisionReturn></ns1:getRevisionResponse></ns0:Body>"
+          }
+        ]
+      }
+    },
+    "coverageReport": {
+      "evidenceScope": "Single work item, REST + SOAP history and baseline discovery",
+      "coverage": {
+        "artifactIdentity": "partial",
+        "workItems": "partial",
+        "relationships": "partial",
+        "approvalStatus": "complete",
+        "collections": "unavailable",
+        "baselines": "unavailable",
+        "approvalTiming": "unavailable",
+        "workflowSignatures": "unavailable",
+        "electronicSignatures": "unavailable",
+        "signatureSupportingEvidence": "partial",
+        "comments": "complete",
+        "baselineDiscovery": "complete",
+        "historicalWorkItems": "partial",
+        "approvalHistory": "partial"
+      },
+      "notes": [
+        "REST/SOAP export; historical snapshots, raw history, and project baseline discovery supplement REST evidence. Baseline membership, collections, approval event timing, and native workflow signatures are not fully extracted.",
+        "The export is not a certification or a claim of complete project evidence.",
+        "No source revision returned; related requests cannot be pinned to the same revision.",
+        "API-observed approvals and e-sign comments are supporting evidence only. Signer authentication, signing time, signed content binding, and signature validity remain unknown.",
+        "Relationship coverage includes internal incoming/outgoing work item links only; external and OSLC links are not extracted.",
+        "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+        "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+        "History dates are repository observations, not automatically approval or signature times.",
+        "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response."
+      ]
+    },
+    "provenance": {
+      "sourceInstance": "http://localhost/polarion",
+      "projectId": "library",
+      "resolvedRevision": null,
+      "extractionTime": "2026-12-02T04:16:48.237835+00:00",
+      "sourceSystem": "Polarion",
+      "artifact": "WI-19",
+      "retrievalMethod": "REST + SOAP",
+      "requestedRevision": null,
+      "revisionConsistency": "unverified",
+      "soapAuthentication": "success",
+      "soapStartedAt": "2026-12-02T04:16:48.407868+00:00",
+      "soapFinishedAt": "2026-12-02T04:16:48.726871+00:00",
+      "soapHistoricalRevisions": [
+        "1"
+      ],
+      "crossProtocolSnapshotConsistency": "unverified"
+    },
+    "restResponses": [
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19?fields%5Bworkitems%5D=%40all",
+        "retrievedAt": "2026-12-02T04:16:48.237822+00:00",
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19?fields%5Bworkitems%5D=%40all"
+          },
+          "data": {
+            "type": "workitems",
+            "id": "library/WI-19",
+            "attributes": {
+              "id": "WI-19",
+              "outlineNumber": "5-1",
+              "type": "task",
+              "title": "Some Project Management Plan Task",
+              "description": {
+                "type": "text/html",
+                "value": "<span style=\"font-weight: bold;\">Description</span><br/> description of the task<br/><br/> <span style=\"font-weight: bold;\">Deliverables and Milestones</span><br/>description of  deliverables and milestones<br/><br/> <span style=\"font-weight: bold;\">Resources Needed</span><br/><br/><br/> <span style=\"font-weight: bold;\">Dependencies and Constraints</span><br/>link the dependencies as Work Item links<br/><br/> <span style=\"font-weight: bold;\">Risks and Contingencies</span><br/> fill the field risk"
+              },
+              "severity": "normal",
+              "priority": "25.0",
+              "status": "open",
+              "created": "2008-09-30T08:14:06.321Z",
+              "updated": "2026-12-02T00:57:34.180Z"
+            },
+            "relationships": {
+              "project": {
+                "data": {
+                  "type": "projects",
+                  "id": "library"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/project"
+                }
+              },
+              "comments": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/comments",
+                  "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments"
+                }
+              },
+              "attachments": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/attachments",
+                  "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/attachments"
+                }
+              },
+              "plannedIn": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/plannedIn"
+                }
+              },
+              "categories": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/categories"
+                }
+              },
+              "author": {
+                "data": {
+                  "type": "users",
+                  "id": "admin"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/author"
+                }
+              },
+              "assignee": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/assignee"
+                }
+              },
+              "watches": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/watches"
+                }
+              },
+              "linkedWorkItems": {
+                "data": [
+                  {
+                    "type": "linkedworkitems",
+                    "id": "library/WI-19/parent/library/WI-164"
+                  }
+                ],
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedWorkItems",
+                  "related": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems"
+                }
+              },
+              "module": {
+                "data": {
+                  "type": "documents",
+                  "id": "library/_default/Software Project Management Plan"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/module"
+                }
+              },
+              "backlinkedWorkItems": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/backlinkedWorkItems"
+                }
+              },
+              "externallyLinkedWorkItems": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/externallyLinkedWorkItems"
+                }
+              },
+              "linkedOslcResources": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedOslcResources"
+                }
+              },
+              "workRecords": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/workRecords"
+                }
+              },
+              "votes": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/votes"
+                }
+              },
+              "linkedRevisions": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/linkedRevisions"
+                }
+              },
+              "approvals": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/approvals"
+                }
+              },
+              "testSteps": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/relationships/testSteps"
+                }
+              }
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19",
+              "portal": "http://localhost/polarion/redirect/project/library/workitem?id=WI-19"
+            }
+          }
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-02T04:16:48.279906+00:00",
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": [
+            {
+              "type": "linkedworkitems",
+              "id": "library/WI-19/parent/library/WI-164",
+              "attributes": {
+                "role": "parent",
+                "suspect": false
+              },
+              "relationships": {
+                "workItem": {
+                  "data": {
+                    "type": "workitems",
+                    "id": "library/WI-164"
+                  }
+                },
+                "sourceWorkItem": {
+                  "data": {
+                    "type": "workitems",
+                    "id": "library/WI-19"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/linkedworkitems/parent/library/WI-164"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-02T04:16:48.306341+00:00",
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": []
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-02T04:16:48.361036+00:00",
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": []
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-02T04:16:48.407838+00:00",
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/library/workitems/WI-19/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": []
+        }
+      }
+    ],
+    "verificationMeaning": "API observations are preserved as evidence. Signature validity and unknown event times are not inferred."
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "scope": "payload",
+    "serialization": "UTF-8 JSON using Python json.dumps(sort_keys=True, separators=(\",\", \":\"), ensure_ascii=False), without trailing newline.",
+    "sha256": "7b39cf6dc716e739174f0db2dafec0999b3c14c4ddc6ed0fd853d83be7658fa2",
+    "meaning": "Integrity check, not a digital signature or independent proof of authenticity/completeness."
+  }
+}

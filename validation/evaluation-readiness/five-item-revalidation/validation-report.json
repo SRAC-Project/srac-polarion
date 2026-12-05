@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-03T17:33:04.023751+00:00",
+  "scope": "Read-only live validation on existing local Polarion demo data",
+  "validationScope": "Specified work-item cohort; no claim of full project, baseline membership, or production coverage.",
+  "positiveCases": [
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-313",
+      "objectType": "systemrequirement",
+      "status": "approved",
+      "restApprovalCount": 1,
+      "eSignCommentCount": 1,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "C:\\Users\\devashrid\\Documents\\Codex\\2026-12-01\\c\\outputs\\evaluation-readiness\\polarion-only-five-item-complete\\drivepilot-DP-313\\consolidated-evidence.json"
+    },
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-314",
+      "objectType": "systemrequirement",
+      "status": "approved",
+      "restApprovalCount": 1,
+      "eSignCommentCount": 1,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "C:\\Users\\devashrid\\Documents\\Codex\\2026-12-01\\c\\outputs\\evaluation-readiness\\polarion-only-five-item-complete\\drivepilot-DP-314\\consolidated-evidence.json"
+    },
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-315",
+      "objectType": "systemrequirement",
+      "status": "approved",
+      "restApprovalCount": 1,
+      "eSignCommentCount": 1,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "C:\\Users\\devashrid\\Documents\\Codex\\2026-12-01\\c\\outputs\\evaluation-readiness\\polarion-only-five-item-complete\\drivepilot-DP-315\\consolidated-evidence.json"
+    },
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-316",
+      "objectType": "systemrequirement",
+      "status": "approved",
+      "restApprovalCount": 1,
+      "eSignCommentCount": 1,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "C:\\Users\\devashrid\\Documents\\Codex\\2026-12-01\\c\\outputs\\evaluation-readiness\\polarion-only-five-item-complete\\drivepilot-DP-316\\consolidated-evidence.json"
+    },
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-317",
+      "objectType": "systemrequirement",
+      "status": "approved",
+      "restApprovalCount": 1,
+      "eSignCommentCount": 1,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "C:\\Users\\devashrid\\Documents\\Codex\\2026-12-01\\c\\outputs\\evaluation-readiness\\polarion-only-five-item-complete\\drivepilot-DP-317\\consolidated-evidence.json"
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "nonexistent_work_item",
+      "outcome": "passed",
+      "observed": "HTTP 404; main evidence export aborted"
+    },
+    {
+      "case": "invalid_history_revision",
+      "outcome": "passed",
+      "observed": "REST evidence preserved; SOAP failures recorded explicitly; no historical snapshot fabricated"
+    }
+  ],
+  "limitations": [
+    "Live historical data exposed revision 1 only; multi-revision ordering and limits were tested with synthetic fixtures.",
+    "Live results are imported demo data and do not validate a production signing audit trail.",
+    "Permission/authentication failures, missing baselines, malformed snapshots, and transport faults are covered by unit tests."
+  ]
+}

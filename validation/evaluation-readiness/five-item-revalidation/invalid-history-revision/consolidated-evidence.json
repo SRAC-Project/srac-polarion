@@ -1,0 +1,1146 @@
+{
+  "payload": {
+    "format": "srac-polarion-consolidated-evidence",
+    "formatVersion": "0.3",
+    "schemaStatus": "Repository proof-of-concept format; external SRAC schema conformance is unvalidated.",
+    "assembledAt": "2026-12-03T17:33:03.529135+00:00",
+    "evidenceRecord": {
+      "sourceInstance": "http://localhost/polarion",
+      "projectId": "drivepilot",
+      "objectId": "DP-313",
+      "objectType": "systemrequirement",
+      "resolvedRevision": null,
+      "extractionTime": "2026-12-03T17:33:02.951298+00:00",
+      "title": "DrivePilot shall easily engage operations while the vehicle is at rest.",
+      "status": "approved",
+      "description": {
+        "type": "text/html",
+        "value": "DrivePilot shall easily engage operations while the vehicle is at rest."
+      },
+      "sourceAttributes": {
+        "id": "DP-313",
+        "outlineNumber": "3.1-1",
+        "type": "systemrequirement",
+        "title": "DrivePilot shall easily engage operations while the vehicle is at rest.",
+        "description": {
+          "type": "text/html",
+          "value": "DrivePilot shall easily engage operations while the vehicle is at rest."
+        },
+        "severity": "must_have",
+        "priority": "50.0",
+        "status": "approved",
+        "created": "2017-05-21T20:52:59.826Z",
+        "updated": "2026-12-02T00:57:34.180Z",
+        "noSoftwareCoverage": false
+      },
+      "sourceRelationships": {
+        "project": {
+          "data": {
+            "type": "projects",
+            "id": "drivepilot"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/project"
+          }
+        },
+        "comments": {
+          "data": [
+            {
+              "type": "workitem_comments",
+              "id": "drivepilot/DP-313/1"
+            }
+          ],
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/comments",
+            "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments"
+          }
+        },
+        "attachments": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/attachments",
+            "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/attachments"
+          }
+        },
+        "plannedIn": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/plannedIn"
+          }
+        },
+        "categories": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/categories"
+          }
+        },
+        "author": {
+          "data": {
+            "type": "users",
+            "id": "admin"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/author"
+          }
+        },
+        "assignee": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/assignee"
+          }
+        },
+        "watches": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/watches"
+          }
+        },
+        "targetVersion": {
+          "data": {
+            "type": "plans",
+            "id": "drivepilot/Version_1_0"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/targetVersion"
+          }
+        },
+        "linkedWorkItems": {
+          "data": [
+            {
+              "type": "linkedworkitems",
+              "id": "drivepilot/DP-313/parent/drivepilot/DP-312"
+            }
+          ],
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/linkedWorkItems",
+            "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems"
+          }
+        },
+        "module": {
+          "data": {
+            "type": "documents",
+            "id": "drivepilot/Requirements/System Requirement Specification"
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/module"
+          }
+        },
+        "backlinkedWorkItems": {
+          "data": [
+            {
+              "type": "linkedworkitems",
+              "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313"
+            }
+          ],
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/backlinkedWorkItems"
+          }
+        },
+        "externallyLinkedWorkItems": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/externallyLinkedWorkItems"
+          }
+        },
+        "linkedOslcResources": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/linkedOslcResources"
+          }
+        },
+        "workRecords": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/workRecords"
+          }
+        },
+        "votes": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/votes"
+          }
+        },
+        "linkedRevisions": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/linkedRevisions"
+          }
+        },
+        "approvals": {
+          "data": [
+            {
+              "type": "workitem_approvals",
+              "id": "drivepilot/DP-313/rProject"
+            }
+          ],
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/approvals"
+          }
+        },
+        "testSteps": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/testSteps"
+          }
+        }
+      },
+      "links": [
+        {
+          "sourceArtifact": "drivepilot/DP-313",
+          "targetArtifact": "drivepilot/DP-312",
+          "targetProject": "drivepilot",
+          "targetObject": "DP-312",
+          "targetRevision": null,
+          "role": "parent",
+          "direction": "outgoing",
+          "suspect": false,
+          "sourceResource": {
+            "type": "linkedworkitems",
+            "id": "drivepilot/DP-313/parent/drivepilot/DP-312",
+            "attributes": {
+              "role": "parent",
+              "suspect": false
+            },
+            "relationships": {
+              "workItem": {
+                "data": {
+                  "type": "workitems",
+                  "id": "drivepilot/DP-312"
+                }
+              },
+              "sourceWorkItem": {
+                "data": {
+                  "type": "workitems",
+                  "id": "drivepilot/DP-313"
+                }
+              }
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems/parent/drivepilot/DP-312"
+            }
+          },
+          "relatedArtifactAccess": {
+            "relatedArtifact": "drivepilot/DP-312",
+            "status": "accessible",
+            "httpStatus": 200
+          }
+        },
+        {
+          "sourceArtifact": "sracvalidation/SRAC-511",
+          "targetArtifact": "drivepilot/DP-313",
+          "targetProject": "drivepilot",
+          "targetObject": "DP-313",
+          "targetRevision": null,
+          "role": "duplicates",
+          "direction": "incoming",
+          "suspect": false,
+          "sourceResource": {
+            "type": "linkedworkitems",
+            "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313",
+            "attributes": {
+              "role": "duplicates",
+              "suspect": false
+            },
+            "relationships": {
+              "workItem": {
+                "data": {
+                  "type": "workitems",
+                  "id": "sracvalidation/SRAC-511"
+                }
+              },
+              "sourceWorkItem": {
+                "data": {
+                  "type": "workitems",
+                  "id": "drivepilot/DP-313"
+                }
+              }
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/duplicates/drivepilot/DP-313"
+            }
+          },
+          "relatedArtifactAccess": {
+            "relatedArtifact": "sracvalidation/SRAC-511",
+            "status": "accessible",
+            "httpStatus": 200
+          }
+        }
+      ],
+      "approvals": [
+        {
+          "approver": "rProject",
+          "state": "approved",
+          "approvalChangeTime": null,
+          "approvalChangeSource": null,
+          "timeConfidence": "unknown",
+          "evidenceSource": "Polarion REST approvals",
+          "sourceResource": {
+            "type": "workitem_approvals",
+            "id": "drivepilot/DP-313/rProject",
+            "attributes": {
+              "status": "approved"
+            },
+            "relationships": {
+              "user": {
+                "data": {
+                  "type": "users",
+                  "id": "rProject"
+                }
+              }
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals/rProject"
+            }
+          }
+        }
+      ],
+      "relationshipEnumeration": {
+        "outgoing": "retrieved",
+        "incoming": "retrieved",
+        "scope": "visible_to_authenticated_principal",
+        "completeRelationshipSet": "not_established"
+      },
+      "comments": [
+        {
+          "type": "workitem_comments",
+          "id": "drivepilot/DP-313/1",
+          "attributes": {
+            "id": "1",
+            "created": "2017-05-23T08:25:41.167Z",
+            "title": "Item was e-signed",
+            "text": {
+              "type": "text/html",
+              "value": "Approval verdict: <img class=\"polarion-no-style-cleanup\" src=\"/polarion/ria/images/actions/tick.png\" style=\"vertical-align:text-bottom;\" /> Approved"
+            },
+            "resolved": false
+          },
+          "relationships": {
+            "author": {
+              "data": {
+                "type": "users",
+                "id": "rProject"
+              }
+            },
+            "project": {
+              "data": {
+                "type": "projects",
+                "id": "drivepilot"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments/1"
+          }
+        }
+      ],
+      "signatureEvidence": {
+        "extractionStatus": "complete_for_queried_resources",
+        "verificationMeaning": "Verified observations are fields returned by the authenticated Polarion API. They do not verify signer authentication, signing time, or signature validity.",
+        "workItem": "drivepilot/DP-313",
+        "retrievedAt": "2026-12-03T17:33:02.951298+00:00",
+        "approvalRetrieval": "success",
+        "commentRetrieval": "success",
+        "approvalRecords": [
+          {
+            "sourceResourceId": "drivepilot/DP-313/rProject",
+            "sourceApi": "REST approvals",
+            "observationStatus": "verified_api_observation",
+            "approver": "rProject",
+            "state": "approved",
+            "approvalChangeTime": null,
+            "signatureValidity": "unknown",
+            "sourceResource": {
+              "type": "workitem_approvals",
+              "id": "drivepilot/DP-313/rProject",
+              "attributes": {
+                "status": "approved"
+              },
+              "relationships": {
+                "user": {
+                  "data": {
+                    "type": "users",
+                    "id": "rProject"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals/rProject"
+              }
+            }
+          }
+        ],
+        "eSignComments": [
+          {
+            "sourceResourceId": "drivepilot/DP-313/1",
+            "sourceApi": "REST comments",
+            "observationStatus": "verified_api_observation",
+            "selectionMethod": "title_or_body_text_heuristic",
+            "sourceTitle": "Item was e-signed",
+            "sourceText": {
+              "type": "text/html",
+              "value": "Approval verdict: <img class=\"polarion-no-style-cleanup\" src=\"/polarion/ria/images/actions/tick.png\" style=\"vertical-align:text-bottom;\" /> Approved"
+            },
+            "sourceTextPlain": "Approval verdict: Approved",
+            "sourceCommentAuthor": "rProject",
+            "sourceCommentCreatedAt": "2017-05-23T08:25:41.167Z",
+            "commentCreatedAtMeaning": "Timestamp recorded on the source comment; not verified signing or approval time.",
+            "claimedSigningEvent": "unverified_source_comment_claim",
+            "verifiedSigner": null,
+            "verifiedSigningTime": null,
+            "signatureValidity": "unknown",
+            "sourceResource": {
+              "type": "workitem_comments",
+              "id": "drivepilot/DP-313/1",
+              "attributes": {
+                "id": "1",
+                "created": "2017-05-23T08:25:41.167Z",
+                "title": "Item was e-signed",
+                "text": {
+                  "type": "text/html",
+                  "value": "Approval verdict: <img class=\"polarion-no-style-cleanup\" src=\"/polarion/ria/images/actions/tick.png\" style=\"vertical-align:text-bottom;\" /> Approved"
+                },
+                "resolved": false
+              },
+              "relationships": {
+                "author": {
+                  "data": {
+                    "type": "users",
+                    "id": "rProject"
+                  }
+                },
+                "project": {
+                  "data": {
+                    "type": "projects",
+                    "id": "drivepilot"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments/1"
+              }
+            }
+          }
+        ],
+        "correlations": [
+          {
+            "approvalResourceId": "drivepilot/DP-313/rProject",
+            "commentResourceId": "drivepilot/DP-313/1",
+            "accountId": "rProject",
+            "sameAccountId": true,
+            "meaning": "Observed identifier equality only; causal relationship and signer authentication remain unknown."
+          }
+        ],
+        "workflowSignatureExtraction": {
+          "status": "unsupported_for_work_item_in_installed_sdk",
+          "basis": "Installed IWorkflowObject.getWorkflowSignatures() documentation identifies IWorkItem as unsupported; installed REST/SOAP interfaces expose no dedicated signature retrieval operation.",
+          "workflowTransition": null,
+          "signedRevision": null
+        },
+        "signatureValidation": {
+          "status": "unknown",
+          "signerAuthentication": "unknown",
+          "cryptographicSignatureValidity": "unknown",
+          "signingTime": null,
+          "signedContentBinding": "unknown",
+          "approvalTransitionTime": null
+        },
+        "limitations": [
+          "Comment matching is heuristic; title/body text is a source claim, not proof of an electronic signature.",
+          "A comment author is not automatically a verified signer; equal author and approver IDs establish only an identifier match.",
+          "Comment creation time is preserved as source metadata and is not substituted for signing or approval time.",
+          "Current API responses may include imported demo records and do not reconstruct the original signing audit trail.",
+          "Complete extraction refers to the returned approval/comment pages under the token user visibility, not complete signature evidence."
+        ],
+        "eSignCommentDiscovery": "found"
+      },
+      "soapEvidence": {
+        "status": "partial",
+        "projectId": "drivepilot",
+        "objectId": "DP-313",
+        "startedAt": "2026-12-03T17:33:03.229097+00:00",
+        "authentication": "success",
+        "historyAvailable": true,
+        "history": [
+          {
+            "creation": "true",
+            "date": "2026-12-02T00:57:34.180Z",
+            "diffs": null,
+            "empty": "true",
+            "invalid": "false",
+            "revision": "1",
+            "user": "admin"
+          }
+        ],
+        "availableRevisions": [
+          "1"
+        ],
+        "historicalWorkItems": [
+          {
+            "revision": "999999999",
+            "status": "not_returned",
+            "workItems": []
+          }
+        ],
+        "baselines": [
+          {
+            "@uri": "subterra:data-service:objects:/default/drivepilot${Baseline}1",
+            "@unresolvable": "false",
+            "author": {
+              "@uri": "subterra:data-service:objects:/default/${User}admin",
+              "@unresolvable": "false",
+              "disabledNotifications": "false",
+              "id": "admin",
+              "lastActiveTime": "2026-12-03T17:31:27.614Z",
+              "name": "System Administrator",
+              "voteURIs": null,
+              "watcheURIs": null
+            },
+            "baseObjectURI": "subterra:data-service:objects:/default/drivepilot${Module}{moduleFolder}Requirements#System Requirement Specification%1",
+            "baseRevision": "1",
+            "id": "1",
+            "name": "Version 1.0",
+            "project": {
+              "@uri": "subterra:data-service:objects:/default/drivepilot${Project}drivepilot",
+              "@unresolvable": "false",
+              "active": "true",
+              "color": "#2A989B",
+              "description": {
+                "type": "text/plain",
+                "content": "This model project demonstrates how an actual project might be set up using the 'V-Model Template'.",
+                "contentLossy": "false"
+              },
+              "icon": "/polarion/icons/default/topicIcons/App_984-demo-drive-pilot.svg",
+              "id": "drivepilot",
+              "lead": {
+                "@uri": "subterra:data-service:objects:/default/${User}rProject",
+                "@unresolvable": "false",
+                "description": {
+                  "type": "text/plain",
+                  "content": null,
+                  "contentLossy": "false"
+                },
+                "disabledNotifications": "false",
+                "email": null,
+                "id": "rProject",
+                "name": "Rea Project",
+                "voteURIs": {
+                  "SubterraURI": [
+                    "subterra:data-service:objects:/default/elibrary${WorkItem}EL-7",
+                    "subterra:data-service:objects:/default/elibrary${WorkItem}EL-8",
+                    "subterra:data-service:objects:/default/elibrary${WorkItem}EL-10"
+                  ]
+                },
+                "watcheURIs": null
+              },
+              "location": "default:/Demo Projects/drivepilot/.polarion/polarion-project.xml",
+              "name": "Drive Pilot",
+              "projectGroupURI": "subterra:data-service:objects:/default/--Demo Projects${ProjectGroup}Group",
+              "start": "2017-05-27",
+              "trackerPrefix": "DP"
+            }
+          }
+        ],
+        "baselineSnapshots": [],
+        "revisionMetadata": [],
+        "approvalTiming": {
+          "status": "unknown",
+          "timestamp": null,
+          "reason": "History is preserved as evidence; approval event timing is not inferred."
+        },
+        "errors": [
+          {
+            "method": "getRevision",
+            "message": "Revision metadata identity mismatch; rejected row."
+          }
+        ],
+        "checks": {
+          "getWorkItemById": "success",
+          "isHistoryAvailable": "success",
+          "generateHistory": "success",
+          "getRevisions": "success",
+          "queryWorkItemsInRevision": "success",
+          "queryBaselines": "success",
+          "getRevision": "success"
+        },
+        "limits": {
+          "historicalSnapshots": 10,
+          "baselineSnapshots": 0
+        },
+        "limitations": [
+          "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+          "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+          "History dates are repository observations, not automatically approval or signature times.",
+          "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response."
+        ],
+        "workItemUri": "subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313",
+        "historicalSnapshotsTruncated": false,
+        "baselineSnapshotsTruncated": true,
+        "finishedAt": "2026-12-03T17:33:03.528787+00:00",
+        "sourceResponses": [
+          {
+            "service": "TrackerWebService",
+            "method": "getWorkItemById",
+            "parameters": [
+              [
+                "projectId",
+                "drivepilot"
+              ],
+              [
+                "workitemId",
+                "DP-313"
+              ]
+            ],
+            "retrievedAt": "2026-12-03T17:33:03.339257+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns3=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns4=\"http://ws.polarion.com/ProjectWebService-types\" xmlns:ns5=\"http://ws.polarion.com/types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getWorkItemByIdResponse><ns1:getWorkItemByIdReturn uri=\"subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313\" unresolvable=\"false\" xsi:type=\"ns3:WorkItem\"><ns3:approvals><ns3:Approval><ns3:status><ns3:id>approved</ns3:id></ns3:status><ns3:user uri=\"subterra:data-service:objects:/default/${User}rProject\" unresolvable=\"false\"><ns4:description><ns5:type>text/plain</ns5:type><ns5:content /><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:email /><ns4:id>rProject</ns4:id><ns4:name>Rea Project</ns4:name><ns4:voteURIs><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-7</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-8</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-10</ns5:SubterraURI></ns4:voteURIs><ns4:watcheURIs /></ns3:user></ns3:Approval></ns3:approvals><ns3:assignee /><ns3:attachments /><ns3:author uri=\"subterra:data-service:objects:/default/${User}admin\" unresolvable=\"false\"><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:id>admin</ns4:id><ns4:lastActiveTime>2026-12-03T17:31:27.614Z</ns4:lastActiveTime><ns4:name>System Administrator</ns4:name><ns4:voteURIs /><ns4:watcheURIs /></ns3:author><ns3:categories /><ns3:comments><ns3:Comment uri=\"subterra:data-service:objects:/default/drivepilot${Comment}{WorkItem}DP-313#1\" unresolvable=\"false\"><ns3:author uri=\"subterra:data-service:objects:/default/${User}rProject\" unresolvable=\"false\"><ns4:description><ns5:type>text/plain</ns5:type><ns5:content /><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:email /><ns4:id>rProject</ns4:id><ns4:name>Rea Project</ns4:name><ns4:voteURIs><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-7</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-8</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-10</ns5:SubterraURI></ns4:voteURIs><ns4:watcheURIs /></ns3:author><ns3:childCommentURIs /><ns3:created>2017-05-23T08:25:41.167Z</ns3:created><ns3:id>1</ns3:id><ns3:resolved>false</ns3:resolved><ns3:tags><ns3:EnumOptionId><ns3:id>secure</ns3:id></ns3:EnumOptionId></ns3:tags><ns3:text><ns5:type>text/html</ns5:type><ns5:content>Approval verdict: &lt;img class=\"polarion-no-style-cleanup\" src=\"/polarion/ria/images/actions/tick.png\" style=\"vertical-align:text-bottom;\" /&gt; Approved</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns3:text><ns3:title>Item was e-signed</ns3:title><ns3:visibleTo /></ns3:Comment></ns3:comments><ns3:created>2017-05-21T20:52:59.826Z</ns3:created><ns3:description><ns5:type>text/html</ns5:type><ns5:content>DrivePilot shall easily engage operations while the vehicle is at rest.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns3:description><ns3:externallyLinkedWorkItems /><ns3:hyperlinks /><ns3:id>DP-313</ns3:id><ns3:linkedOslcResources /><ns3:linkedRevisions /><ns3:linkedRevisionsDerived /><ns3:linkedWorkItems><ns3:LinkedWorkItem><ns3:role><ns3:id>parent</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/drivepilot${WorkItem}DP-312</ns3:workItemURI></ns3:LinkedWorkItem></ns3:linkedWorkItems><ns3:linkedWorkItemsDerived><ns3:LinkedWorkItem><ns3:role><ns3:id>duplicates</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511</ns3:workItemURI></ns3:LinkedWorkItem></ns3:linkedWorkItemsDerived><ns3:location>default:/Demo Projects/drivepilot/modules/Requirements/System Requirement Specification/workitems/DP-313/workitem.xml</ns3:location><ns3:moduleURI>subterra:data-service:objects:/default/drivepilot${Module}{moduleFolder}Requirements#System Requirement Specification</ns3:moduleURI><ns3:outlineNumber>3.1-1</ns3:outlineNumber><ns3:plannedInURIs /><ns3:planningConstraints /><ns3:previousStatus><ns3:id>inReview</ns3:id></ns3:previousStatus><ns3:priority><ns3:id>50.0</ns3:id></ns3:priority><ns3:project uri=\"subterra:data-service:objects:/default/drivepilot${Project}drivepilot\" unresolvable=\"false\"><ns4:active>true</ns4:active><ns4:color>#2A989B</ns4:color><ns4:description><ns5:type>text/plain</ns5:type><ns5:content>This model project demonstrates how an actual project might be set up using the 'V-Model Template'.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:icon>/polarion/icons/default/topicIcons/App_984-demo-drive-pilot.svg</ns4:icon><ns4:id>drivepilot</ns4:id><ns4:lead uri=\"subterra:data-service:objects:/default/${User}rProject\" unresolvable=\"false\"><ns4:description><ns5:type>text/plain</ns5:type><ns5:content /><ns5:contentLossy>false</ns5:contentLossy></ns4:description><ns4:disabledNotifications>false</ns4:disabledNotifications><ns4:email /><ns4:id>rProject</ns4:id><ns4:name>Rea Project</ns4:name><ns4:voteURIs><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-7</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-8</ns5:SubterraURI><ns5:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-10</ns5:SubterraURI></ns4:voteURIs><ns4:watcheURIs /></ns4:lead><ns4:location>default:/Demo Projects/drivepilot/.polarion/polarion-project.xml</ns4:location><ns4:name>Drive Pilot</ns4:name><ns4:projectGroupURI>subterra:data-service:objects:/default/--Demo Projects${ProjectGroup}Group</ns4:projectGroupURI><ns4:start>2017-05-27</ns4:start><ns4:trackerPrefix>DP</ns4:trackerPrefix></ns3:project><ns3:severity><ns3:id>must_have</ns3:id></ns3:severity><ns3:status><ns3:id>approved</ns3:id></ns3:status><ns3:title>DrivePilot shall easily engage operations while the vehicle is at rest.</ns3:title><ns3:type><ns3:id>systemrequirement</ns3:id></ns3:type><ns3:updated>2026-12-02T00:57:34.180Z</ns3:updated><ns3:workRecords /><ns3:customFields><ns3:Custom><ns3:key>targetVersion</ns3:key><ns3:value xsi:type=\"ns3:EnumOptionId\"><ns3:id xsi:type=\"xsd:string\">Version_1_0</ns3:id></ns3:value></ns3:Custom><ns3:Custom><ns3:key>noSoftwareCoverage</ns3:key><ns3:value xsi:type=\"xsd:boolean\">false</ns3:value></ns3:Custom></ns3:customFields></ns1:getWorkItemByIdReturn></ns1:getWorkItemByIdResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "isHistoryAvailable",
+            "parameters": [],
+            "retrievedAt": "2026-12-03T17:33:03.356680+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:isHistoryAvailableResponse><ns1:isHistoryAvailableReturn>true</ns1:isHistoryAvailableReturn></ns1:isHistoryAvailableResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "generateHistory",
+            "parameters": [
+              [
+                "workitemURI",
+                "subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313"
+              ],
+              [
+                "ignoredFields",
+                null
+              ],
+              [
+                "fieldOrder",
+                null
+              ]
+            ],
+            "retrievedAt": "2026-12-03T17:33:03.377155+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\"><ns1:generateHistoryResponse><ns1:generateHistoryReturn><ns2:creation>true</ns2:creation><ns2:date>2026-12-02T00:57:34.180Z</ns2:date><ns2:diffs /><ns2:empty>true</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>1</ns2:revision><ns2:user>admin</ns2:user></ns1:generateHistoryReturn></ns1:generateHistoryResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "getRevisions",
+            "parameters": [
+              [
+                "in0",
+                "subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313"
+              ]
+            ],
+            "retrievedAt": "2026-12-03T17:33:03.394201+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:getRevisionsResponse><ns1:getRevisionsReturn>1</ns1:getRevisionsReturn></ns1:getRevisionsResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "queryWorkItemsInRevision",
+            "parameters": [
+              [
+                "query",
+                "project.id:\"drivepilot\" AND id:\"DP-313\""
+              ],
+              [
+                "sort",
+                "id"
+              ],
+              [
+                "revision",
+                "999999999"
+              ],
+              [
+                "fields",
+                "id"
+              ],
+              [
+                "fields",
+                "title"
+              ],
+              [
+                "fields",
+                "description"
+              ],
+              [
+                "fields",
+                "status"
+              ],
+              [
+                "fields",
+                "approvals"
+              ],
+              [
+                "fields",
+                "linkedWorkItems"
+              ],
+              [
+                "fields",
+                "linkedWorkItemsDerived"
+              ]
+            ],
+            "retrievedAt": "2026-12-03T17:33:03.434208+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:queryWorkItemsInRevisionResponse /></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "queryBaselines",
+            "parameters": [
+              [
+                "query",
+                "project.id:\"drivepilot\""
+              ],
+              [
+                "sort",
+                "id"
+              ]
+            ],
+            "retrievedAt": "2026-12-03T17:33:03.462126+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns3=\"http://ws.polarion.com/ProjectWebService-types\" xmlns:ns4=\"http://ws.polarion.com/types\"><ns1:queryBaselinesResponse><ns1:queryBaselinesReturn uri=\"subterra:data-service:objects:/default/drivepilot${Baseline}1\" unresolvable=\"false\"><ns2:author uri=\"subterra:data-service:objects:/default/${User}admin\" unresolvable=\"false\"><ns3:disabledNotifications>false</ns3:disabledNotifications><ns3:id>admin</ns3:id><ns3:lastActiveTime>2026-12-03T17:31:27.614Z</ns3:lastActiveTime><ns3:name>System Administrator</ns3:name><ns3:voteURIs /><ns3:watcheURIs /></ns2:author><ns2:baseObjectURI>subterra:data-service:objects:/default/drivepilot${Module}{moduleFolder}Requirements#System Requirement Specification%1</ns2:baseObjectURI><ns2:baseRevision>1</ns2:baseRevision><ns2:id>1</ns2:id><ns2:name>Version 1.0</ns2:name><ns2:project uri=\"subterra:data-service:objects:/default/drivepilot${Project}drivepilot\" unresolvable=\"false\"><ns3:active>true</ns3:active><ns3:color>#2A989B</ns3:color><ns3:description><ns4:type>text/plain</ns4:type><ns4:content>This model project demonstrates how an actual project might be set up using the 'V-Model Template'.</ns4:content><ns4:contentLossy>false</ns4:contentLossy></ns3:description><ns3:icon>/polarion/icons/default/topicIcons/App_984-demo-drive-pilot.svg</ns3:icon><ns3:id>drivepilot</ns3:id><ns3:lead uri=\"subterra:data-service:objects:/default/${User}rProject\" unresolvable=\"false\"><ns3:description><ns4:type>text/plain</ns4:type><ns4:content /><ns4:contentLossy>false</ns4:contentLossy></ns3:description><ns3:disabledNotifications>false</ns3:disabledNotifications><ns3:email /><ns3:id>rProject</ns3:id><ns3:name>Rea Project</ns3:name><ns3:voteURIs><ns4:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-7</ns4:SubterraURI><ns4:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-8</ns4:SubterraURI><ns4:SubterraURI>subterra:data-service:objects:/default/elibrary${WorkItem}EL-10</ns4:SubterraURI></ns3:voteURIs><ns3:watcheURIs /></ns3:lead><ns3:location>default:/Demo Projects/drivepilot/.polarion/polarion-project.xml</ns3:location><ns3:name>Drive Pilot</ns3:name><ns3:projectGroupURI>subterra:data-service:objects:/default/--Demo Projects${ProjectGroup}Group</ns3:projectGroupURI><ns3:start>2017-05-27</ns3:start><ns3:trackerPrefix>DP</ns3:trackerPrefix></ns2:project></ns1:queryBaselinesReturn></ns1:queryBaselinesResponse></ns0:Body>"
+          },
+          {
+            "service": "TrackerWebService",
+            "method": "getRevision",
+            "parameters": [
+              [
+                "repositoryName",
+                "default"
+              ],
+              [
+                "revisionId",
+                "999999999"
+              ]
+            ],
+            "retrievedAt": "2026-12-03T17:33:03.513066+00:00",
+            "httpStatus": 200,
+            "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getRevisionResponse><ns1:getRevisionReturn uri=\"subterra:data-service:objects:/default/${Revision}999999999\" unresolvable=\"true\" xsi:type=\"ns1:Revision\" /></ns1:getRevisionResponse></ns0:Body>"
+          }
+        ]
+      }
+    },
+    "coverageReport": {
+      "evidenceScope": "Single work item, REST + SOAP history and baseline discovery",
+      "coverage": {
+        "artifactIdentity": "partial",
+        "workItems": "partial",
+        "relationships": "partial",
+        "approvalStatus": "complete",
+        "collections": "unavailable",
+        "baselines": "partial",
+        "approvalTiming": "unavailable",
+        "workflowSignatures": "unavailable",
+        "electronicSignatures": "unavailable",
+        "relatedArtifactAccess": "complete",
+        "signatureSupportingEvidence": "partial",
+        "comments": "complete",
+        "baselineDiscovery": "complete",
+        "historicalWorkItems": "partial",
+        "approvalHistory": "partial"
+      },
+      "notes": [
+        "REST/SOAP export; historical snapshots, raw history, and project baseline discovery supplement REST evidence. Baseline membership, collections, approval event timing, and native workflow signatures are not fully extracted.",
+        "The export is not a certification or a claim of complete project evidence.",
+        "No source revision returned; related requests cannot be pinned to the same revision.",
+        "API-observed approvals and e-sign comments are supporting evidence only. Signer authentication, signing time, signed content binding, and signature validity remain unknown.",
+        "Relationship coverage includes internal incoming/outgoing work item links only; external and OSLC links are not extracted.",
+        "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+        "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+        "History dates are repository observations, not automatically approval or signature times.",
+        "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response.",
+        "SOAP getRevision: Revision metadata identity mismatch; rejected row."
+      ]
+    },
+    "provenance": {
+      "sourceInstance": "http://localhost/polarion",
+      "projectId": "drivepilot",
+      "resolvedRevision": null,
+      "extractionTime": "2026-12-03T17:33:02.951298+00:00",
+      "sourceSystem": "Polarion",
+      "artifact": "DP-313",
+      "retrievalMethod": "REST + SOAP",
+      "requestedRevision": null,
+      "revisionConsistency": "unverified",
+      "soapAuthentication": "success",
+      "soapStartedAt": "2026-12-03T17:33:03.229097+00:00",
+      "soapFinishedAt": "2026-12-03T17:33:03.528787+00:00",
+      "soapHistoricalRevisions": [],
+      "crossProtocolSnapshotConsistency": "unverified"
+    },
+    "restResponses": [
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313?fields%5Bworkitems%5D=%40all",
+        "retrievedAt": "2026-12-03T17:33:02.951236+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313?fields%5Bworkitems%5D=%40all"
+          },
+          "data": {
+            "type": "workitems",
+            "id": "drivepilot/DP-313",
+            "attributes": {
+              "id": "DP-313",
+              "outlineNumber": "3.1-1",
+              "type": "systemrequirement",
+              "title": "DrivePilot shall easily engage operations while the vehicle is at rest.",
+              "description": {
+                "type": "text/html",
+                "value": "DrivePilot shall easily engage operations while the vehicle is at rest."
+              },
+              "severity": "must_have",
+              "priority": "50.0",
+              "status": "approved",
+              "created": "2017-05-21T20:52:59.826Z",
+              "updated": "2026-12-02T00:57:34.180Z",
+              "noSoftwareCoverage": false
+            },
+            "relationships": {
+              "project": {
+                "data": {
+                  "type": "projects",
+                  "id": "drivepilot"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/project"
+                }
+              },
+              "comments": {
+                "data": [
+                  {
+                    "type": "workitem_comments",
+                    "id": "drivepilot/DP-313/1"
+                  }
+                ],
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/comments",
+                  "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments"
+                }
+              },
+              "attachments": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/attachments",
+                  "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/attachments"
+                }
+              },
+              "plannedIn": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/plannedIn"
+                }
+              },
+              "categories": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/categories"
+                }
+              },
+              "author": {
+                "data": {
+                  "type": "users",
+                  "id": "admin"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/author"
+                }
+              },
+              "assignee": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/assignee"
+                }
+              },
+              "watches": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/watches"
+                }
+              },
+              "targetVersion": {
+                "data": {
+                  "type": "plans",
+                  "id": "drivepilot/Version_1_0"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/targetVersion"
+                }
+              },
+              "linkedWorkItems": {
+                "data": [
+                  {
+                    "type": "linkedworkitems",
+                    "id": "drivepilot/DP-313/parent/drivepilot/DP-312"
+                  }
+                ],
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/linkedWorkItems",
+                  "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems"
+                }
+              },
+              "module": {
+                "data": {
+                  "type": "documents",
+                  "id": "drivepilot/Requirements/System Requirement Specification"
+                },
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/module"
+                }
+              },
+              "backlinkedWorkItems": {
+                "data": [
+                  {
+                    "type": "linkedworkitems",
+                    "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313"
+                  }
+                ],
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/backlinkedWorkItems"
+                }
+              },
+              "externallyLinkedWorkItems": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/externallyLinkedWorkItems"
+                }
+              },
+              "linkedOslcResources": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/linkedOslcResources"
+                }
+              },
+              "workRecords": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/workRecords"
+                }
+              },
+              "votes": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/votes"
+                }
+              },
+              "linkedRevisions": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/linkedRevisions"
+                }
+              },
+              "approvals": {
+                "data": [
+                  {
+                    "type": "workitem_approvals",
+                    "id": "drivepilot/DP-313/rProject"
+                  }
+                ],
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/approvals"
+                }
+              },
+              "testSteps": {
+                "links": {
+                  "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/relationships/testSteps"
+                }
+              }
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313",
+              "portal": "http://localhost/polarion/redirect/project/drivepilot/workitem?id=DP-313"
+            }
+          }
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-03T17:33:02.987968+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": [
+            {
+              "type": "linkedworkitems",
+              "id": "drivepilot/DP-313/parent/drivepilot/DP-312",
+              "attributes": {
+                "role": "parent",
+                "suspect": false
+              },
+              "relationships": {
+                "workItem": {
+                  "data": {
+                    "type": "workitems",
+                    "id": "drivepilot/DP-312"
+                  }
+                },
+                "sourceWorkItem": {
+                  "data": {
+                    "type": "workitems",
+                    "id": "drivepilot/DP-313"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/linkedworkitems/parent/drivepilot/DP-312"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-03T17:33:03.027708+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": [
+            {
+              "type": "linkedworkitems",
+              "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313",
+              "attributes": {
+                "role": "duplicates",
+                "suspect": false
+              },
+              "relationships": {
+                "workItem": {
+                  "data": {
+                    "type": "workitems",
+                    "id": "sracvalidation/SRAC-511"
+                  }
+                },
+                "sourceWorkItem": {
+                  "data": {
+                    "type": "workitems",
+                    "id": "drivepilot/DP-313"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/duplicates/drivepilot/DP-313"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-312?fields%5Bworkitems%5D=id%2Ctitle",
+        "retrievedAt": "2026-12-03T17:33:03.079149+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-312?fields%5Bworkitems%5D=id%2Ctitle"
+          },
+          "data": {
+            "type": "workitems",
+            "id": "drivepilot/DP-312",
+            "attributes": {
+              "id": "DP-312",
+              "title": "General Operations"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-312",
+              "portal": "http://localhost/polarion/redirect/project/drivepilot/workitem?id=DP-312"
+            }
+          }
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?fields%5Bworkitems%5D=id%2Ctitle",
+        "retrievedAt": "2026-12-03T17:33:03.118111+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511?fields%5Bworkitems%5D=id%2Ctitle"
+          },
+          "data": {
+            "type": "workitems",
+            "id": "sracvalidation/SRAC-511",
+            "attributes": {
+              "id": "SRAC-511",
+              "title": "srac-controlled-20261202-01 response requirement v3"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511",
+              "portal": "http://localhost/polarion/redirect/project/sracvalidation/workitem?id=SRAC-511"
+            }
+          }
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-03T17:33:03.163241+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": [
+            {
+              "type": "workitem_approvals",
+              "id": "drivepilot/DP-313/rProject",
+              "attributes": {
+                "status": "approved"
+              },
+              "relationships": {
+                "user": {
+                  "data": {
+                    "type": "users",
+                    "id": "rProject"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/approvals/rProject"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+        "retrievedAt": "2026-12-03T17:33:03.228614+00:00",
+        "httpStatus": 200,
+        "body": {
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+            "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+            "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+          },
+          "data": [
+            {
+              "type": "workitem_comments",
+              "id": "drivepilot/DP-313/1",
+              "attributes": {
+                "id": "1",
+                "created": "2017-05-23T08:25:41.167Z",
+                "title": "Item was e-signed",
+                "text": {
+                  "type": "text/html",
+                  "value": "Approval verdict: <img class=\"polarion-no-style-cleanup\" src=\"/polarion/ria/images/actions/tick.png\" style=\"vertical-align:text-bottom;\" /> Approved"
+                },
+                "resolved": false
+              },
+              "relationships": {
+                "author": {
+                  "data": {
+                    "type": "users",
+                    "id": "rProject"
+                  }
+                },
+                "project": {
+                  "data": {
+                    "type": "projects",
+                    "id": "drivepilot"
+                  }
+                }
+              },
+              "links": {
+                "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-313/comments/1"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "verificationMeaning": "API observations are preserved as evidence. Signature validity and unknown event times are not inferred."
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "scope": "payload",
+    "serialization": "UTF-8 JSON using Python json.dumps(sort_keys=True, separators=(\",\", \":\"), ensure_ascii=False), without trailing newline.",
+    "sha256": "9f77e36768fa18e8ccad3c3d788dd303b42cb3341b2d63b9a6154644bb480927",
+    "meaning": "Integrity check, not a digital signature or independent proof of authenticity/completeness."
+  }
+}

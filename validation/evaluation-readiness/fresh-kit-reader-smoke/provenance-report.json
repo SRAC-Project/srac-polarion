@@ -1,0 +1,19 @@
+{
+  "sourceInstance": "http://localhost/polarion",
+  "projectId": "sracvalidation",
+  "resolvedRevision": null,
+  "extractionTime": "2026-12-03T17:34:49.965097+00:00",
+  "sourceSystem": "Polarion",
+  "artifact": "SRAC-511",
+  "retrievalMethod": "REST + SOAP",
+  "requestedRevision": null,
+  "revisionConsistency": "unverified",
+  "soapAuthentication": "success",
+  "soapStartedAt": "2026-12-03T17:34:50.196683+00:00",
+  "soapFinishedAt": "2026-12-03T17:34:51.005626+00:00",
+  "soapHistoricalRevisions": [
+    "19",
+    "17"
+  ],
+  "crossProtocolSnapshotConsistency": "unverified"
+}

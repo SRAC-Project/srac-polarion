@@ -1,0 +1,18 @@
+{
+  "sourceInstance": "http://localhost/polarion",
+  "projectId": "drivepilot",
+  "resolvedRevision": null,
+  "extractionTime": "2026-12-03T17:32:54.292872+00:00",
+  "sourceSystem": "Polarion",
+  "artifact": "DP-313",
+  "retrievalMethod": "REST + SOAP",
+  "requestedRevision": null,
+  "revisionConsistency": "unverified",
+  "soapAuthentication": "success",
+  "soapStartedAt": "2026-12-03T17:32:54.541388+00:00",
+  "soapFinishedAt": "2026-12-03T17:32:55.029508+00:00",
+  "soapHistoricalRevisions": [
+    "1"
+  ],
+  "crossProtocolSnapshotConsistency": "unverified"
+}

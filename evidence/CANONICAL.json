@@ -1,0 +1,62 @@
+{
+  "reviewPackageId": "v0.3-readonly-evaluation-20261203",
+  "canonicalConsolidatedFormat": "0.3",
+  "canonicalPilot": {
+    "path": "evidence/DP-313-consolidated-evidence.json",
+    "sha256": "f41b6110d8319959f58d78b2a653cf1da7c46726b0a1d0795e22f6575d850b02",
+    "payloadSha256": "332389a56f4aa5c40ed789d3165268eb8532ff9f5243cd7cb0e2da5bce39cddd",
+    "formatVersion": "0.3",
+    "meaning": "Stable canonical DP-313 pilot artifact; unchanged from the published PR evidence."
+  },
+  "canonicalControlledRun": {
+    "path": "validation/controlled-sracvalidation/revision-19-export/consolidated-evidence.json",
+    "sha256": "c06adde845ce2a02c756bfd0dc81872af980db55b28f14f197c5fc012cc3f99f",
+    "formatVersion": "0.3"
+  },
+  "datasets": [
+    {
+      "id": "five-item-primary-pilot",
+      "report": "validation/validation-report.json",
+      "sha256": "084951b2643dc110f9fb12c0ed3652b0ff504e84ff059e2cb171dbf7d1273a6a",
+      "scope": "Five system requirements DP-313\u2013DP-317; one demo project; revision 1 only."
+    },
+    {
+      "id": "three-project-exploratory",
+      "report": "validation/three-project-exploratory/validation-report.json",
+      "sha256": "82864d48c59a026b759a2fb4633f641d87a2d8c7840b673bd824bc873b097263",
+      "scope": "Six earlier exploratory cases across drivepilot, elibrary, library; separate overlapping cohort, not additional five-item cases."
+    },
+    {
+      "id": "controlled-sracvalidation",
+      "report": "validation/controlled-sracvalidation/comparison-report.json",
+      "sha256": "1f5f427a329c3a4d983eb4be1b124a1c51eaf9deb6a5c139fb9ee01f6e8cf23a",
+      "scope": "One controlled subject, two fixtures, known content/approval changes, 11 revision-specific comparisons and directed cross-project links."
+    }
+  ],
+  "supersededFormat": {
+    "version": "0.2",
+    "status": "Historical attachment format; not canonical for current PR review. The emailed attachment itself was not retrieved or independently hashed here."
+  },
+  "limits": [
+    "No validated electronic signatures",
+    "Exact approval action times unknown",
+    "No complete baseline membership proof",
+    "No global atomic REST/SOAP snapshot claim",
+    "External SRAC schema conformance unvalidated"
+  ],
+  "evaluationReadiness": {
+    "report": "validation/evaluation-readiness/readiness-report.json",
+    "sha256": "a2c3c35264351101f445494579f6aaa0d7a5ca93c4ecb66d752233d2f67adfc1",
+    "completionProtocol": "1",
+    "status": "Local dedicated-reader validation passed with explicit gaps; independent-person reproduction pending."
+  },
+  "previousReviewPackageId": "v0.3-controlled-review-20261202",
+  "canonicalEvaluationRun": {
+    "path": "validation/evaluation-readiness/fresh-kit-reader-smoke/consolidated-evidence.json",
+    "sha256": "b5495aef96e8b2109814416c11700b76ef4a85b89f32991d4e8fc6acafb2e287",
+    "formatVersion": "0.3",
+    "completionProtocol": "1",
+    "principal": "sracapireader",
+    "meaning": "Completed packaging with partial coverage; local agent run, not independent reproduction."
+  }
+}

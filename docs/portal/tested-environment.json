@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-04T15:17:18.568204+00:00",
+  "source": "polarion/.eclipseproduct",
+  "sourceSha256": "6bfda08ab2a10ca3d126b1c5544de45d70961541683eb6f7521a4fe0acdee6b4",
+  "product": "Polarion ALM",
+  "release": "2612",
+  "internalVersion": "3.26.12",
+  "build": "20261120-0412-2612-58ca7664",
+  "patchQualification": "No separate patch qualification is inferred beyond this exact installed build.",
+  "testedDeployment": "local on-premise Windows evaluation installation",
+  "otherProductsOrDeployments": "not_validated"
+}

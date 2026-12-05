@@ -1,0 +1,188 @@
+{
+  "checkedAt": "2026-12-01T20:16:49.948808-08:00",
+  "scope": "Read-only live validation on existing local Polarion demo data",
+  "positiveCases": [
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-313",
+      "objectType": "systemrequirement",
+      "status": "approved",
+      "restApprovalCount": 1,
+      "eSignCommentCount": 1,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "drivepilot-DP-313/consolidated-evidence.json"
+    },
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-312",
+      "objectType": "heading",
+      "status": "open",
+      "restApprovalCount": 0,
+      "eSignCommentCount": 0,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "drivepilot-DP-312/consolidated-evidence.json"
+    },
+    {
+      "projectId": "drivepilot",
+      "objectId": "DP-1",
+      "objectType": "heading",
+      "status": "open",
+      "restApprovalCount": 0,
+      "eSignCommentCount": 0,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 1,
+      "baselineSnapshotStatuses": [
+        "retrieved"
+      ],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "drivepilot-DP-1/consolidated-evidence.json"
+    },
+    {
+      "projectId": "elibrary",
+      "objectId": "EL-1",
+      "objectType": "testcase",
+      "status": "active",
+      "restApprovalCount": 0,
+      "eSignCommentCount": 0,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 0,
+      "baselineSnapshotStatuses": [],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "elibrary-EL-1/consolidated-evidence.json"
+    },
+    {
+      "projectId": "library",
+      "objectId": "SysRS-29",
+      "objectType": "requirement",
+      "status": "draft",
+      "restApprovalCount": 0,
+      "eSignCommentCount": 0,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 0,
+      "baselineSnapshotStatuses": [],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "library-SysRS-29/consolidated-evidence.json"
+    },
+    {
+      "projectId": "library",
+      "objectId": "WI-19",
+      "objectType": "task",
+      "status": "open",
+      "restApprovalCount": 0,
+      "eSignCommentCount": 0,
+      "historyEntryCount": 1,
+      "availableRevisions": [
+        "1"
+      ],
+      "historicalSnapshots": [
+        {
+          "revision": "1",
+          "status": "retrieved"
+        }
+      ],
+      "baselineCount": 0,
+      "baselineSnapshotStatuses": [],
+      "baselineDiscovery": "complete",
+      "digestVerification": "passed",
+      "credentialExclusion": "passed",
+      "outcome": "passed",
+      "evidenceFile": "library-WI-19/consolidated-evidence.json"
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "nonexistent_work_item",
+      "outcome": "passed",
+      "observed": "HTTP 404; main evidence export aborted"
+    },
+    {
+      "case": "invalid_history_revision",
+      "outcome": "passed",
+      "observed": "REST evidence preserved; SOAP failures recorded explicitly; no historical snapshot fabricated"
+    }
+  ],
+  "limitations": [
+    "Live historical data exposed revision 1 only; multi-revision ordering and limits were tested with synthetic fixtures.",
+    "Live results are imported demo data and do not validate a production signing audit trail.",
+    "Permission/authentication failures, missing baselines, malformed snapshots, and transport faults are covered by unit tests."
+  ],
+  "automatedChecks": {
+    "unitTestsPassed": 27,
+    "gitDiffCheck": "passed",
+    "multiRevisionValidation": "synthetic fixtures only; live data exposed revision 1"
+  },
+  "datasetId": "three-project-exploratory",
+  "originalReportSha256": "2931bedf35fceed119214224f02675b714d8b8b6c5328b5bb4f7dd56204e3c44",
+  "reportNormalization": "Absolute local evidence paths changed to dataset-relative paths; underlying export files preserved byte-for-byte.",
+  "statusNote": "Earlier exploratory dataset, separate from the five-item primary pilot. It predates the incoming-link direction correction; raw source resources remain authoritative. It was not rerun or promoted to controlled validation."
+}

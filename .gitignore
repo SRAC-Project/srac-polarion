@@ -1,2 +1,6 @@
+# Local credentials and generated evidence
+temp/
+exports/
 __pycache__/
 *.py[cod]
+*.incomplete/

@@ -1,0 +1,326 @@
+[
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315?fields%5Bworkitems%5D=%40all",
+    "retrievedAt": "2026-12-02T04:39:57.967806+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315?fields%5Bworkitems%5D=%40all"
+      },
+      "data": {
+        "type": "workitems",
+        "id": "drivepilot/DP-315",
+        "attributes": {
+          "id": "DP-315",
+          "outlineNumber": "3.1-3",
+          "type": "systemrequirement",
+          "title": "DrivePilot shall be easy to operate without extensive training.",
+          "description": {
+            "type": "text/html",
+            "value": "DrivePilot shall be easy to operate without extensive training."
+          },
+          "severity": "must_have",
+          "priority": "50.0",
+          "status": "approved",
+          "created": "2017-05-21T20:53:29.773Z",
+          "updated": "2026-12-02T00:57:34.180Z",
+          "noSoftwareCoverage": false
+        },
+        "relationships": {
+          "project": {
+            "data": {
+              "type": "projects",
+              "id": "drivepilot"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/project"
+            }
+          },
+          "comments": {
+            "data": [
+              {
+                "type": "workitem_comments",
+                "id": "drivepilot/DP-315/1"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/comments",
+              "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/comments"
+            }
+          },
+          "attachments": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/attachments",
+              "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/attachments"
+            }
+          },
+          "plannedIn": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/plannedIn"
+            }
+          },
+          "categories": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/categories"
+            }
+          },
+          "author": {
+            "data": {
+              "type": "users",
+              "id": "admin"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/author"
+            }
+          },
+          "assignee": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/assignee"
+            }
+          },
+          "watches": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/watches"
+            }
+          },
+          "targetVersion": {
+            "data": {
+              "type": "plans",
+              "id": "drivepilot/Version_1_0"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/targetVersion"
+            }
+          },
+          "linkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "drivepilot/DP-315/parent/drivepilot/DP-312"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/linkedWorkItems",
+              "related": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/linkedworkitems"
+            }
+          },
+          "module": {
+            "data": {
+              "type": "documents",
+              "id": "drivepilot/Requirements/System Requirement Specification"
+            },
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/module"
+            }
+          },
+          "backlinkedWorkItems": {
+            "data": [
+              {
+                "type": "linkedworkitems",
+                "id": "drivepilot/DP-316/parent/drivepilot/DP-315"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/backlinkedWorkItems"
+            }
+          },
+          "externallyLinkedWorkItems": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/externallyLinkedWorkItems"
+            }
+          },
+          "linkedOslcResources": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/linkedOslcResources"
+            }
+          },
+          "workRecords": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/workRecords"
+            }
+          },
+          "votes": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/votes"
+            }
+          },
+          "linkedRevisions": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/linkedRevisions"
+            }
+          },
+          "approvals": {
+            "data": [
+              {
+                "type": "workitem_approvals",
+                "id": "drivepilot/DP-315/rProject"
+              }
+            ],
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/approvals"
+            }
+          },
+          "testSteps": {
+            "links": {
+              "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/relationships/testSteps"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315",
+          "portal": "http://localhost/polarion/redirect/project/drivepilot/workitem?id=DP-315"
+        }
+      }
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:39:57.999256+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/linkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "drivepilot/DP-315/parent/drivepilot/DP-312",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "drivepilot/DP-312"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "drivepilot/DP-315"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/linkedworkitems/parent/drivepilot/DP-312"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:39:58.057860+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/backlinkedworkitems?fields%5Blinkedworkitems%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "drivepilot/DP-316/parent/drivepilot/DP-315",
+          "attributes": {
+            "role": "parent",
+            "suspect": false
+          },
+          "relationships": {
+            "workItem": {
+              "data": {
+                "type": "workitems",
+                "id": "drivepilot/DP-316"
+              }
+            },
+            "sourceWorkItem": {
+              "data": {
+                "type": "workitems",
+                "id": "drivepilot/DP-315"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-316/linkedworkitems/parent/drivepilot/DP-315"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:39:58.111150+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/approvals?fields%5Bworkitem_approvals%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "drivepilot/DP-315/rProject",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "rProject"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/approvals/rProject"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+    "retrievedAt": "2026-12-02T04:39:58.154237+00:00",
+    "body": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100",
+        "first": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1",
+        "last": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/comments?fields%5Bworkitem_comments%5D=%40all&page%5Bsize%5D=100&page%5Bnumber%5D=1"
+      },
+      "data": [
+        {
+          "type": "workitem_comments",
+          "id": "drivepilot/DP-315/1",
+          "attributes": {
+            "id": "1",
+            "created": "2017-05-23T08:25:41.247Z",
+            "title": "Item was e-signed",
+            "text": {
+              "type": "text/html",
+              "value": "Approval verdict: <img class=\"polarion-no-style-cleanup\" src=\"/polarion/ria/images/actions/tick.png\" style=\"vertical-align:text-bottom;\" /> Approved"
+            },
+            "resolved": false
+          },
+          "relationships": {
+            "author": {
+              "data": {
+                "type": "users",
+                "id": "rProject"
+              }
+            },
+            "project": {
+              "data": {
+                "type": "projects",
+                "id": "drivepilot"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/drivepilot/workitems/DP-315/comments/1"
+          }
+        }
+      ]
+    }
+  }
+]

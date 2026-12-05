@@ -1,0 +1,1102 @@
+{
+  "sourceInstance": "http://localhost/polarion",
+  "projectId": "sracvalidation",
+  "objectId": "SRAC-511",
+  "objectType": "systemrequirement",
+  "resolvedRevision": null,
+  "extractionTime": "2026-12-03T17:32:29.046403+00:00",
+  "title": "srac-controlled-20261202-01 response requirement v3",
+  "status": "draft",
+  "description": {
+    "type": "text/html",
+    "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+  },
+  "sourceAttributes": {
+    "id": "SRAC-511",
+    "type": "systemrequirement",
+    "title": "srac-controlled-20261202-01 response requirement v3",
+    "description": {
+      "type": "text/html",
+      "value": "srac-controlled-20261202-01: response time shall not exceed 300 ms."
+    },
+    "severity": "should_have",
+    "priority": "50.0",
+    "status": "draft",
+    "created": "2026-12-03T00:50:03.120Z",
+    "updated": "2026-12-03T00:51:20.834Z",
+    "noSoftwareCoverage": false
+  },
+  "sourceRelationships": {
+    "project": {
+      "data": {
+        "type": "projects",
+        "id": "sracvalidation"
+      },
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/project"
+      }
+    },
+    "comments": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/comments",
+        "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/comments"
+      }
+    },
+    "attachments": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/attachments",
+        "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/attachments"
+      }
+    },
+    "plannedIn": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/plannedIn"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/categories"
+      }
+    },
+    "author": {
+      "data": {
+        "type": "users",
+        "id": "admin"
+      },
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/author"
+      }
+    },
+    "assignee": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/assignee"
+      }
+    },
+    "watches": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/watches"
+      }
+    },
+    "targetVersion": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/targetVersion"
+      }
+    },
+    "linkedWorkItems": {
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509"
+        },
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313"
+        }
+      ],
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedWorkItems",
+        "related": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems"
+      }
+    },
+    "module": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/module"
+      }
+    },
+    "backlinkedWorkItems": {
+      "data": [
+        {
+          "type": "linkedworkitems",
+          "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511"
+        }
+      ],
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/backlinkedWorkItems"
+      }
+    },
+    "externallyLinkedWorkItems": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/externallyLinkedWorkItems"
+      }
+    },
+    "linkedOslcResources": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedOslcResources"
+      }
+    },
+    "workRecords": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/workRecords"
+      }
+    },
+    "votes": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/votes"
+      }
+    },
+    "linkedRevisions": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/linkedRevisions"
+      }
+    },
+    "approvals": {
+      "data": [
+        {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin"
+        }
+      ],
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/approvals"
+      }
+    },
+    "testSteps": {
+      "links": {
+        "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/relationships/testSteps"
+      }
+    }
+  },
+  "links": [
+    {
+      "sourceArtifact": "sracvalidation/SRAC-511",
+      "targetArtifact": "sracvalidation/SRAC-509",
+      "targetProject": "sracvalidation",
+      "targetObject": "SRAC-509",
+      "targetRevision": null,
+      "role": "parent",
+      "direction": "outgoing",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "sracvalidation/SRAC-511/parent/sracvalidation/SRAC-509",
+        "attributes": {
+          "role": "parent",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-509"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-511"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/parent/sracvalidation/SRAC-509"
+        }
+      },
+      "relatedArtifactAccess": {
+        "relatedArtifact": "sracvalidation/SRAC-509",
+        "status": "accessible",
+        "httpStatus": 200
+      }
+    },
+    {
+      "sourceArtifact": "sracvalidation/SRAC-511",
+      "targetArtifact": "drivepilot/DP-313",
+      "targetProject": "drivepilot",
+      "targetObject": "DP-313",
+      "targetRevision": null,
+      "role": "duplicates",
+      "direction": "outgoing",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "sracvalidation/SRAC-511/duplicates/drivepilot/DP-313",
+        "attributes": {
+          "role": "duplicates",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "drivepilot/DP-313"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-511"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/linkedworkitems/duplicates/drivepilot/DP-313"
+        }
+      },
+      "relatedArtifactAccess": {
+        "relatedArtifact": "drivepilot/DP-313",
+        "status": "not_found_or_not_visible",
+        "httpStatus": 404
+      }
+    },
+    {
+      "sourceArtifact": "sracvalidation/SRAC-510",
+      "targetArtifact": "sracvalidation/SRAC-511",
+      "targetProject": "sracvalidation",
+      "targetObject": "SRAC-511",
+      "targetRevision": null,
+      "role": "parent",
+      "direction": "incoming",
+      "suspect": false,
+      "sourceResource": {
+        "type": "linkedworkitems",
+        "id": "sracvalidation/SRAC-510/parent/sracvalidation/SRAC-511",
+        "attributes": {
+          "role": "parent",
+          "suspect": false
+        },
+        "relationships": {
+          "workItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-510"
+            }
+          },
+          "sourceWorkItem": {
+            "data": {
+              "type": "workitems",
+              "id": "sracvalidation/SRAC-511"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-510/linkedworkitems/parent/sracvalidation/SRAC-511"
+        }
+      },
+      "relatedArtifactAccess": {
+        "relatedArtifact": "sracvalidation/SRAC-510",
+        "status": "accessible",
+        "httpStatus": 200
+      }
+    }
+  ],
+  "approvals": [
+    {
+      "approver": "admin",
+      "state": "approved",
+      "approvalChangeTime": null,
+      "approvalChangeSource": null,
+      "timeConfidence": "unknown",
+      "evidenceSource": "Polarion REST approvals",
+      "sourceResource": {
+        "type": "workitem_approvals",
+        "id": "sracvalidation/SRAC-511/admin",
+        "attributes": {
+          "status": "approved"
+        },
+        "relationships": {
+          "user": {
+            "data": {
+              "type": "users",
+              "id": "admin"
+            }
+          }
+        },
+        "links": {
+          "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin"
+        }
+      }
+    }
+  ],
+  "relationshipEnumeration": {
+    "outgoing": "retrieved",
+    "incoming": "retrieved",
+    "scope": "visible_to_authenticated_principal",
+    "completeRelationshipSet": "not_established"
+  },
+  "comments": [],
+  "signatureEvidence": {
+    "extractionStatus": "complete_for_queried_resources",
+    "verificationMeaning": "Verified observations are fields returned by the authenticated Polarion API. They do not verify signer authentication, signing time, or signature validity.",
+    "workItem": "sracvalidation/SRAC-511",
+    "retrievedAt": "2026-12-03T17:32:29.046403+00:00",
+    "approvalRetrieval": "success",
+    "commentRetrieval": "success",
+    "approvalRecords": [
+      {
+        "sourceResourceId": "sracvalidation/SRAC-511/admin",
+        "sourceApi": "REST approvals",
+        "observationStatus": "verified_api_observation",
+        "approver": "admin",
+        "state": "approved",
+        "approvalChangeTime": null,
+        "signatureValidity": "unknown",
+        "sourceResource": {
+          "type": "workitem_approvals",
+          "id": "sracvalidation/SRAC-511/admin",
+          "attributes": {
+            "status": "approved"
+          },
+          "relationships": {
+            "user": {
+              "data": {
+                "type": "users",
+                "id": "admin"
+              }
+            }
+          },
+          "links": {
+            "self": "http://localhost/polarion/rest/v1/projects/sracvalidation/workitems/SRAC-511/approvals/admin"
+          }
+        }
+      }
+    ],
+    "eSignComments": [],
+    "correlations": [],
+    "workflowSignatureExtraction": {
+      "status": "unsupported_for_work_item_in_installed_sdk",
+      "basis": "Installed IWorkflowObject.getWorkflowSignatures() documentation identifies IWorkItem as unsupported; installed REST/SOAP interfaces expose no dedicated signature retrieval operation.",
+      "workflowTransition": null,
+      "signedRevision": null
+    },
+    "signatureValidation": {
+      "status": "unknown",
+      "signerAuthentication": "unknown",
+      "cryptographicSignatureValidity": "unknown",
+      "signingTime": null,
+      "signedContentBinding": "unknown",
+      "approvalTransitionTime": null
+    },
+    "limitations": [
+      "Comment matching is heuristic; title/body text is a source claim, not proof of an electronic signature.",
+      "A comment author is not automatically a verified signer; equal author and approver IDs establish only an identifier match.",
+      "Comment creation time is preserved as source metadata and is not substituted for signing or approval time.",
+      "Current API responses may include imported demo records and do not reconstruct the original signing audit trail.",
+      "Complete extraction refers to the returned approval/comment pages under the token user visibility, not complete signature evidence."
+    ],
+    "eSignCommentDiscovery": "none_returned"
+  },
+  "soapEvidence": {
+    "status": "partial",
+    "projectId": "sracvalidation",
+    "objectId": "SRAC-511",
+    "startedAt": "2026-12-03T17:32:29.203727+00:00",
+    "authentication": "success",
+    "historyAvailable": true,
+    "history": [
+      {
+        "creation": "true",
+        "date": null,
+        "diffs": null,
+        "empty": "true",
+        "invalid": "false",
+        "revision": "9",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "date": null,
+        "diffs": {
+          "item": [
+            {
+              "added": null,
+              "after": {
+                "@type": "ns12:Text",
+                "type": "text/html",
+                "content": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+                "contentLossy": "false"
+              },
+              "before": {
+                "@type": "ns13:Text",
+                "type": "text/html",
+                "content": "srac-controlled-20261202-01: response time shall not exceed 500 ms.",
+                "contentLossy": "false"
+              },
+              "collection": "false",
+              "fieldName": "description",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "srac-controlled-20261202-01 response requirement v2",
+              "before": "srac-controlled-20261202-01 response requirement v1",
+              "collection": "false",
+              "fieldName": "title",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:50:06.172Z",
+              "before": "2026-12-03T00:50:03.162Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "10",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "date": null,
+        "diffs": {
+          "item": [
+            {
+              "added": {
+                "item": {
+                  "@type": "ns22:Approval",
+                  "status": {
+                    "id": "waiting"
+                  },
+                  "user": null
+                }
+              },
+              "collection": "true",
+              "fieldName": "approvals",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:50:57.094Z",
+              "before": "2026-12-03T00:50:06.172Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "11",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": {
+            "added": null,
+            "after": "2026-12-03T00:50:58.402Z",
+            "before": "2026-12-03T00:50:57.094Z",
+            "collection": "false",
+            "fieldName": "updated",
+            "removed": null
+          }
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "12",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": [
+            {
+              "added": {
+                "item": {
+                  "@type": "ns39:Approval",
+                  "status": {
+                    "id": "approved"
+                  },
+                  "user": null
+                }
+              },
+              "collection": "true",
+              "fieldName": "approvals",
+              "removed": {
+                "item": {
+                  "@type": "ns39:Approval",
+                  "status": {
+                    "id": "waiting"
+                  },
+                  "user": null
+                }
+              }
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:51:01.340Z",
+              "before": "2026-12-03T00:50:58.402Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "13",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": [
+            {
+              "added": null,
+              "after": {
+                "@type": "ns53:Text",
+                "type": "text/html",
+                "content": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+                "contentLossy": "false"
+              },
+              "before": {
+                "@type": "ns54:Text",
+                "type": "text/html",
+                "content": "srac-controlled-20261202-01: response time shall not exceed 400 ms.",
+                "contentLossy": "false"
+              },
+              "collection": "false",
+              "fieldName": "description",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "srac-controlled-20261202-01 response requirement v3",
+              "before": "srac-controlled-20261202-01 response requirement v2",
+              "collection": "false",
+              "fieldName": "title",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:51:04.899Z",
+              "before": "2026-12-03T00:51:01.340Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "14",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": [
+            {
+              "added": {
+                "item": {
+                  "@type": "ns62:Approval",
+                  "status": {
+                    "id": "waiting"
+                  },
+                  "user": null
+                }
+              },
+              "collection": "true",
+              "fieldName": "approvals",
+              "removed": {
+                "item": {
+                  "@type": "ns62:Approval",
+                  "status": {
+                    "id": "approved"
+                  },
+                  "user": null
+                }
+              }
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:51:08.738Z",
+              "before": "2026-12-03T00:51:04.899Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "15",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": [
+            {
+              "added": {
+                "item": {
+                  "@type": "ns74:Approval",
+                  "status": {
+                    "id": "approved"
+                  },
+                  "user": null
+                }
+              },
+              "collection": "true",
+              "fieldName": "approvals",
+              "removed": {
+                "item": {
+                  "@type": "ns74:Approval",
+                  "status": {
+                    "id": "waiting"
+                  },
+                  "user": null
+                }
+              }
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:51:13.455Z",
+              "before": "2026-12-03T00:51:08.738Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "16",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": [
+            {
+              "added": {
+                "item": {
+                  "@type": "ns86:LinkedWorkItem",
+                  "role": {
+                    "id": "parent"
+                  },
+                  "suspect": "false",
+                  "workItemURI": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509%17"
+                }
+              },
+              "collection": "true",
+              "fieldName": "linkedWorkItems",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:51:18.598Z",
+              "before": "2026-12-03T00:51:13.455Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "17",
+        "user": null
+      },
+      {
+        "creation": "false",
+        "diffs": {
+          "item": [
+            {
+              "added": {
+                "item": {
+                  "@type": "ns96:LinkedWorkItem",
+                  "role": {
+                    "id": "duplicates"
+                  },
+                  "suspect": "false",
+                  "workItemURI": "subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313%19"
+                }
+              },
+              "collection": "true",
+              "fieldName": "linkedWorkItems",
+              "removed": null
+            },
+            {
+              "added": {
+                "item": {
+                  "@type": "ns96:LinkedWorkItem",
+                  "role": {
+                    "id": "parent"
+                  },
+                  "suspect": "false",
+                  "workItemURI": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-510%19"
+                }
+              },
+              "collection": "true",
+              "fieldName": "linkedWorkItemsDerived",
+              "removed": null
+            },
+            {
+              "added": null,
+              "after": "2026-12-03T00:51:20.834Z",
+              "before": "2026-12-03T00:51:18.598Z",
+              "collection": "false",
+              "fieldName": "updated",
+              "removed": null
+            }
+          ]
+        },
+        "empty": "false",
+        "invalid": "false",
+        "revision": "19",
+        "user": null
+      }
+    ],
+    "availableRevisions": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "19"
+    ],
+    "historicalWorkItems": [
+      {
+        "revision": "19",
+        "status": "retrieved",
+        "workItems": [
+          {
+            "@uri": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511%19",
+            "@unresolvable": "false",
+            "approvals": {
+              "Approval": {
+                "status": {
+                  "id": "approved"
+                },
+                "user": null
+              }
+            },
+            "description": {
+              "type": "text/html",
+              "content": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+              "contentLossy": "false"
+            },
+            "id": "SRAC-511",
+            "linkedWorkItems": {
+              "LinkedWorkItem": [
+                {
+                  "role": {
+                    "id": "parent"
+                  },
+                  "suspect": "false",
+                  "workItemURI": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509%19"
+                },
+                {
+                  "role": {
+                    "id": "duplicates"
+                  },
+                  "suspect": "false",
+                  "workItemURI": "subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313%19"
+                }
+              ]
+            },
+            "linkedWorkItemsDerived": {
+              "LinkedWorkItem": {
+                "role": {
+                  "id": "parent"
+                },
+                "suspect": "false",
+                "workItemURI": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-510%19"
+              }
+            },
+            "status": {
+              "id": "draft"
+            },
+            "title": "srac-controlled-20261202-01 response requirement v3"
+          }
+        ]
+      },
+      {
+        "revision": "17",
+        "status": "retrieved",
+        "workItems": [
+          {
+            "@uri": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511%17",
+            "@unresolvable": "false",
+            "approvals": {
+              "Approval": {
+                "status": {
+                  "id": "approved"
+                },
+                "user": null
+              }
+            },
+            "description": {
+              "type": "text/html",
+              "content": "srac-controlled-20261202-01: response time shall not exceed 300 ms.",
+              "contentLossy": "false"
+            },
+            "id": "SRAC-511",
+            "linkedWorkItems": {
+              "LinkedWorkItem": {
+                "role": {
+                  "id": "parent"
+                },
+                "suspect": "false",
+                "workItemURI": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509%17"
+              }
+            },
+            "linkedWorkItemsDerived": null,
+            "status": {
+              "id": "draft"
+            },
+            "title": "srac-controlled-20261202-01 response requirement v3"
+          }
+        ]
+      }
+    ],
+    "baselines": [],
+    "baselineSnapshots": [],
+    "revisionMetadata": [],
+    "approvalTiming": {
+      "status": "unknown",
+      "timestamp": null,
+      "reason": "History is preserved as evidence; approval event timing is not inferred."
+    },
+    "errors": [
+      {
+        "method": "getRevision",
+        "message": "Revision metadata identity mismatch; rejected row."
+      },
+      {
+        "method": "getRevision",
+        "message": "Revision metadata identity mismatch; rejected row."
+      }
+    ],
+    "checks": {
+      "getWorkItemById": "success",
+      "isHistoryAvailable": "success",
+      "generateHistory": "success",
+      "getRevisions": "success",
+      "queryWorkItemsInRevision": "success",
+      "queryBaselines": "success",
+      "getRevision": "success"
+    },
+    "limits": {
+      "historicalSnapshots": 2,
+      "baselineSnapshots": 0
+    },
+    "limitations": [
+      "Historical queries search current work items and return historical values; subsequently deleted items may be omitted.",
+      "Baseline discovery and snapshots at base revisions do not prove complete baseline or collection membership.",
+      "History dates are repository observations, not automatically approval or signature times.",
+      "SOAP and REST observations are separate; a SOAP revision never silently resolves an unversioned REST response."
+    ],
+    "workItemUri": "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511",
+    "historicalSnapshotsTruncated": true,
+    "baselineSnapshotsTruncated": false,
+    "finishedAt": "2026-12-03T17:32:30.075510+00:00",
+    "sourceResponses": [
+      {
+        "service": "TrackerWebService",
+        "method": "getWorkItemById",
+        "parameters": [
+          [
+            "projectId",
+            "sracvalidation"
+          ],
+          [
+            "workitemId",
+            "SRAC-511"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:29.264422+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns3=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns4=\"http://ws.polarion.com/types\" xmlns:ns5=\"http://ws.polarion.com/ProjectWebService-types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getWorkItemByIdResponse><ns1:getWorkItemByIdReturn uri=\"subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511\" unresolvable=\"false\" xsi:type=\"ns3:WorkItem\"><ns3:approvals><ns3:Approval><ns3:status><ns3:id>approved</ns3:id></ns3:status><ns3:user uri=\"subterra:data-service:objects:/default/${User}admin\" unresolvable=\"true\" /></ns3:Approval></ns3:approvals><ns3:assignee /><ns3:attachments /><ns3:author uri=\"subterra:data-service:objects:/default/${User}admin\" unresolvable=\"true\" /><ns3:categories /><ns3:comments /><ns3:created>2026-12-03T00:50:03.120Z</ns3:created><ns3:description><ns4:type>text/html</ns4:type><ns4:content>srac-controlled-20261202-01: response time shall not exceed 300 ms.</ns4:content><ns4:contentLossy>false</ns4:contentLossy></ns3:description><ns3:externallyLinkedWorkItems /><ns3:hyperlinks /><ns3:id>SRAC-511</ns3:id><ns3:linkedOslcResources /><ns3:linkedRevisions /><ns3:linkedRevisionsDerived /><ns3:linkedWorkItems><ns3:LinkedWorkItem><ns3:role><ns3:id>parent</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509</ns3:workItemURI></ns3:LinkedWorkItem><ns3:LinkedWorkItem><ns3:role><ns3:id>duplicates</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313</ns3:workItemURI></ns3:LinkedWorkItem></ns3:linkedWorkItems><ns3:linkedWorkItemsDerived><ns3:LinkedWorkItem><ns3:role><ns3:id>parent</ns3:id></ns3:role><ns3:suspect>false</ns3:suspect><ns3:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-510</ns3:workItemURI></ns3:LinkedWorkItem></ns3:linkedWorkItemsDerived><ns3:location>default:/Sandbox/sracvalidation/.polarion/tracker/workitems/500-599/SRAC-511/workitem.xml</ns3:location><ns3:plannedInURIs /><ns3:planningConstraints /><ns3:priority><ns3:id>50.0</ns3:id></ns3:priority><ns3:project uri=\"subterra:data-service:objects:/default/sracvalidation${Project}sracvalidation\" unresolvable=\"false\"><ns5:active>true</ns5:active><ns5:color>#2A989B</ns5:color><ns5:description><ns4:type>text/plain</ns4:type><ns4:content>This text comes from the project's Description in the Administration perspective.</ns4:content><ns4:contentLossy>false</ns4:contentLossy></ns5:description><ns5:icon>/polarion/icons/default/topicIcons/App_981-v-model.svg</ns5:icon><ns5:id>sracvalidation</ns5:id><ns5:lead uri=\"subterra:data-service:objects:/default/${User}admin\" unresolvable=\"true\" /><ns5:location>default:/Sandbox/sracvalidation/.polarion/polarion-project.xml</ns5:location><ns5:name>sracvalidation</ns5:name><ns5:projectGroupURI>subterra:data-service:objects:/default/--Sandbox${ProjectGroup}Group</ns5:projectGroupURI><ns5:start>2026-12-02</ns5:start><ns5:trackerPrefix>SRAC</ns5:trackerPrefix></ns3:project><ns3:severity><ns3:id>should_have</ns3:id></ns3:severity><ns3:status><ns3:id>draft</ns3:id></ns3:status><ns3:title>srac-controlled-20261202-01 response requirement v3</ns3:title><ns3:type><ns3:id>systemrequirement</ns3:id></ns3:type><ns3:updated>2026-12-03T00:51:20.834Z</ns3:updated><ns3:workRecords /><ns3:customFields><ns3:Custom><ns3:key>noSoftwareCoverage</ns3:key><ns3:value xsi:type=\"xsd:boolean\">false</ns3:value></ns3:Custom></ns3:customFields></ns1:getWorkItemByIdReturn></ns1:getWorkItemByIdResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "isHistoryAvailable",
+        "parameters": [],
+        "retrievedAt": "2026-12-03T17:32:29.273244+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:isHistoryAvailableResponse><ns1:isHistoryAvailableReturn>true</ns1:isHistoryAvailableReturn></ns1:isHistoryAvailableResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "generateHistory",
+        "parameters": [
+          [
+            "workitemURI",
+            "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511"
+          ],
+          [
+            "ignoredFields",
+            null
+          ],
+          [
+            "fieldOrder",
+            null
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:29.843782+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns4=\"http://ws.polarion.com/TrackerWebService\" xmlns:ns5=\"http://ws.polarion.com/types\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:generateHistoryResponse><ns1:generateHistoryReturn><ns2:creation>true</ns2:creation><ns2:date xsi:nil=\"true\" /><ns2:diffs /><ns2:empty>true</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>9</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:date xsi:nil=\"true\" /><ns2:diffs><ns4:item><ns2:added /><ns2:after xsi:type=\"ns12:Text\"><ns5:type>text/html</ns5:type><ns5:content>srac-controlled-20261202-01: response time shall not exceed 400 ms.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns2:after><ns2:before xsi:type=\"ns13:Text\"><ns5:type>text/html</ns5:type><ns5:content>srac-controlled-20261202-01: response time shall not exceed 500 ms.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>description</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:string\">srac-controlled-20261202-01 response requirement v2</ns2:after><ns2:before xsi:type=\"xsd:string\">srac-controlled-20261202-01 response requirement v1</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>title</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:50:06.172Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:50:03.162Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>10</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:date xsi:nil=\"true\" /><ns2:diffs><ns4:item><ns2:added><ns4:item xsi:type=\"ns22:Approval\"><ns2:status><ns2:id>waiting</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%11\" unresolvable=\"true\" /></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>approvals</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:50:57.094Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:50:06.172Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>11</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:50:58.402Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:50:57.094Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>12</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added><ns4:item xsi:type=\"ns39:Approval\"><ns2:status><ns2:id>approved</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%13\" unresolvable=\"true\" /></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>approvals</ns2:fieldName><ns2:removed><ns4:item xsi:type=\"ns39:Approval\"><ns2:status><ns2:id>waiting</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%12\" unresolvable=\"true\" /></ns4:item></ns2:removed></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:51:01.340Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:50:58.402Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>13</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added /><ns2:after xsi:type=\"ns53:Text\"><ns5:type>text/html</ns5:type><ns5:content>srac-controlled-20261202-01: response time shall not exceed 300 ms.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns2:after><ns2:before xsi:type=\"ns54:Text\"><ns5:type>text/html</ns5:type><ns5:content>srac-controlled-20261202-01: response time shall not exceed 400 ms.</ns5:content><ns5:contentLossy>false</ns5:contentLossy></ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>description</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:string\">srac-controlled-20261202-01 response requirement v3</ns2:after><ns2:before xsi:type=\"xsd:string\">srac-controlled-20261202-01 response requirement v2</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>title</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:51:04.899Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:51:01.340Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>14</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added><ns4:item xsi:type=\"ns62:Approval\"><ns2:status><ns2:id>waiting</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%15\" unresolvable=\"true\" /></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>approvals</ns2:fieldName><ns2:removed><ns4:item xsi:type=\"ns62:Approval\"><ns2:status><ns2:id>approved</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%14\" unresolvable=\"true\" /></ns4:item></ns2:removed></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:51:08.738Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:51:04.899Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>15</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added><ns4:item xsi:type=\"ns74:Approval\"><ns2:status><ns2:id>approved</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%16\" unresolvable=\"true\" /></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>approvals</ns2:fieldName><ns2:removed><ns4:item xsi:type=\"ns74:Approval\"><ns2:status><ns2:id>waiting</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%15\" unresolvable=\"true\" /></ns4:item></ns2:removed></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:51:13.455Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:51:08.738Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>16</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added><ns4:item xsi:type=\"ns86:LinkedWorkItem\"><ns2:role><ns2:id>parent</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509%17</ns2:workItemURI></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>linkedWorkItems</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:51:18.598Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:51:13.455Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>17</ns2:revision><ns2:user /></ns1:generateHistoryReturn><ns1:generateHistoryReturn><ns2:creation>false</ns2:creation><ns2:diffs><ns4:item><ns2:added><ns4:item xsi:type=\"ns96:LinkedWorkItem\"><ns2:role><ns2:id>duplicates</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313%19</ns2:workItemURI></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>linkedWorkItems</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added><ns4:item xsi:type=\"ns96:LinkedWorkItem\"><ns2:role><ns2:id>parent</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-510%19</ns2:workItemURI></ns4:item></ns2:added><ns2:collection>true</ns2:collection><ns2:fieldName>linkedWorkItemsDerived</ns2:fieldName><ns2:removed /></ns4:item><ns4:item><ns2:added /><ns2:after xsi:type=\"xsd:dateTime\">2026-12-03T00:51:20.834Z</ns2:after><ns2:before xsi:type=\"xsd:dateTime\">2026-12-03T00:51:18.598Z</ns2:before><ns2:collection>false</ns2:collection><ns2:fieldName>updated</ns2:fieldName><ns2:removed /></ns4:item></ns2:diffs><ns2:empty>false</ns2:empty><ns2:invalid>false</ns2:invalid><ns2:revision>19</ns2:revision><ns2:user /></ns1:generateHistoryReturn></ns1:generateHistoryResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "getRevisions",
+        "parameters": [
+          [
+            "in0",
+            "subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:29.856735+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:getRevisionsResponse><ns1:getRevisionsReturn>9</ns1:getRevisionsReturn><ns1:getRevisionsReturn>10</ns1:getRevisionsReturn><ns1:getRevisionsReturn>11</ns1:getRevisionsReturn><ns1:getRevisionsReturn>12</ns1:getRevisionsReturn><ns1:getRevisionsReturn>13</ns1:getRevisionsReturn><ns1:getRevisionsReturn>14</ns1:getRevisionsReturn><ns1:getRevisionsReturn>15</ns1:getRevisionsReturn><ns1:getRevisionsReturn>16</ns1:getRevisionsReturn><ns1:getRevisionsReturn>17</ns1:getRevisionsReturn><ns1:getRevisionsReturn>19</ns1:getRevisionsReturn></ns1:getRevisionsResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "queryWorkItemsInRevision",
+        "parameters": [
+          [
+            "query",
+            "project.id:\"sracvalidation\" AND id:\"SRAC-511\""
+          ],
+          [
+            "sort",
+            "id"
+          ],
+          [
+            "revision",
+            "19"
+          ],
+          [
+            "fields",
+            "id"
+          ],
+          [
+            "fields",
+            "title"
+          ],
+          [
+            "fields",
+            "description"
+          ],
+          [
+            "fields",
+            "status"
+          ],
+          [
+            "fields",
+            "approvals"
+          ],
+          [
+            "fields",
+            "linkedWorkItems"
+          ],
+          [
+            "fields",
+            "linkedWorkItemsDerived"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:29.909772+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns3=\"http://ws.polarion.com/types\"><ns1:queryWorkItemsInRevisionResponse><ns1:queryWorkItemsInRevisionReturn uri=\"subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511%19\" unresolvable=\"false\"><ns2:approvals><ns2:Approval><ns2:status><ns2:id>approved</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%19\" unresolvable=\"true\" /></ns2:Approval></ns2:approvals><ns2:description><ns3:type>text/html</ns3:type><ns3:content>srac-controlled-20261202-01: response time shall not exceed 300 ms.</ns3:content><ns3:contentLossy>false</ns3:contentLossy></ns2:description><ns2:id>SRAC-511</ns2:id><ns2:linkedWorkItems><ns2:LinkedWorkItem><ns2:role><ns2:id>parent</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509%19</ns2:workItemURI></ns2:LinkedWorkItem><ns2:LinkedWorkItem><ns2:role><ns2:id>duplicates</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/drivepilot${WorkItem}DP-313%19</ns2:workItemURI></ns2:LinkedWorkItem></ns2:linkedWorkItems><ns2:linkedWorkItemsDerived><ns2:LinkedWorkItem><ns2:role><ns2:id>parent</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-510%19</ns2:workItemURI></ns2:LinkedWorkItem></ns2:linkedWorkItemsDerived><ns2:status><ns2:id>draft</ns2:id></ns2:status><ns2:title>srac-controlled-20261202-01 response requirement v3</ns2:title></ns1:queryWorkItemsInRevisionReturn></ns1:queryWorkItemsInRevisionResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "queryWorkItemsInRevision",
+        "parameters": [
+          [
+            "query",
+            "project.id:\"sracvalidation\" AND id:\"SRAC-511\""
+          ],
+          [
+            "sort",
+            "id"
+          ],
+          [
+            "revision",
+            "17"
+          ],
+          [
+            "fields",
+            "id"
+          ],
+          [
+            "fields",
+            "title"
+          ],
+          [
+            "fields",
+            "description"
+          ],
+          [
+            "fields",
+            "status"
+          ],
+          [
+            "fields",
+            "approvals"
+          ],
+          [
+            "fields",
+            "linkedWorkItems"
+          ],
+          [
+            "fields",
+            "linkedWorkItemsDerived"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:29.980871+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:ns2=\"http://ws.polarion.com/TrackerWebService-types\" xmlns:ns3=\"http://ws.polarion.com/types\"><ns1:queryWorkItemsInRevisionResponse><ns1:queryWorkItemsInRevisionReturn uri=\"subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-511%17\" unresolvable=\"false\"><ns2:approvals><ns2:Approval><ns2:status><ns2:id>approved</ns2:id></ns2:status><ns2:user uri=\"subterra:data-service:objects:/default/${User}admin%17\" unresolvable=\"true\" /></ns2:Approval></ns2:approvals><ns2:description><ns3:type>text/html</ns3:type><ns3:content>srac-controlled-20261202-01: response time shall not exceed 300 ms.</ns3:content><ns3:contentLossy>false</ns3:contentLossy></ns2:description><ns2:id>SRAC-511</ns2:id><ns2:linkedWorkItems><ns2:LinkedWorkItem><ns2:role><ns2:id>parent</ns2:id></ns2:role><ns2:suspect>false</ns2:suspect><ns2:workItemURI>subterra:data-service:objects:/default/sracvalidation${WorkItem}SRAC-509%17</ns2:workItemURI></ns2:LinkedWorkItem></ns2:linkedWorkItems><ns2:linkedWorkItemsDerived /><ns2:status><ns2:id>draft</ns2:id></ns2:status><ns2:title>srac-controlled-20261202-01 response requirement v3</ns2:title></ns1:queryWorkItemsInRevisionReturn></ns1:queryWorkItemsInRevisionResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "queryBaselines",
+        "parameters": [
+          [
+            "query",
+            "project.id:\"sracvalidation\""
+          ],
+          [
+            "sort",
+            "id"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:30.002180+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\"><ns1:queryBaselinesResponse /></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "getRevision",
+        "parameters": [
+          [
+            "repositoryName",
+            "default"
+          ],
+          [
+            "revisionId",
+            "19"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:30.033698+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getRevisionResponse><ns1:getRevisionReturn uri=\"subterra:data-service:objects:/default/${Revision}19\" unresolvable=\"true\" xsi:type=\"ns1:Revision\" /></ns1:getRevisionResponse></ns0:Body>"
+      },
+      {
+        "service": "TrackerWebService",
+        "method": "getRevision",
+        "parameters": [
+          [
+            "repositoryName",
+            "default"
+          ],
+          [
+            "revisionId",
+            "17"
+          ]
+        ],
+        "retrievedAt": "2026-12-03T17:32:30.066931+00:00",
+        "httpStatus": 200,
+        "bodyXml": "<ns0:Body xmlns:ns0=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:ns1=\"http://ws.polarion.com/TrackerWebService-impl\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><ns1:getRevisionResponse><ns1:getRevisionReturn uri=\"subterra:data-service:objects:/default/${Revision}17\" unresolvable=\"true\" xsi:type=\"ns1:Revision\" /></ns1:getRevisionResponse></ns0:Body>"
+      }
+    ]
+  }
+}
