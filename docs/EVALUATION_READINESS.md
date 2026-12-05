@@ -15,6 +15,14 @@ The local evaluation kit excludes tokens, administrative configuration, and
 write-enabled fixture setup. The separate `validation_tools` scenario is a test
 setup tool and is not part of the distributed read-only workflow.
 
+## Compatibility qualification
+
+The API-reviewed minimum is **Polarion ALM 2512 (3.25.12)**. Last end-to-end
+tested is **2612 (3.26.12), build 20261120-0412-2612-58ca7664**. The minimum is
+based on API availability review; 2512 and 2606 have not been end-to-end tested.
+See [compatibility scope](COMPATIBILITY.md). Verification checks export completion
+and file integrity, not complete evidence coverage.
+
 ## Restricted account and link visibility
 
 Configured account ID: `sracapireader`; global role: `srac_api_reader`.

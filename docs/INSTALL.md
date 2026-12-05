@@ -5,12 +5,21 @@ License: **Apache License 2.0**; see LICENSE and NOTICE in the download.
 
 ## Compatibility
 
-Tested: on-premise Polarion ALM **2612**, build **20261120-0412-2612-58ca7664** (internal version
-3.26.12), on Windows, with Python **3.13.1**. Python **3.10+** is required by the
-client. No pip dependencies or server-side plugin are required. Other client OSes,
-earlier Polarion releases, separate QA/REQUIREMENTS deployments, and Polarion X
-have not been validated. Absence of a server plugin does not establish Polarion X
-compatibility. See [tested environment](portal/tested-environment.json).
+**API-reviewed minimum: Polarion ALM 2512 (3.25.12)**, based on Petr Šibík's review
+of the REST and SOAP operations used by the released exporter. API availability
+does not establish end-to-end compatibility testing.
+
+**Last end-to-end tested: on-premise Polarion ALM 2612 (3.26.12), build
+`20261120-0412-2612-58ca7664`**, on Windows with Python **3.13.1**. The client
+requires Python **3.10+**. **2512 and 2606 have not been end-to-end tested.**
+2506 is below the minimum because its REST API lacks incoming Work Item link
+retrieval. No 2506 workaround is included in this release.
+
+No pip dependencies or server-side plugin are required. Other client OSes,
+separate QA/REQUIREMENTS deployments and Polarion X remain unvalidated. Absence of
+a server plugin does not establish Polarion X compatibility. See
+[compatibility scope](COMPATIBILITY.md) and the
+[tested environment](portal/tested-environment.json).
 
 ## Download
 

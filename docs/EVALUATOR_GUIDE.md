@@ -4,6 +4,14 @@ This kit contains the read-only Polarion exporter and its verifier. It excludes
 write-enabled test setup, administrative permission scripts, tokens, and
 development configuration. Python 3.10+ is sufficient; no pip installation.
 
+## Compatibility
+
+API-reviewed minimum: **Polarion ALM 2512 (3.25.12)**. Last end-to-end tested:
+**on-premise Polarion ALM 2612 (3.26.12), build 20261120-0412-2612-58ca7664**,
+Windows with Python 3.13.1. Python 3.10+ is required. 2512 and 2606 have not been
+end-to-end tested; the minimum is based on API availability review, not older-version
+execution. See [compatibility scope](COMPATIBILITY.md).
+
 ## Evaluator prerequisites
 
 An evaluator other than the developer should perform and record this run.
@@ -52,7 +60,7 @@ claim the link is absent when the source/account cannot expose it. The exporter
 probes one hop only, up to `--linked-target-limit` (default 100), and records
 unresolved/limited probes explicitly.
 
-## Package completion, not evidence completeness
+## Export completion and file integrity
 
 Outputs are written into a sibling `*.incomplete` staging directory, flushed,
 and verified. A completed status and manifest are prepared before the directory

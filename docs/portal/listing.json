@@ -16,7 +16,7 @@
   "releaseUrl": "https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot",
   "supportUrl": "https://github.com/SRAC-Project/srac-polarion/issues",
   "supportModel": "Community/best effort; no guaranteed response time",
-  "supportedEvaluationTarget": "On-premise Polarion ALM 2612 build 20261120-0412-2612-58ca7664",
+  "supportedEvaluationTarget": "API-reviewed minimum: Polarion ALM 2512; last end-to-end tested: on-premise 2612 build 20261120-0412-2612-58ca7664",
   "otherProductsDeployments": "not_validated",
   "client": "Windows tested; Python 3.10+ required, 3.13.1 tested; standard library only",
   "serverPluginRequired": false,
@@ -37,5 +37,15 @@
       "caption": "Original five-item Drive Pilot cohort results; historical milestone, not independent reproduction."
     }
   ],
-  "listingContactChannel": "Supplied privately to the Siemens listing team"
+  "listingContactChannel": "Supplied privately to the Siemens listing team",
+  "minimumPolarionVersion": "2512",
+  "minimumPolarionInternalVersion": "3.25.12",
+  "minimumVersionBasis": "API availability review of released REST/SOAP operations by Petr Šibík; not end-to-end testing",
+  "lastEndToEndTestedVersion": "2612",
+  "lastEndToEndTestedBuild": "20261120-0412-2612-58ca7664",
+  "versionsNotEndToEndTested": [
+    "2512",
+    "2606"
+  ],
+  "verificationDescription": "Verify export completion and file integrity; not complete evidence coverage or source authenticity"
 }

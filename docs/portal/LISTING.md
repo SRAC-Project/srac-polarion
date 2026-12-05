@@ -15,7 +15,8 @@ links, ordinary approvals, comments, history and project baseline information.
 
 Review a consolidated JSON package, coverage/provenance reports and captured API
 responses. Unavailable evidence and inaccessible linked targets are reported
-explicitly. A verifier checks package completion, file hashes and matching views;
+explicitly. A verifier checks export completion and file integrity, including
+hashes and matching views;
 completion does not imply complete evidence coverage or source authenticity.
 
 Start with the versioned ZIP, Python 3.10+ and a dedicated read-only User/PAT.
@@ -37,11 +38,19 @@ https://github.com/SRAC-Project/srac-polarion/releases/tag/v0.3-live-pilot
 
 ## Compatibility
 
-Tested on-premise Polarion ALM 2612, build 20261120-0412-2612-58ca7664 (internal 3.26.12), Windows,
-Python 3.13.1. Target Python 3.10+. No earlier Polarion version or other client OS
-has been validated. QA, REQUIREMENTS and Polarion X are not separately validated.
+API-reviewed minimum: **Polarion ALM 2512 (3.25.12)**, based on Petr Šibík's review
+of the released exporter's REST/SOAP operations. This is API availability evidence,
+not an end-to-end test on older versions.
+
+Last end-to-end tested: **on-premise Polarion ALM 2612 (3.26.12), build
+20261120-0412-2612-58ca7664**, Windows, Python 3.13.1. Python 3.10+ is required.
+**2512 and 2606 have not been end-to-end tested.** 2506 is below the minimum because
+its REST API lacks incoming Work Item link retrieval; no workaround is included.
+
+Other client OSes, QA/REQUIREMENTS deployments and Polarion X remain unvalidated.
 No server-side plugin is required; that alone does not establish Polarion X support.
-Exact installed metadata and its digest: tested-environment.json.
+See [compatibility scope](../COMPATIBILITY.md) and
+[exact tested environment](tested-environment.json).
 
 ## Listing assets and support
 
@@ -64,6 +73,6 @@ All exceed 840 × 630 pixels. No video currently available.
 - Export selected Work Item evidence with optional SOAP historical/baseline reads.
 - Review consolidated evidence and explicit coverage gaps.
 - Keep inaccessible linked targets visible as access/visibility limitations.
-- Verify completed packaging and reject incomplete or altered files.
+- Verify export completion and file integrity; reject incomplete or altered files.
 - Use a dedicated read-only account without installing a server plugin.
 - Retain explicit historical, signature, workflow timing, baseline and snapshot limits.

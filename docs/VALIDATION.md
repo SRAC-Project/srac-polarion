@@ -3,6 +3,14 @@
 Fresh authenticated read-only REST/SOAP validation on local Polarion 2612 demo
 data, observed at **2026-12-02T04:40:02.255151+00:00**. Python 3.13.1 on Windows.
 
+## Compatibility versus execution evidence
+
+**2512 (3.25.12) is the API-reviewed minimum**, based on Petr Šibík's review of
+the required REST/SOAP operations. **2612 (3.26.12), build
+20261120-0412-2612-58ca7664, is the last end-to-end tested version.**
+Neither 2512 nor 2606 has been end-to-end tested; this clarification adds no
+execution results to the preserved validation datasets. See [compatibility scope](COMPATIBILITY.md).
+
 ## Review datasets and canonical format
 
 Use [evidence/CANONICAL.json](../evidence/CANONICAL.json) as the current review

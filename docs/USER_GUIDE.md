@@ -3,6 +3,13 @@
 The exporter reads Polarion engineering records and packages what was observed,
 where it came from, and what remains unknown. Start with [Installation](INSTALL.md).
 
+API-reviewed minimum: **Polarion ALM 2512 (3.25.12)**. **2612 (3.26.12)** is the
+last end-to-end tested release, at build `20261120-0412-2612-58ca7664`.
+2512 and 2606 have not been end-to-end tested. See [compatibility scope](COMPATIBILITY.md).
+
+Use the supplied verifier to check **export completion and file integrity**;
+successful verification does not establish complete evidence coverage.
+
 ## Extract DP-313
 
 Run from the package root:

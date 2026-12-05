@@ -4,6 +4,12 @@ Read-only Python 3.10+ proof of concept using the standard library. Exports
 work items with REST and optionally retrieves SOAP history and baseline
 information in the same run. External SRAC schema conformance is unvalidated.
 
+API-reviewed minimum: **Polarion ALM 2512 (3.25.12)**. Last end-to-end tested:
+**2612 (3.26.12), build 20261120-0412-2612-58ca7664**, Windows/Python 3.13.1.
+2512 and 2606 have not been end-to-end tested. See
+[compatibility scope](../docs/COMPATIBILITY.md). The verifier checks export completion
+and file integrity; it does not establish complete evidence coverage.
+
 ## Run
 
 The REST API must be enabled and the token user must have REST GET, project
